@@ -3,24 +3,34 @@
   "version": "0.0.0",
   "private": true,
   "exports": {
-    "./*": "./src/*.tsx"
+    ".": "./src/index.js",
+    "./components": "./src/components/index.js",
+    "./themes": "./src/themes/index.js",
+    "./backgrounds": "./src/backgrounds/index.js",
+    "./animations": "./src/animations/index.js",
+    "./hooks": "./src/hooks/index.js",
+    "./utils": "./src/utils/index.js",
+    "./tokens.css": "./src/themes/tokens.css",
+    "./button": "./src/components/Button.jsx",
+    "./card": "./src/components/Card.jsx",
+    "./code": "./src/components/Code.jsx",
+    "./grids": "./src/backgrounds/index.js"
   },
   "scripts": {
     "lint": "eslint . --max-warnings 0",
-    "generate:component": "turbo gen react-component",
-    "check-types": "tsc --noEmit"
+    "test": "node --test src/utils/*.test.js"
   },
   "devDependencies": {
     "@repo/eslint-config": "*",
-    "@repo/typescript-config": "*",
-    "@types/node": "26.4.1",
-    "@types/react": "19.2.18",
-    "@types/react-dom": "19.2.5",
-    "eslint": "10.9.1",
-    "typescript": "7.0.2"
+    "eslint": "10.9.1"
   },
   "dependencies": {
+    "@repo/config": "*",
+    "framer-motion": "^15.0.1",
+    "goey-toast": "^0.6.0",
+    "lucide-react": "^1.88.0",
     "react": "19.2.8",
     "react-dom": "19.2.8"
-  }
+  },
+  "type": "module"
 }

@@ -1,0 +1,23 @@
+{
+  "name": "@repo/firebase",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./profile": "./src/profile.js",
+    "./client": "./src/client.js",
+    "./server": "./src/server.js",
+    "./database": "./src/database/index.js",
+    "./collections": "./src/database/collections.js",
+    "./security": "./src/security/index.js",
+    "./safe-data": "./src/security/data.js"
+  },
+  "dependencies": {
+    "@repo/config": "*",
+    "firebase": "^13.4.0",
+    "firebase-admin": "^14.5.1",
+    "libphonenumber-js": "^1.13.18",
+    "server-only": "^0.0.1"
+  }
+}

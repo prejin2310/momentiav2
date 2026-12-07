@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "width": 320,
+  "checks": [
+    "isolated browser has its own autosaved draft",
+    "live draft delete remains protected",
+    "confirmation is modal above the draft list",
+    "safe action receives focus",
+    "cancel keeps parent and saved version",
+    "cancel restores focus to delete trigger",
+    "native cancel does not close the parent dialog",
+    "successful deletion leaves draft list open",
+    "stale last-opened preference no longer blocks deletion",
+    "restore preference returns to the live draft",
+    "live draft remains intact",
+    "deleted version cannot return through a delayed save",
+    "privacy details start compact",
+    "parent fits the mobile viewport",
+    "parent has no sideways overflow",
+    "confirmation fits the viewport",
+    "confirmation has no sideways overflow"
+  ]
+}

@@ -1,0 +1,16 @@
+2026-12-06 03:41:20.622: [INFO] CurrentProfilePath: D:\Dev Space\momentiav2\.taste-skill\chrome-eternal-vows-fix\Default
+2026-12-06 03:41:20.622: [INFO] Profiles total count: 1
+2026-12-06 03:41:20.622: [INFO] Profile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-eternal-vows-fix\Default lastActive=null
+2026-12-06 03:41:20.622: [INFO] LastUsedProfileDir: D:\Dev Space\momentiav2\.taste-skill\chrome-eternal-vows-fix\Default
+2026-12-06 03:41:20.622: [INFO] VisibilityChanged: 0
+2026-12-06 03:41:20.657: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 03:41:20.657: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 03:41:20.657: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 03:41:20.657: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 03:41:20.733: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 03:41:22.297: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 03:41:22.304: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-06 03:41:22.307: [INFO] Primary account changed.
+2026-12-06 03:41:22.307: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-12-06 03:41:22.320: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-12-06 03:41:29.224: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

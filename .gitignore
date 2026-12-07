@@ -36,3 +36,10 @@ yarn-error.log*
 # Misc
 .DS_Store
 *.pem
+
+# Ignore every environment variant; only blank examples may be committed.
+.env*
+!.env.example
+!.env.*.example
+*service-account*.json
+*serviceAccount*.json

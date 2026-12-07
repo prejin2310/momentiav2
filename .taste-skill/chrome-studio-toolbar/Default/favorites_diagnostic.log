@@ -1,0 +1,59 @@
+2026-12-06 12:48:48.607: [INFO] CurrentProfilePath: D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default
+2026-12-06 12:48:48.607: [INFO] Profiles total count: 1
+2026-12-06 12:48:48.607: [INFO] Profile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default lastActive=null
+2026-12-06 12:48:48.607: [INFO] LastUsedProfileDir: D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default
+2026-12-06 12:48:48.607: [INFO] VisibilityChanged: 0
+2026-12-06 12:48:48.643: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 12:48:48.643: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 12:48:48.643: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 12:48:48.643: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 12:48:48.737: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 12:48:57.965: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 12:49:27.014: [INFO] CurrentProfilePath: D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default
+2026-12-06 12:49:27.014: [INFO] Profiles total count: 1
+2026-12-06 12:49:27.014: [INFO] Profile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default lastActive=2026-12-06T12:48:48.620Z
+2026-12-06 12:49:27.014: [INFO] LastUsedProfileDir: D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default
+2026-12-06 12:49:27.014: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default lastActive=2026-12-06T12:48:48.620Z
+2026-12-06 12:49:27.014: [INFO] VisibilityChanged: 0
+2026-12-06 12:49:27.055: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 12:49:27.055: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 12:49:27.055: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 12:49:27.055: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 12:49:27.055: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 12:49:35.620: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 12:50:03.640: [INFO] CurrentProfilePath: D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default
+2026-12-06 12:50:03.640: [INFO] Profiles total count: 1
+2026-12-06 12:50:03.640: [INFO] Profile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default lastActive=2026-12-06T12:49:27.030Z
+2026-12-06 12:50:03.640: [INFO] LastUsedProfileDir: D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default
+2026-12-06 12:50:03.640: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default lastActive=2026-12-06T12:49:27.030Z
+2026-12-06 12:50:03.640: [INFO] VisibilityChanged: 0
+2026-12-06 12:50:03.704: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 12:50:03.704: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 12:50:03.704: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 12:50:03.704: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 12:50:03.708: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 12:50:12.495: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 12:52:17.263: [INFO] CurrentProfilePath: D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default
+2026-12-06 12:52:17.263: [INFO] Profiles total count: 1
+2026-12-06 12:52:17.263: [INFO] Profile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default lastActive=2026-12-06T12:50:03.663Z
+2026-12-06 12:52:17.263: [INFO] LastUsedProfileDir: D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default
+2026-12-06 12:52:17.263: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default lastActive=2026-12-06T12:50:03.663Z
+2026-12-06 12:52:17.263: [INFO] VisibilityChanged: 0
+2026-12-06 12:52:17.328: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 12:52:17.329: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 12:52:17.329: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 12:52:17.329: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 12:52:17.329: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 12:52:26.388: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 12:52:52.618: [INFO] CurrentProfilePath: D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default
+2026-12-06 12:52:52.618: [INFO] Profiles total count: 1
+2026-12-06 12:52:52.618: [INFO] Profile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default lastActive=2026-12-06T12:52:17.284Z
+2026-12-06 12:52:52.618: [INFO] LastUsedProfileDir: D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default
+2026-12-06 12:52:52.618: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-studio-toolbar\Default lastActive=2026-12-06T12:52:17.284Z
+2026-12-06 12:52:52.618: [INFO] VisibilityChanged: 0
+2026-12-06 12:52:52.653: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 12:52:52.653: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 12:52:52.653: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 12:52:52.653: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 12:52:52.655: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 12:53:01.051: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

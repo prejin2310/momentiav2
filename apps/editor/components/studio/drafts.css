@@ -1,0 +1,346 @@
+/* Compact paper dialogs use the existing website palette and shared controls. */
+.studio-drafts-backup {
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--scrap-rule);
+}
+.studio-drafts-backup p {
+  margin: 0.5rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+.studio-draft-menu {
+  position: relative;
+}
+.studio-draft-menu > summary {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  list-style: none;
+  border: 1px solid var(--scrap-ink);
+}
+.studio-draft-menu > summary::-webkit-details-marker {
+  display: none;
+}
+.studio-draft-menu > summary:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+.studio-draft-menu-actions {
+  display: grid;
+  border: 1px solid var(--scrap-ink);
+  background: var(--scrap-paper);
+  padding: 0.25rem;
+}
+.studio-draft-menu[open] {
+  grid-column: 1 / -1;
+}
+.studio-draft-menu-actions > .momentia-button {
+  justify-content: flex-start;
+}
+.studio-draft-row:has(.studio-draft-menu[open]) {
+  align-items: start;
+}
+.studio-draft-row .studio-draft-actions {
+  flex-wrap: wrap;
+  max-width: 12rem;
+  justify-content: flex-end;
+}
+.studio-draft-delete-content .momentia-field {
+  margin-bottom: 1rem;
+}
+@media (max-width: 40rem) {
+  .studio-draft-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .studio-draft-row .studio-draft-actions {
+    max-width: none;
+    justify-content: flex-start;
+  }
+  .studio-drafts-backup {
+    padding-inline: 0.875rem;
+  }
+}
+.studio-drafts-modal {
+  width: min(41rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  border: 1px solid var(--scrap-ink);
+  border-radius: 0;
+  background: var(--scrap-paper);
+  color: var(--scrap-ink);
+}
+.studio-drafts-modal[open] {
+  display: flex;
+  flex-direction: column;
+}
+.studio-drafts-modal > .momentia-modal-header {
+  flex-shrink: 0;
+  padding: 0.875rem 1.25rem;
+  border-color: var(--scrap-rule);
+}
+.studio-drafts-modal > .momentia-modal-header h2 {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.035em;
+}
+.studio-drafts-modal > .momentia-modal-body {
+  padding: 0;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.studio-drafts-modal .icon-button {
+  border-radius: 0;
+  min-width: 44px;
+  min-height: 44px;
+}
+.studio-drafts-modal .momentia-button {
+  min-height: 44px;
+  border-radius: 0;
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
+.studio-drafts-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.25rem;
+  border-bottom: 1px solid var(--scrap-rule);
+}
+.studio-drafts-intro p {
+  margin: 0;
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+.studio-drafts-intro .studio-drafts-eyebrow {
+  margin-bottom: 0.125rem;
+  font-size: 0.625rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.studio-drafts-intro > .momentia-button {
+  flex-shrink: 0;
+  padding-inline: 0.75rem;
+}
+.studio-draft-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: min(48dvh, 26rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.studio-draft-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.25rem;
+  border-bottom: 1px solid var(--scrap-rule);
+}
+.studio-draft-row[data-current] {
+  box-shadow: inset 3px 0 var(--scrap-yellow);
+}
+.studio-draft-details {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  min-width: 0;
+}
+.studio-draft-paper {
+  display: grid;
+  place-items: center;
+  flex: 0 0 34px;
+  height: 44px;
+  border: 1px solid var(--scrap-sticker-ink);
+  background: var(--scrap-mint);
+  color: var(--scrap-sticker-ink);
+}
+.studio-draft-row[data-current] .studio-draft-paper {
+  background: var(--scrap-yellow);
+}
+.studio-draft-copy {
+  min-width: 0;
+}
+.studio-draft-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+}
+.studio-draft-name h3 {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.studio-draft-badge {
+  padding: 0.125rem 0.25rem;
+  background: var(--scrap-yellow);
+  color: var(--scrap-sticker-ink);
+  font-size: 0.625rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.studio-draft-copy p {
+  margin: 0.125rem 0;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.studio-draft-copy time,
+.studio-draft-copy small {
+  color: var(--color-text-secondary);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+.studio-draft-actions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.5rem;
+}
+.studio-draft-actions > .momentia-button {
+  padding-inline: 0.625rem;
+}
+.studio-draft-row .studio-draft-delete {
+  width: 44px;
+  min-width: 44px;
+  padding: 0;
+}
+.studio-drafts-modal .studio-draft-delete {
+  color: var(--color-error);
+}
+.studio-drafts-modal .studio-draft-delete:hover:not(:disabled) {
+  background: var(--color-error);
+  color: var(--scrap-ink-inverse);
+  border-color: var(--color-error);
+}
+.studio-drafts-modal .studio-draft-delete:disabled {
+  color: var(--color-text-secondary);
+}
+.studio-drafts-privacy {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.25rem 1.25rem;
+}
+.studio-drafts-privacy > svg {
+  flex-shrink: 0;
+  margin-top: 0.75rem;
+}
+.studio-drafts-privacy details {
+  flex: 1;
+  min-width: 0;
+}
+.studio-drafts-privacy summary {
+  min-height: 44px;
+  padding-block: 0.75rem;
+  cursor: pointer;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.studio-drafts-privacy p {
+  margin: 0 0 0.75rem;
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+.studio-drafts-privacy p:last-child {
+  color: var(--color-text-secondary);
+}
+.studio-drafts-error,
+.studio-drafts-notice,
+.studio-drafts-empty {
+  margin: 0;
+  padding: 0.75rem 1.25rem;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+.studio-drafts-error {
+  color: var(--color-error);
+}
+.studio-drafts-notice {
+  color: var(--color-success);
+}
+.studio-drafts-notice:empty {
+  padding: 0;
+}
+.studio-drafts-empty {
+  padding-block: 1.25rem;
+}
+.studio-draft-delete-modal {
+  width: min(24rem, calc(100% - 2rem));
+}
+.studio-draft-delete-content {
+  padding: 1.25rem;
+}
+.studio-draft-delete-content p {
+  margin: 0 0 1rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.studio-draft-delete-content .studio-draft-delete-name {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.studio-draft-delete-content .studio-drafts-error {
+  padding: 0;
+}
+.studio-draft-delete-content .studio-draft-actions {
+  flex-wrap: wrap;
+}
+.studio-draft-delete-content .studio-draft-actions > .momentia-button {
+  flex: 1;
+}
+@media (max-width: 40rem) {
+  .studio-drafts-modal {
+    width: calc(100% - 1rem);
+    max-height: calc(100dvh - 1rem);
+  }
+  .studio-drafts-modal > .momentia-modal-header {
+    padding: 0.625rem 0.875rem;
+  }
+  .studio-drafts-modal > .momentia-modal-header h2 {
+    font-size: 1rem;
+  }
+  .studio-drafts-intro,
+  .studio-draft-row {
+    padding: 0.75rem 0.875rem;
+  }
+  .studio-draft-details {
+    gap: 0.5rem;
+  }
+  .studio-draft-row {
+    gap: 0.5rem;
+  }
+  .studio-draft-paper {
+    display: none;
+  }
+  .studio-draft-actions {
+    gap: 0.5rem;
+  }
+  .studio-draft-actions > .momentia-button {
+    padding-inline: 0.5rem;
+  }
+  .studio-drafts-privacy {
+    padding-inline: 0.875rem;
+  }
+  .studio-drafts-error,
+  .studio-drafts-notice,
+  .studio-drafts-empty {
+    padding-inline: 0.875rem;
+  }
+  .studio-draft-delete-modal {
+    width: min(24rem, calc(100% - 2rem));
+  }
+  .studio-draft-delete-content {
+    padding: 1rem;
+  }
+}

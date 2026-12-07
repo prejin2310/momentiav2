@@ -1,0 +1,78 @@
+.momentia-toast-region {
+  --gooey-fill: var(--color-background);
+  --gooey-border: var(--color-border);
+  --gooey-border-width: var(--border-width);
+  --gooey-title-default: var(--color-text);
+  --gooey-title-success: var(--color-success);
+  --gooey-title-error: var(--color-error);
+  --gooey-title-warning: var(--color-warning);
+  --gooey-title-info: var(--color-accent);
+  --gooey-title-loading: var(--color-text-secondary);
+  --gooey-description: var(--color-text-secondary);
+  --gooey-timestamp: var(--color-text-secondary);
+  --gooey-close-fg: var(--color-text);
+}
+
+.momentia-toast-region .momentia-toast {
+  font-family: var(--font-body);
+  max-width: calc(100vw - var(--space-8));
+}
+
+.momentia-toast-region .gooey-content {
+  box-sizing: border-box;
+  width: min(24rem, calc(100vw - var(--space-8)));
+  min-width: 0;
+  max-width: calc(100vw - var(--space-8));
+  transition-timing-function: var(--motion-ease);
+  transition-duration: var(--motion-standard);
+}
+
+.momentia-toast-region .gooey-title {
+  font-size: var(--text-sm);
+  line-height: var(--leading-body);
+  white-space: nowrap;
+}
+
+.momentia-toast-region .gooey-header {
+  max-width: 100%;
+  padding-inline-end: calc(var(--control-min-size) + var(--space-2));
+  box-sizing: border-box;
+}
+
+.momentia-toast-region .gooey-description {
+  font-size: var(--text-sm);
+  line-height: var(--leading-body);
+  overflow-wrap: anywhere;
+}
+
+.momentia-toast-region .gooey-blobSvg {
+  filter: drop-shadow(var(--shadow-subtle));
+}
+
+.momentia-toast-region .gooey-closeButton {
+  opacity: 1;
+  pointer-events: auto;
+  top: calc(-1 * var(--space-2));
+  right: var(--space-1);
+  width: var(--control-min-size);
+  height: var(--control-min-size);
+}
+
+.momentia-toast-region [data-sonner-toaster] {
+  max-width: calc(100vw - var(--space-8));
+}
+
+@media (forced-colors: active) {
+  .momentia-toast-region {
+    --gooey-fill: Canvas;
+    --gooey-border: CanvasText;
+    --gooey-title-default: CanvasText;
+    --gooey-title-success: CanvasText;
+    --gooey-title-error: CanvasText;
+    --gooey-title-warning: CanvasText;
+    --gooey-title-info: CanvasText;
+    --gooey-title-loading: CanvasText;
+    --gooey-description: CanvasText;
+    --gooey-close-fg: ButtonText;
+  }
+}

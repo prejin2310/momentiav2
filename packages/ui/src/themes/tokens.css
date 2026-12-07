@@ -1,0 +1,286 @@
+/* Opt in at the application shell. Do not wrap invitation renderers in this scope. */
+.momentia-ui {
+  color-scheme: light dark;
+  --color-background: light-dark(#ffffff, #111111);
+  /* Pastel-inspired brand inks retain legibility on each theme's paper. */
+  --color-wordmark-stop: #000000;
+  --color-wordmark-yellow: light-dark(#8b743d, #f1d681);
+  --color-wordmark-mint: light-dark(#427861, #a8d8c3);
+  --color-wordmark-pink: light-dark(#a15b78, #efadc6);
+  --color-wordmark-violet: light-dark(#7b6b9c, #c1c5e8);
+  --color-wordmark-blue: light-dark(#5c77a1, #b2c1ef);
+  --color-wordmark-red: light-dark(#aa645e, #edb3ab);
+  --color-background-secondary: light-dark(#fafafa, #191919);
+  --color-accent: light-dark(#6941c6, #b69af0);
+  --color-accent-soft: light-dark(#f3eeff, #282035);
+  --color-label-mint: light-dark(#e5f2eb, #22382d);
+  --color-label-mint-ink: light-dark(#236044, #a8d8c3);
+  --color-label-rose: light-dark(#f9e8ef, #3d2530);
+  --color-label-blue-ink: light-dark(#3458cf, #b2c1ff);
+  --color-label-rose-ink: light-dark(#96395c, #f1afc9);
+  --color-paper-yellow: light-dark(#fff4c2, #3d351d);
+  --color-paper-green: var(--color-label-mint);
+  --color-paper-pink: var(--color-label-rose);
+  --color-paper-violet: var(--color-accent-soft);
+  --color-paper-blue: light-dark(#e6edff, #202d46);
+  --color-paper-red: light-dark(#ffe8e5, #402728);
+  --color-text: light-dark(#171717, #f5f5f5);
+  --color-text-secondary: light-dark(#737373, #a3a3a3);
+  --color-border: light-dark(#e5e5e5, #333333);
+  --color-grid-dot: light-dark(#d4d4d8, #52525b);
+  --color-grid-line: light-dark(#f0f0f0, #242424);
+  --color-on-accent: light-dark(#ffffff, #171717);
+  --color-control-border: light-dark(#737373, #a3a3a3);
+  --color-code-background: light-dark(rgb(0 0 0 / 5%), rgb(255 255 255 / 6%));
+  --color-hover: light-dark(#f2f2f2, #242424);
+  --color-success: light-dark(#15803d, #86efac);
+  --color-error: light-dark(#b91c1c, #fca5a5);
+  --color-warning: light-dark(#92400e, #fcd34d);
+  --color-text-soft: light-dark(#525252, #c1c1c1);
+  --preview-ground-sage: light-dark(#edf0ea, #252a24);
+  --preview-ground-rose: light-dark(#f6eded, #31272a);
+  --preview-ground-lilac: light-dark(#eeeaf6, #2c2639);
+  --preview-ground-sand: light-dark(#f2efe9, #2d2a25);
+  --frame-shadow: 0 12px 36px light-dark(rgb(23 23 23 / 7%), rgb(0 0 0 / 15%));
+  --header-height: 5rem;
+
+  /* Bind the loaded font variables with next/font in each application layout. */
+  --font-heading:
+    var(--font-plus-jakarta-sans, "Plus Jakarta Sans"), sans-serif;
+  --font-body: var(--font-inter, "Inter"), sans-serif;
+  --font-editorial: var(--font-instrument-serif, "Instrument Serif"), serif;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-heading: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+  --text-display: clamp(2.5rem, 1.5rem + 4vw, 5rem);
+  --leading-body: 1.6;
+  --leading-heading: 1.1;
+  --tracking-heading: -0.04em;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+  --layout-max-width: 75rem;
+  --layout-gutter: clamp(var(--space-4), 4vw, var(--space-12));
+  --layout-section-space: clamp(var(--space-16), 10vw, var(--space-32));
+  --border-width: 1px;
+  --radius-control: 0.375rem;
+  --radius-panel: 0.5rem;
+  --shadow-color: light-dark(rgb(0 0 0 / 4%), rgb(0 0 0 / 20%));
+  --shadow-subtle: 0 1px 2px var(--shadow-color);
+  --focus-width: 2px;
+  --focus-offset: 3px;
+  --control-min-size: 2.75rem;
+
+  --motion-fast: 120ms;
+  --motion-standard: 200ms;
+  --motion-enter: 400ms;
+  --motion-letter-stagger: 70ms;
+  --motion-text-delay: 180ms;
+  --motion-phrase-hold: 3200ms;
+  --motion-colour-cycle: 18s;
+  --motion-ease: cubic-bezier(0.2, 0, 0, 1);
+  --motion-distance: 0.5rem;
+  --motion-float-duration: 6s;
+  --motion-ceremony: 700ms;
+  --motion-draw: 1800ms;
+  --motion-ink: 1400ms;
+  --envelope-paper: #f8f5ed;
+  --envelope-fold: #ece6d9;
+  --envelope-edge: #ded7c7;
+  --envelope-ink: #554e43;
+  --device-frame: #242424;
+  --scrap-desk: light-dark(#8e908e, #363836);
+  --scrap-desk-grid: light-dark(rgb(255 255 255 / 50%), rgb(255 255 255 / 16%));
+  --scrap-paper: light-dark(#fafaf7, #1d201d);
+  --scrap-rule: light-dark(#e4e5df, #343834);
+  --scrap-occasion-desk: light-dark(#2a3027, #0f130e);
+  --scrap-occasion-paper: light-dark(#f4efd9, #252b22);
+  --scrap-occasion-rule: light-dark(#e1dbc6, #343f30);
+  --scrap-occasion-edge: light-dark(#bdb59a, #45513e);
+  --scrap-faq-surface: light-dark(#e4eee4, #1b261e);
+  --scrap-faq-note: light-dark(#f6e6a8, #353020);
+  --scrap-faq-edge: light-dark(#b7c4b6, #3d5143);
+  --scrap-ink: light-dark(#191b17, #f3f3e9);
+  --scrap-ink-inverse: light-dark(#ffffff, #191b17);
+  --scrap-yellow: #f1ca4d;
+  --scrap-mint: #a8d8c3;
+  --scrap-pink: #ed91b1;
+  --scrap-blue: #3458cf;
+  --scrap-lavender: #c1c5e8;
+  --scrap-tape-yellow: #eee2b6;
+  --scrap-orange: #d67b4f;
+  --scrap-sticker-ink: #21241d;
+  --scrap-photo-paper: #fffef9;
+  --scrap-photo-edge: #e0e0d7;
+  --font-hand: var(--font-caveat), cursive;
+  --font-scrap-display: var(--font-heading);
+  --font-scrap-mono: ui-monospace, "Courier New", monospace;
+  --grid-dot-size: 1px;
+  --grid-dot-spacing: 1.5rem;
+  --grid-line-spacing: 4rem;
+  --grid-opacity: 0.6;
+
+  color: var(--color-text);
+  background-color: var(--color-background);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
+}
+
+/* Explicit preferences override the CSS-only System fallback. */
+html[data-theme="light"] .momentia-ui {
+  color-scheme: light;
+}
+html[data-theme="dark"] .momentia-ui {
+  color-scheme: dark;
+}
+
+.momentia-ui .momentia-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--control-min-size);
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-width) solid var(--color-accent);
+  border-radius: var(--radius-control);
+  color: var(--color-on-accent);
+  background: var(--color-accent);
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  font-size: 0.875rem;
+  font-weight: var(--weight-medium);
+  transition:
+    background var(--motion-fast) var(--motion-ease),
+    opacity var(--motion-fast) var(--motion-ease),
+    transform var(--motion-fast) var(--motion-ease);
+}
+
+.momentia-ui .momentia-button[data-variant="ghost"] {
+  color: var(--color-text);
+  background: transparent;
+  border-color: transparent;
+}
+.momentia-ui .momentia-button[data-variant="ghost"]:hover {
+  background: var(--color-background-secondary);
+}
+.momentia-ui .momentia-button:not(:disabled):hover {
+  transform: translateY(-1px);
+}
+.momentia-ui .momentia-button:not(:disabled):active {
+  transform: translateY(1px);
+}
+.momentia-ui .momentia-button[data-variant="outline"]:hover {
+  background: var(--color-background-secondary);
+}
+
+.momentia-ui .momentia-button[data-variant="outline"] {
+  color: var(--color-text);
+  border-color: var(--color-control-border);
+  background: transparent;
+}
+
+.momentia-ui .momentia-button[data-size="sm"] {
+  padding-inline: var(--space-3);
+}
+.momentia-ui .momentia-button[data-size="lg"] {
+  padding: var(--space-4) var(--space-6);
+}
+.momentia-ui .momentia-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.momentia-ui .momentia-button:enabled:hover {
+  opacity: 0.85;
+}
+
+.momentia-ui .momentia-field {
+  display: grid;
+  gap: var(--space-2);
+}
+.momentia-ui .momentia-input {
+  min-height: var(--control-min-size);
+  width: 100%;
+  min-width: 0;
+  padding: var(--space-3);
+  border: var(--border-width) solid var(--color-control-border);
+  border-radius: var(--radius-control);
+  color: var(--color-text);
+  background: var(--color-background);
+}
+.momentia-ui .momentia-card {
+  display: block;
+  padding: var(--space-6);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-panel);
+  color: var(--color-text);
+  background: var(--color-background-secondary);
+}
+.momentia-ui .momentia-loader {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.momentia-ui .momentia-loader-indicator {
+  display: inline-block;
+  width: var(--space-4);
+  height: var(--space-4);
+  border: var(--focus-width) solid currentColor;
+  border-inline-end-color: transparent;
+  border-radius: 50%;
+  animation: momentia-spin var(--motion-enter) linear infinite;
+}
+@keyframes momentia-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.momentia-ui :where(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-heading);
+  text-wrap: balance;
+}
+
+.momentia-ui :where(button, input, select, textarea) {
+  font: inherit;
+}
+
+.momentia-ui :focus-visible {
+  outline: var(--focus-width) solid var(--color-accent);
+  outline-offset: var(--focus-offset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .momentia-ui {
+    --motion-fast: 0ms;
+    --motion-standard: 0ms;
+    --motion-enter: 0ms;
+    --motion-distance: 0rem;
+  }
+
+  .momentia-ui,
+  .momentia-ui *,
+  .momentia-ui *::before,
+  .momentia-ui *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

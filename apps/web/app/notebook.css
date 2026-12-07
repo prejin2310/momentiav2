@@ -1,0 +1,2296 @@
+/* Reference-led scrapbook skin. Product artwork keeps its independent invitation palette. */
+body.momentia-ui {
+  padding: 0;
+  background: var(--scrap-paper);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.scrapbook-site {
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+  margin-inline: 0;
+  background-color: var(--scrap-paper);
+  color: var(--scrap-ink);
+  border: 0;
+}
+.scrapbook-site .page-container {
+  max-width: 1480px;
+  padding-inline: clamp(20px, 5vw, 80px);
+}
+.scrapbook-site .home-section,
+.scrapbook-site .closing-section,
+.scrapbook-site .site-footer,
+.scrapbook-site .hero-section {
+  background: transparent;
+  border: 0;
+}
+.scrapbook-site .home-section {
+  padding-block: 76px;
+}
+.scrapbook-site .site-header {
+  background: var(--scrap-paper);
+  border-bottom: 1px solid var(--scrap-rule);
+}
+.scrapbook-site .header-inner {
+  height: 80px;
+  gap: 18px;
+}
+.scrapbook-site .brand {
+  font-size: 1.5rem;
+  letter-spacing: -0.06em;
+  color: var(--color-wordmark-violet);
+  gap: 0;
+}
+.scrapbook-site .brand-period {
+  display: inline-block;
+  width: 0.13em;
+  height: 0.13em;
+  margin-left: 0.055em;
+  vertical-align: baseline;
+  background: var(--color-wordmark-stop);
+  border-radius: 0;
+}
+.scrapbook-site .desktop-navigation {
+  margin-left: 10px;
+  margin-right: auto;
+  gap: 4px;
+}
+.scrapbook-site .nav-link {
+  display: inline-flex;
+  gap: 7px;
+  padding: 8px 12px;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--scrap-ink);
+}
+
+.scrapbook-site .nav-link::after {
+  bottom: 7px;
+  left: 12px;
+  right: 12px;
+  width: auto;
+  background: currentColor;
+}
+.scrapbook-site .header-actions {
+  gap: 7px;
+}
+.scrapbook-site .header-actions .theme-toggle-compact {
+  border-radius: 50%;
+  min-width: 36px;
+  min-height: 36px;
+  background: var(--scrap-mint);
+  color: var(--scrap-sticker-ink);
+  border: 1px solid var(--scrap-sticker-ink);
+}
+.scrapbook-site .sign-in {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  letter-spacing: 0;
+}
+.scrapbook-site .momentia-button {
+  border-radius: 0;
+  box-shadow: none;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0;
+  text-transform: none;
+  min-height: 44px;
+}
+.scrapbook-site .momentia-button[data-variant="primary"] {
+  background: var(--scrap-ink);
+  border-color: var(--scrap-ink);
+  color: var(--scrap-ink-inverse);
+  padding: 7px 18px 7px 7px;
+  gap: 13px;
+}
+.scrapbook-site .momentia-button[data-variant="primary"] > svg {
+  order: -1;
+  padding: 6px;
+  box-sizing: content-box;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+.scrapbook-site .momentia-button[data-variant="outline"] {
+  border-color: var(--scrap-ink);
+  background: transparent;
+  color: var(--scrap-ink);
+}
+.scrapbook-site .momentia-button[data-variant="outline"]:hover {
+  background: var(--scrap-yellow);
+  color: var(--scrap-sticker-ink);
+}
+.scrapbook-site .text-link {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.scrapbook-site .eyebrow {
+  font-family: var(--font-hand);
+  font-size: 1.25rem;
+  letter-spacing: 0;
+  color: var(--scrap-ink);
+  margin-bottom: 14px;
+}
+.scrapbook-site .section-heading h2,
+.scrapbook-site .faq-introduction h2 {
+  font-family: var(--font-scrap-display);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+  text-transform: none;
+}
+.scrapbook-site .section-description {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--scrap-ink);
+  max-width: 38rem;
+}
+.scrapbook-site .section-heading {
+  align-items: flex-end;
+  margin-bottom: 36px;
+}
+.notebook-hero {
+  position: relative;
+  min-height: 0;
+  padding-top: clamp(80px, 7vw, 112px) !important;
+  padding-bottom: 64px !important;
+}
+.notebook-hero-content {
+  position: relative;
+  text-align: center;
+}
+.notebook-intro {
+  font: 400 clamp(1.5rem, 2.2vw, 1.75rem)/1.35 var(--font-hand);
+  color: var(--scrap-ink);
+}
+.notebook-title-wrap {
+  position: relative;
+  width: fit-content;
+  max-width: 78%;
+  margin: 15px auto 0;
+}
+.notebook-title-box {
+  position: relative;
+  padding: 2px 24px 8px;
+  border: 1.5px solid var(--scrap-orange);
+  transform: rotate(-1deg);
+}
+.notebook-title-box h1 {
+  font-family: var(--font-heading);
+  font-weight: 650;
+  text-transform: none;
+  font-size: clamp(2.5rem, 10.5vw, 9rem);
+  letter-spacing: -0.06em;
+  line-height: 1.15;
+  color: var(--scrap-ink);
+  transform: rotate(1deg);
+}
+.selection-corner {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  background: var(--scrap-orange);
+}
+.corner-tl {
+  top: -3px;
+  left: -3px;
+}
+.corner-tr {
+  top: -3px;
+  right: -3px;
+}
+.corner-bl {
+  bottom: -3px;
+  left: -3px;
+}
+.corner-br {
+  bottom: -3px;
+  right: -3px;
+}
+.title-sticker {
+  position: absolute;
+  z-index: 2;
+  font-size: 0.8125rem;
+  text-transform: none;
+  letter-spacing: 0.04em;
+  border-radius: 16px;
+  box-shadow: 0 3px 0 rgb(0 0 0 / 7%);
+  border: 3px solid var(--scrap-paper);
+  white-space: nowrap;
+}
+.title-sticker-left {
+  top: -27px;
+  left: -72px;
+  transform: rotate(-2deg);
+}
+.title-sticker-right {
+  top: -22px;
+  right: -88px;
+  transform: rotate(2deg);
+}
+.title-annotation {
+  position: absolute;
+  bottom: -20px;
+  display: flex;
+  align-items: center;
+  z-index: 2;
+}
+.title-annotation .paper-sticker {
+  font-family: var(--font-hand);
+  font-size: 1rem;
+  padding: 8px 14px;
+  box-shadow: 0 3px 6px rgb(0 0 0 / 8%);
+}
+.title-annotation svg {
+  width: 40px;
+  height: 35px;
+}
+.annotation-left {
+  left: -112px;
+  transform: rotate(-3deg);
+}
+.annotation-right {
+  right: -119px;
+  transform: rotate(3deg);
+}
+.notebook-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font: 600 0.8125rem/1.5 var(--font-body);
+  letter-spacing: 0.02em;
+  margin-top: 26px;
+  flex-wrap: wrap;
+}
+.notebook-status > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--scrap-blue);
+}
+.notebook-hero-statement {
+  position: relative;
+  max-width: 650px;
+  margin: 38px auto 16px;
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 3.15vw, 2.7rem);
+  font-weight: 650;
+  line-height: 1.26;
+  letter-spacing: -0.045em;
+  color: var(--scrap-ink);
+}
+.notebook-hero-statement em {
+  font-style: normal;
+}
+.statement-flower {
+  display: inline-flex;
+  color: var(--scrap-pink);
+  margin-left: 9px;
+  vertical-align: middle;
+}
+.statement-flower svg {
+  fill: var(--scrap-pink);
+  stroke: var(--scrap-sticker-ink);
+  stroke-width: 1px;
+}
+.statement-heart {
+  display: inline;
+  vertical-align: middle;
+  margin-left: 9px;
+  color: #16846b;
+}
+.notebook-hero-description {
+  max-width: 490px;
+  margin: 0 auto;
+  font-family: var(--font-hand);
+  color: var(--scrap-ink);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+.notebook-hero-description mark {
+  padding-inline: 0.15em;
+  border-radius: 2px;
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  font-weight: 700;
+}
+.notebook-hero-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 24px;
+}
+.notebook-hand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.notebook-polaroids {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hero-polaroid {
+  position: absolute;
+  width: 136px;
+  pointer-events: auto;
+  transition: transform var(--motion-enter) var(--motion-ease);
+}
+.polaroid-left {
+  left: 2%;
+  top: 190px;
+  transform: rotate(-5deg);
+}
+.polaroid-right {
+  right: 2%;
+  top: 180px;
+  transform: rotate(5deg);
+}
+.polaroid-left:hover {
+  transform: rotate(-3deg) translateY(-3px);
+}
+.polaroid-right:hover {
+  transform: rotate(3deg) translateY(-3px);
+}
+.notebook-preview-photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 162px;
+  padding: 0;
+  border: 0;
+  background: var(--scrap-photo-paper);
+  overflow: hidden;
+  cursor: pointer;
+}
+.notebook-preview-photo > img {
+  object-fit: cover;
+  transition: transform var(--motion-enter) var(--motion-ease);
+}
+.notebook-preview-photo:hover > img {
+  transform: scale(1.03);
+}
+.invitation-polaroid {
+  height: auto;
+}
+.hero-polaroid figcaption {
+  font-size: 0.8125rem;
+}
+.notebook-doodle {
+  position: absolute;
+  color: var(--scrap-yellow);
+  pointer-events: none;
+}
+.notebook-doodle-one {
+  left: 18%;
+  top: 195px;
+}
+.notebook-doodle-two {
+  right: 17%;
+  bottom: 10px;
+  color: var(--scrap-pink);
+}
+.notebook-section-scribble {
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  color: var(--color-text-secondary);
+  opacity: 0.45;
+  pointer-events: none;
+}
+.notebook-about {
+  position: relative;
+}
+.notebook-margin-note {
+  font: 400 1.25rem/1 var(--font-hand);
+  margin-bottom: 34px;
+  transform: rotate(-3deg);
+  width: fit-content;
+}
+.notebook-outline-heading {
+  display: block;
+  width: fit-content;
+  margin: 0 auto 36px !important;
+  padding: 7px 14px;
+  border: 1px solid var(--scrap-ink);
+  font-family: var(--font-heading) !important;
+  font-size: 1.125rem !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.03em !important;
+  transform: rotate(-1deg);
+}
+.notebook-about-board {
+  position: relative;
+  min-height: 430px;
+  padding-bottom: 30px;
+}
+.notebook-about-copy {
+  max-width: 590px;
+  margin-inline: auto;
+  text-align: center;
+}
+.notebook-about-copy > p {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 1.4vw, 1.1875rem);
+  line-height: 1.85;
+}
+.notebook-benefit-stickers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin-top: 26px;
+}
+.notebook-benefit-stickers .paper-sticker {
+  font-family: var(--font-heading);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  min-height: 39px;
+  letter-spacing: -0.025em;
+  max-width: 100%;
+}
+.notebook-benefit-stickers li:nth-child(2n) {
+  transform: rotate(1deg);
+}
+.notebook-benefit-stickers li:nth-child(2n + 1) {
+  transform: rotate(-1deg);
+}
+.about-photo {
+  position: absolute;
+  width: 155px;
+}
+.about-photo-left {
+  left: 0;
+  top: 65px;
+  transform: rotate(-4deg);
+}
+.about-photo-right {
+  right: 0;
+  top: 10px;
+  transform: rotate(4deg);
+}
+.about-photo-image {
+  position: relative;
+  height: 190px;
+}
+.about-photo-image img {
+  object-fit: cover;
+}
+.scrapbook-site .occasion-section {
+  padding-top: 40px;
+}
+
+.scrapbook-site .occasion-section .rail-controls {
+  display: none;
+}
+.scrapbook-site .rail-controls .icon-button {
+  border-radius: 0;
+  border-color: var(--scrap-ink);
+}
+.scrapbook-site .design-filters {
+  margin-bottom: 50px;
+  gap: 5px;
+}
+.scrapbook-site .design-filters button {
+  font: 600 0.8125rem/1.2 var(--font-body);
+  letter-spacing: 0.04em;
+  text-transform: none;
+  border-radius: 0;
+  color: var(--scrap-ink);
+}
+.scrapbook-site .design-filters button[aria-pressed="true"] {
+  background: var(--scrap-yellow);
+  color: var(--scrap-sticker-ink);
+  border-color: transparent;
+}
+.scrapbook-site .collection-note {
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+}
+.scrapbook-site .process-visual-panel {
+  border: 1px solid var(--scrap-ink);
+  border-radius: 0;
+  background: var(--scrap-paper);
+}
+.scrapbook-site .process-chapters > button {
+  border-bottom-color: var(--scrap-rule);
+}
+.scrapbook-site .chapter-number {
+  font-family: var(--font-hand);
+  color: var(--scrap-ink);
+}
+.scrapbook-site .chapter-title {
+  font-weight: 600;
+}
+.scrapbook-site .process-chapters > button[data-active="true"] .chapter-number {
+  background: var(--scrap-yellow);
+  color: var(--scrap-sticker-ink);
+  padding: 3px 6px;
+  transform: rotate(-4deg);
+}
+.scrapbook-site .chapter-ink {
+  background: var(--scrap-ink);
+}
+.scrapbook-site .process-scene-caption {
+  font-family: var(--font-hand);
+  font-size: 1.5rem;
+  font-style: normal;
+}
+.scrapbook-site .process-editorial-bottom > p {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.scrapbook-site .studio-window {
+  border-radius: 0;
+  border-color: var(--scrap-ink);
+  box-shadow: 5px 5px 0 var(--scrap-lavender);
+}
+.scrapbook-site .studio-toolbar {
+  background: var(--scrap-yellow);
+  color: var(--scrap-sticker-ink);
+  border-bottom-color: var(--scrap-sticker-ink);
+}
+.scrapbook-site .studio-brand {
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+}
+.scrapbook-site .studio-demo-label {
+  border: 1px solid var(--scrap-sticker-ink);
+  color: var(--scrap-sticker-ink);
+  border-radius: 0;
+  background: transparent;
+}
+.scrapbook-site .studio-canvas {
+  background: var(--scrap-mint);
+}
+.scrapbook-site .studio-canvas-label {
+  color: var(--scrap-sticker-ink);
+  font-family: var(--font-body);
+}
+.scrapbook-site .studio-canvas .studio-canvas-invitation {
+  position: relative;
+}
+.scrapbook-site .studio-canvas .studio-canvas-invitation::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: -7px;
+  left: calc(50% - 25px);
+  width: 50px;
+  height: 16px;
+  background: var(--scrap-tape-yellow);
+  opacity: 0.8;
+  transform: rotate(-7deg);
+}
+.scrapbook-site .studio-mobile-preview > p {
+  font-family: var(--font-hand);
+  font-size: 1rem;
+}
+.scrapbook-site .studio-bottom p {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.scrapbook-site .accordion-item {
+  border-bottom-color: var(--scrap-rule);
+}
+.scrapbook-site .accordion-item[data-open="true"] h3 > button > span {
+  text-decoration: underline;
+  text-decoration-color: var(--scrap-yellow);
+  text-decoration-thickness: 7px;
+  text-underline-offset: -3px;
+}
+.scrapbook-site .faq-introduction > p:not(.eyebrow) {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--scrap-ink);
+  line-height: 1.8;
+}
+.scrapbook-site .faq-flower {
+  color: var(--scrap-pink);
+  opacity: 1;
+}
+.notebook-closing {
+  position: relative;
+  padding-block: 90px 100px;
+  text-align: center;
+}
+.notebook-closing > .page-container {
+  position: relative;
+}
+.notebook-smile {
+  display: block;
+  width: fit-content;
+  margin: 18px auto 10px;
+  color: var(--scrap-sticker-ink);
+}
+.notebook-smile svg {
+  fill: var(--scrap-yellow);
+}
+.notebook-closing h2 {
+  font: 700 clamp(2rem, 5.5vw, 4.5rem)/1.15 var(--font-heading) !important;
+  letter-spacing: -0.02em !important;
+  color: var(--scrap-ink);
+  font-size: clamp(2rem, 5.5vw, 4.5rem) !important;
+}
+.notebook-closing-line {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.8;
+  max-width: 460px;
+  margin: 16px auto 26px;
+}
+.notebook-closing-note {
+  font: 400 1.125rem/1.4 var(--font-hand);
+  margin-top: 18px;
+}
+.closing-photo {
+  position: absolute;
+  top: 42px;
+  width: 132px;
+}
+.closing-photo-left {
+  left: 5%;
+  transform: rotate(-6deg);
+}
+.closing-photo-right {
+  right: 5%;
+  transform: rotate(6deg);
+}
+.scrapbook-site .site-footer {
+  padding-top: 45px;
+  border-top: 1px solid var(--scrap-rule);
+}
+.scrapbook-site .footer-column h3 {
+  font: 600 0.8125rem/1.3 var(--font-body);
+  text-transform: none;
+  letter-spacing: 0.08em;
+}
+.scrapbook-site .footer-brand > p {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--scrap-ink);
+  line-height: 1.8;
+}
+.scrapbook-site .footer-signature {
+  font-family: var(--font-scrap-display);
+  text-transform: none;
+  font-size: clamp(4rem, 15vw, 13rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--scrap-ink);
+  -webkit-text-stroke: 0;
+  text-align: center;
+}
+.scrapbook-site .footer-signature > span {
+  color: var(--scrap-pink);
+}
+.scrapbook-site .footer-bottom,
+.scrapbook-site .footer-legal,
+.scrapbook-site .photo-credit {
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  letter-spacing: 0.01em;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .notebook-title-box {
+    animation: notebook-place var(--motion-ceremony) var(--motion-ease) both;
+  }
+  .hero-polaroid {
+    animation: notebook-photo var(--motion-ceremony) var(--motion-ease) both;
+  }
+  .statement-flower {
+    transition: transform var(--motion-ceremony) var(--motion-ease);
+  }
+  .notebook-hero-statement:hover .statement-flower {
+    transform: rotate(55deg);
+  }
+}
+@keyframes notebook-place {
+  from {
+    transform: translateY(12px) rotate(-1deg);
+  }
+  to {
+    transform: translateY(0) rotate(-1deg);
+  }
+}
+@keyframes notebook-photo {
+  from {
+    translate: 0 10px;
+  }
+  to {
+    translate: 0 0;
+  }
+}
+@media (max-width: 1100px) {
+  body.momentia-ui {
+    padding: 0;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+  .notebook-title-box h1 {
+    font-size: clamp(2.5rem, 10.5vw, 9rem);
+    font-weight: 650;
+    line-height: 1.15;
+    letter-spacing: -0.06em;
+  }
+  .hero-polaroid {
+    width: 115px;
+  }
+  .polaroid-left {
+    left: 0;
+    top: 190px;
+  }
+  .polaroid-right {
+    right: 0;
+    top: 180px;
+  }
+  .notebook-preview-photo {
+    height: 142px;
+  }
+  .invitation-polaroid {
+    height: auto;
+  }
+  .notebook-hero-statement {
+    max-width: 530px;
+    font-size: 2.05rem;
+  }
+  .notebook-about-copy {
+    max-width: 500px;
+  }
+  .about-photo {
+    width: 120px;
+  }
+  .about-photo-image {
+    height: 155px;
+  }
+  .notebook-about-copy > p {
+    font-size: clamp(1rem, 1.4vw, 1.1875rem);
+    font-family: var(--font-body);
+    line-height: 1.85;
+  }
+  .notebook-about-board {
+    min-height: 470px;
+  }
+  .closing-photo {
+    width: 105px;
+  }
+  .closing-photo-left {
+    left: 2%;
+  }
+  .closing-photo-right {
+    right: 2%;
+  }
+}
+@media (max-width: 767px) {
+  body.momentia-ui {
+    padding: 0;
+    background-size: 40px 40px;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+  .scrapbook-site .page-container {
+    padding-inline: 24px;
+  }
+  .scrapbook-site .home-section {
+    padding-block: 56px;
+  }
+  .scrapbook-site .header-inner {
+    height: 60px;
+    gap: 10px;
+  }
+  .scrapbook-site .brand {
+    font-size: 1.375rem;
+  }
+  .scrapbook-site .header-actions .theme-toggle-compact {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .scrapbook-site .section-heading h2,
+  .scrapbook-site .faq-introduction h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.045em;
+  }
+  .scrapbook-site .section-description {
+    font-size: 1rem;
+    font-family: var(--font-body);
+    line-height: 1.8;
+  }
+  .notebook-hero {
+    padding-top: var(--space-8) !important;
+    min-height: 0;
+    padding-bottom: var(--space-8) !important;
+  }
+  .notebook-title-box h1 {
+    font-size: clamp(3rem, 16vw, 7rem);
+    font-weight: 650;
+    line-height: 1.15;
+    letter-spacing: -0.06em;
+  }
+  .notebook-title-box {
+    padding: 2px var(--space-3) 8px;
+  }
+  .notebook-title-wrap {
+    max-width: 100%;
+    margin-top: calc(var(--space-16) + var(--space-2));
+    margin-bottom: var(--space-16);
+  }
+  .title-sticker {
+    max-width: 47%;
+    padding: 5px 9px;
+    font-size: 0.75rem;
+    line-height: 1.3;
+    letter-spacing: 0;
+    white-space: normal;
+    box-shadow: none;
+  }
+  .title-sticker-left {
+    left: -4px;
+    top: -48px;
+  }
+  .title-sticker-right {
+    right: -4px;
+    top: -48px;
+  }
+  .title-annotation {
+    display: flex;
+    bottom: -40px;
+    pointer-events: none;
+  }
+  .title-annotation .paper-sticker {
+    font-size: 0.875rem;
+    line-height: 1.2;
+    padding: 5px 8px;
+    white-space: nowrap;
+  }
+  .title-annotation svg {
+    width: 24px;
+    height: 32px;
+    flex-shrink: 0;
+  }
+  .annotation-left {
+    left: 0;
+  }
+  .annotation-right {
+    right: 0;
+  }
+  .notebook-status {
+    font-size: 0.8125rem;
+    letter-spacing: 0.02em;
+    margin-top: 32px;
+    flex-wrap: wrap;
+  }
+  .notebook-hero-statement {
+    max-width: 450px;
+    font-size: clamp(1.65rem, 4.8vw, 2.2rem);
+    margin-top: 30px;
+  }
+  .statement-flower svg {
+    width: 26px;
+  }
+  .statement-heart {
+    width: 23px;
+  }
+  .notebook-hero-description {
+    max-width: 420px;
+    font-size: 1.5rem;
+  }
+  .notebook-polaroids {
+    display: none;
+  }
+  .hero-polaroid {
+    position: relative;
+    grid-row: 3;
+    align-self: center;
+    top: auto;
+    left: auto;
+    right: auto;
+    width: 100%;
+    margin-block: 28px;
+    padding: 5px 5px 0;
+  }
+  .polaroid-left {
+    grid-column: 1;
+  }
+  .polaroid-right {
+    grid-column: 3;
+  }
+  .hero-polaroid figcaption {
+    display: none;
+  }
+  .hero-polaroid .paper-tape {
+    width: 28px;
+    height: 11px;
+  }
+  .hero-polaroid .paper-tape-start {
+    left: -6px;
+  }
+  .hero-polaroid .paper-tape-end {
+    right: -6px;
+  }
+  .notebook-preview-photo {
+    height: auto;
+    aspect-ratio: 0.72;
+  }
+  .invitation-polaroid {
+    height: auto;
+  }
+  .notebook-doodle {
+    display: none;
+  }
+  .notebook-doodle-two {
+    right: 0;
+    bottom: 15px;
+  }
+  .notebook-about-board {
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    padding-bottom: 0;
+  }
+  .notebook-about-copy {
+    grid-row: 1;
+    grid-column: 1/-1;
+    max-width: 100%;
+  }
+  .notebook-about-copy > p {
+    font-size: clamp(1rem, 1.4vw, 1.1875rem);
+    font-family: var(--font-body);
+    line-height: 1.85;
+  }
+  .about-photo {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    justify-self: center;
+    width: 130px;
+  }
+  .about-photo-image {
+    height: 155px;
+  }
+  .notebook-benefit-stickers .paper-sticker {
+    font-size: 0.8125rem;
+    min-height: 36px;
+    gap: 5px;
+    padding-inline: 13px;
+  }
+  .notebook-benefit-stickers svg {
+    width: 14px;
+  }
+  .notebook-outline-heading {
+    font-size: 1rem !important;
+    margin-bottom: 30px !important;
+  }
+  .notebook-margin-note {
+    font-size: 1.125rem;
+    margin-bottom: 25px;
+  }
+  .notebook-closing {
+    padding-block: 70px !important;
+  }
+  .notebook-closing h2 {
+    font-size: clamp(2rem, 5.5vw, 4.5rem) !important;
+    font: 700 clamp(2rem, 5.5vw, 4.5rem)/1.15 var(--font-heading) !important;
+  }
+  .notebook-closing-line {
+    max-width: 310px;
+    font-size: 1rem;
+    font-family: var(--font-body);
+    line-height: 1.8;
+  }
+  .closing-photo {
+    display: none;
+  }
+  .scrapbook-site .footer-signature {
+    font-size: 18vw;
+    font-weight: 700;
+  }
+}
+@media (max-width: 479px) {
+  body.momentia-ui {
+    padding: 0;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+  .scrapbook-site .page-container {
+    padding-inline: 20px;
+  }
+  .notebook-title-box h1 {
+    font-size: clamp(3rem, 16vw, 7rem);
+    font-weight: 650;
+    line-height: 1.15;
+    letter-spacing: -0.06em;
+  }
+
+  .notebook-status {
+    font-size: 0.8125rem;
+    gap: 5px;
+    letter-spacing: 0.02em;
+    flex-wrap: wrap;
+  }
+  .notebook-status > span {
+    width: 5px;
+    height: 5px;
+  }
+  .notebook-hero-statement {
+    font-size: 1.7rem;
+  }
+  .notebook-hero-actions {
+    gap: 10px;
+  }
+  .notebook-hand-link {
+    font-size: 0.9375rem;
+    font-family: var(--font-body);
+  }
+  .notebook-intro {
+    font-size: 1.5rem;
+  }
+  .notebook-about-copy > p {
+    font-size: clamp(1rem, 1.4vw, 1.1875rem);
+    font-family: var(--font-body);
+    line-height: 1.85;
+  }
+  .about-photo {
+    width: 110px;
+  }
+  .about-photo-image {
+    height: 140px;
+  }
+  .scrapbook-site .studio-demo-label {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scrapbook-site *,
+  .scrapbook-site *::before,
+  .scrapbook-site *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1000px) {
+  .notebook-about-copy {
+    max-width: calc(100% - 270px);
+  }
+  .notebook-about-copy > p {
+    font-size: clamp(1rem, 1.4vw, 1.1875rem);
+    font-family: var(--font-body);
+    line-height: 1.85;
+  }
+  .notebook-about-board {
+    min-height: 510px;
+  }
+}
+
+/* Mobile navigation and invitation catalog. */
+.scrapbook-site .site-header {
+  position: relative;
+  z-index: 40;
+}
+.scrapbook-site .header-actions {
+  margin-left: auto;
+  gap: 8px;
+}
+.scrapbook-site .nav-link {
+  min-height: 44px;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.scrapbook-site .nav-link:hover {
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+.scrapbook-site .sign-in {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding-inline: 12px;
+  white-space: nowrap;
+}
+.occasion-dropdown {
+  position: relative;
+}
+.occasion-dropdown summary {
+  list-style: none;
+  cursor: pointer;
+}
+.occasion-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+.occasion-dropdown[open] > summary > svg:last-child {
+  transform: rotate(180deg);
+}
+.occasion-dropdown-panel {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  width: 230px;
+  padding: 8px;
+  background: var(--color-background);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  box-shadow: var(--shadow-subtle);
+}
+.occasion-dropdown-panel a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 10px 12px;
+  font-size: 0.875rem;
+  border-radius: 4px;
+}
+.occasion-dropdown-panel a:hover {
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+.template-search-modal {
+  width: min(600px, calc(100% - 24px));
+}
+.template-search {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.template-search .momentia-input {
+  width: 100%;
+  font-size: 1rem;
+}
+.search-result-count {
+  color: var(--color-text-secondary);
+  font-size: 0.8125rem;
+}
+.search-results {
+  max-height: min(320px, 42svh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.search-results a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  padding: 12px;
+  border-bottom: 1px solid var(--color-border);
+  gap: 16px;
+}
+.search-results a:hover {
+  background: var(--color-accent-soft);
+}
+.search-results strong,
+.search-results small {
+  display: block;
+}
+.search-results strong {
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+.search-results small {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  margin-top: 3px;
+}
+.search-empty,
+.catalog-empty {
+  padding: 24px 0;
+  color: var(--color-text-secondary);
+}
+.homepage-grid {
+  --grid-opacity: 0.65;
+  --grid-line-spacing: clamp(32px, 4vw, 56px);
+  z-index: 0;
+}
+.scrapbook-site > .homepage,
+.scrapbook-site > .site-footer {
+  position: relative;
+  z-index: 1;
+}
+.hero-highlights {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin: 42px auto 24px;
+  padding: 0;
+  list-style: none;
+  max-width: 680px;
+}
+.hero-highlights li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 12px;
+  min-height: 36px;
+  min-width: 0;
+  max-width: 100%;
+  border-radius: var(--radius-control);
+  background: var(--color-label-mint);
+  color: var(--color-label-mint-ink);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-align: center;
+}
+.hero-highlights li:nth-child(2) {
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+.hero-highlights li:nth-child(3) {
+  background: var(--color-label-rose);
+  color: var(--color-label-rose-ink);
+}
+.hero-highlights li > span {
+  min-width: 0;
+}
+.hero-highlights svg {
+  color: currentColor;
+  flex-shrink: 0;
+}
+.notebook-hero-description {
+  max-width: 470px;
+}
+.scrapbook-site .occasion-section {
+  padding-block: 76px 48px;
+}
+.scrapbook-site .occasion-rail {
+  gap: 24px;
+  padding: 16px 12px 12px;
+}
+.scrapbook-site .design-filters {
+  margin-bottom: 28px;
+  overflow-x: auto;
+  flex-wrap: nowrap;
+  padding-bottom: 8px;
+}
+.scrapbook-site .design-filters button {
+  white-space: nowrap;
+  flex-shrink: 0;
+  min-height: 44px;
+}
+.scrapbook-site .theme-card {
+  min-width: 0;
+  padding: 12px 12px 16px;
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  scroll-margin-top: 32px;
+}
+.scrapbook-site .theme-card-visual {
+  aspect-ratio: 1.05;
+  border-radius: 5px;
+  padding: 36px 24px 24px;
+}
+.scrapbook-site .theme-card-visual::before {
+  display: none;
+}
+.scrapbook-site .theme-card-art {
+  width: 68%;
+}
+.scrapbook-site .theme-card-art .tape-photo {
+  padding-bottom: 8px;
+}
+.scrapbook-site .theme-card-badge {
+  padding: 4px 8px;
+  font: 500 0.75rem/1.4 var(--font-body);
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+.scrapbook-site .theme-card-description {
+  gap: 12px;
+  padding: 20px 4px 16px;
+  margin-bottom: 12px;
+  align-items: center;
+}
+.scrapbook-site .theme-card-category {
+  font-size: 0.8125rem;
+}
+.scrapbook-site .theme-card-description h3 {
+  font-size: clamp(1.0625rem, 1.4vw, 1.25rem);
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+.scrapbook-site .theme-card-price {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+.scrapbook-site .theme-card-actions {
+  gap: 8px;
+}
+.scrapbook-site .theme-card-actions .momentia-button {
+  min-height: 44px;
+  font-size: 0.8125rem;
+  gap: 6px;
+  padding-inline: 8px;
+}
+.scrapbook-site .theme-card-actions .momentia-button[data-variant="ghost"] {
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+.scrapbook-site
+  .theme-card-actions
+  .momentia-button[data-variant="ghost"]:hover {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+@media (max-width: 1100px) {
+  .scrapbook-site .mobile-navigation-modal {
+    max-height: calc(100dvh - 24px);
+    overflow-y: auto;
+  }
+  .scrapbook-site .mobile-navigation-modal nav .nav-link {
+    min-height: 60px;
+    width: 100%;
+    padding: 12px 0;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .scrapbook-site .mobile-navigation-modal nav .nav-link > svg {
+    margin: 0;
+    flex-shrink: 0;
+  }
+  .scrapbook-site
+    .mobile-navigation-modal
+    nav
+    .nav-link
+    > svg:last-child:not(:first-child) {
+    margin-left: auto;
+  }
+  .scrapbook-site .mobile-navigation-modal .occasion-dropdown-panel {
+    position: static;
+    width: 100%;
+    border: 0;
+    background: var(--color-background-secondary);
+    box-shadow: none;
+    padding: 8px 12px;
+  }
+  .scrapbook-site .mobile-navigation-modal .occasion-dropdown-panel a {
+    min-height: 48px;
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    letter-spacing: 0;
+  }
+}
+@media (max-width: 767px) {
+  .scrapbook-site .header-inner {
+    height: 68px;
+  }
+  .scrapbook-site .header-actions {
+    gap: 2px;
+  }
+  .scrapbook-site .sign-in {
+    padding-inline: 8px;
+    font-size: 0.8125rem;
+  }
+  .scrapbook-site .occasion-section {
+    padding-block: var(--space-6);
+  }
+  .scrapbook-site .occasion-rail {
+    grid-auto-columns: minmax(174px, 46vw);
+    scroll-snap-type: x mandatory;
+    padding: 16px 12px 20px;
+  }
+  .notebook-hero-content {
+    display: block;
+  }
+  .hero-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-2) var(--space-3);
+    margin: 0 auto var(--space-8);
+    max-width: 100%;
+  }
+  .notebook-hero-description {
+    max-width: 32ch;
+    margin-inline: auto;
+    line-height: 1.5;
+  }
+  .hero-highlights li {
+    padding: 7px 9px;
+    gap: 6px;
+    font-size: 0.75rem;
+    line-height: 1.45;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-highlights svg {
+    width: 14px;
+    margin-top: 0;
+  }
+  .notebook-hero-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    align-items: stretch;
+    gap: var(--space-3);
+    margin-top: var(--space-8);
+  }
+  .notebook-hero-actions > .momentia-button {
+    width: min(100%, 320px);
+  }
+  .scrapbook-site
+    .notebook-hero-actions
+    .momentia-button[data-variant="primary"] {
+    min-width: 0;
+    min-height: 56px;
+    padding: 8px;
+    gap: 8px;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    white-space: normal;
+  }
+  .scrapbook-site
+    .notebook-hero-actions
+    .momentia-button[data-variant="primary"]
+    > svg {
+    width: 14px;
+    height: 14px;
+    padding: 4px;
+  }
+  .notebook-hero-actions .notebook-hand-link {
+    display: none;
+    min-width: 0;
+    min-height: 56px;
+    justify-content: center;
+    gap: 6px;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    text-align: center;
+  }
+  .notebook-hero-actions .notebook-hand-link > svg:last-child {
+    display: none;
+  }
+  .notebook-hero-actions > a > span {
+    min-width: 0;
+  }
+}
+@media (max-width: 540px) {
+  .scrapbook-site .theme-card-visual {
+    aspect-ratio: 1.12;
+  }
+  .scrapbook-site .theme-card-description h3 {
+    font-size: 1.1875rem;
+  }
+  .scrapbook-site .header-search {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+}
+
+/* A single selected paper tab, shared by desktop and mobile navigation. */
+.scrapbook-site .nav-link {
+  --nav-paper: var(--scrap-yellow);
+}
+.scrapbook-site .nav-link[data-tone="1"] {
+  --nav-paper: var(--scrap-mint);
+}
+.scrapbook-site .nav-link[data-tone="2"] {
+  --nav-paper: var(--scrap-pink);
+}
+.scrapbook-site .nav-link[data-tone="3"] {
+  --nav-paper: var(--scrap-lavender);
+}
+.scrapbook-site .nav-link[data-active="true"],
+.scrapbook-site .nav-link[data-active="true"]:hover {
+  background: var(--nav-paper);
+  color: var(--scrap-sticker-ink);
+}
+.scrapbook-site .nav-link::after {
+  display: none;
+}
+.scrapbook-site .header-actions > button {
+  flex-shrink: 0;
+  touch-action: manipulation;
+}
+.scrapbook-site .theme-toggle-direct {
+  background: var(--scrap-mint);
+  color: var(--scrap-sticker-ink);
+  border: 1px solid var(--scrap-sticker-ink);
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+}
+.scrapbook-site .mobile-menu-button {
+  display: none;
+}
+@media (max-width: 1100px) {
+  .scrapbook-site .desktop-navigation {
+    display: none;
+  }
+  .scrapbook-site .mobile-menu-button {
+    display: inline-flex;
+  }
+  .scrapbook-site .mobile-navigation-modal nav .nav-link {
+    padding-inline: 12px;
+  }
+  .scrapbook-site .mobile-navigation-modal nav .nav-link[data-active="true"] {
+    border-bottom-color: transparent;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1100px) {
+  .scrapbook-site .occasion-rail {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  .scrapbook-site .occasion-section .rail-controls {
+    display: flex;
+    gap: 8px;
+  }
+}
+
+@media (min-width: 768px) {
+  .notebook-title-wrap {
+    margin-bottom: var(--space-4);
+  }
+}
+
+/* A compact catalog: four portrait cards on desktop, two columns on mobile. */
+.scrapbook-site .featured-section {
+  padding-block: 24px 40px;
+}
+.scrapbook-site .featured-section .section-heading {
+  margin-bottom: 20px;
+}
+.scrapbook-site .featured-section .eyebrow {
+  margin-bottom: 8px;
+}
+.scrapbook-site .featured-section .design-filters {
+  margin-bottom: 8px;
+  gap: 4px;
+}
+.catalog-result-meta {
+  margin-bottom: 14px;
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+.scrapbook-site .design-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+.design-grid:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 5px;
+}
+@media (max-width: 1100px) {
+  .scrapbook-site .design-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .scrapbook-site .featured-section {
+    padding-block: 24px 32px;
+  }
+  .scrapbook-site .featured-section .section-heading {
+    margin-bottom: 16px;
+  }
+  .scrapbook-site .featured-section .collection-note {
+    margin-top: 8px;
+  }
+  .scrapbook-site .design-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 12px;
+  }
+}
+
+/* How It Works belongs with the live customization demonstration. */
+.scrapbook-site .studio-section {
+  padding-block: 48px 56px;
+}
+.studio-guide {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-6);
+  padding: 0;
+  margin: var(--space-8) 0 var(--space-6);
+  list-style: none;
+  text-align: left;
+}
+.studio-guide li {
+  min-width: 0;
+  border-top: 1px solid var(--scrap-rule);
+  padding-top: var(--space-4);
+}
+.studio-guide .studio-guide-marker {
+  gap: 16px;
+  margin-bottom: 12px;
+  padding: 7px 10px;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+}
+.studio-guide h3 {
+  margin-bottom: 8px;
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.studio-guide p {
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+}
+.studio-editor-anchor {
+  scroll-margin-top: calc(var(--header-height) + 16px);
+}
+.scrapbook-site .studio-section .studio-stage {
+  margin-top: var(--space-6);
+}
+@media (max-width: 767px) {
+  .scrapbook-site .studio-section {
+    padding-block: 32px 40px;
+  }
+  .scrapbook-site .studio-section .heading-centered {
+    width: 100%;
+    text-align: left;
+  }
+  .scrapbook-site .studio-section .heading-centered > div {
+    width: 100%;
+    max-width: none;
+    margin-inline: 0;
+  }
+  .studio-guide {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+    margin-top: var(--space-6);
+  }
+  .studio-guide h3 {
+    font-size: 0.9375rem;
+    min-height: 2.9em;
+  }
+  .studio-guide p {
+    font-size: 0.8125rem;
+  }
+}
+
+/* A compact notebook FAQ replaces the separate benefits board. */
+.scrapbook-site .studio-section .section-heading {
+  margin-bottom: var(--space-4);
+}
+.scrapbook-site .studio-section .studio-bottom {
+  justify-content: flex-end;
+  margin-top: var(--space-6);
+}
+/* A taped note beside a punched-paper answer sheet. */
+.scrapbook-site .faq-paper-section {
+  padding-block: clamp(64px, 7vw, 104px);
+  background: var(--scrap-faq-surface);
+  border-block: 1px solid var(--scrap-faq-edge);
+}
+.faq-paper-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: start;
+  gap: clamp(28px, 5vw, 72px);
+}
+.scrapbook-site .faq-paper-section .faq-introduction {
+  position: relative;
+  min-width: 0;
+  padding: clamp(28px, 3.5vw, 48px);
+  background: var(--scrap-faq-note);
+  border: 1px solid var(--scrap-faq-edge);
+  border-bottom: 4px double var(--scrap-faq-edge);
+  scroll-margin-top: calc(var(--header-height) + 24px);
+}
+.faq-paper-section .faq-introduction::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: calc(50% - 46px);
+  width: 92px;
+  height: 24px;
+  background: var(--scrap-tape-yellow);
+  border-inline: 1px solid var(--scrap-faq-edge);
+  pointer-events: none;
+}
+.scrapbook-site .faq-paper-section .faq-introduction h2 {
+  max-width: 14ch;
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  line-height: 1.12;
+  letter-spacing: -0.055em;
+}
+.scrapbook-site .faq-paper-section .faq-introduction .eyebrow {
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+.scrapbook-site .faq-paper-section .faq-description {
+  max-width: 30ch;
+  margin-top: 20px;
+  color: var(--scrap-ink);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+.scrapbook-site .faq-paper-section .faq-studio-link {
+  margin-top: 28px;
+  border-radius: 0;
+}
+.faq-answer-sheet {
+  position: relative;
+  min-width: 0;
+  padding: 0 20px 8px 40px;
+  background: var(--scrap-paper);
+  border: 1px solid var(--scrap-faq-edge);
+  border-bottom: 4px double var(--scrap-faq-edge);
+}
+.faq-answer-sheet::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  left: 28px;
+  border-left: 1px solid var(--scrap-faq-edge);
+  pointer-events: none;
+}
+.faq-sheet-binding {
+  position: absolute;
+  inset-block: 24px;
+  left: 9px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.faq-sheet-binding span {
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--scrap-faq-edge);
+  border-radius: 50%;
+  background: var(--scrap-faq-surface);
+}
+.faq-sheet-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 18px 12px;
+  border-bottom: 1px solid var(--scrap-faq-edge);
+  font-family: var(--font-scrap-mono);
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.scrapbook-site .faq-answer-sheet .faq-question-list[data-variant="paper"] {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+.scrapbook-site
+  .faq-answer-sheet
+  .faq-question-list[data-variant="paper"]
+  .accordion-item {
+  border-color: var(--scrap-faq-edge);
+}
+.scrapbook-site
+  .faq-answer-sheet
+  .faq-question-list[data-variant="paper"]
+  h3
+  > button {
+  min-height: 72px;
+  padding-inline: 12px;
+  background: transparent;
+  color: var(--scrap-ink);
+}
+.scrapbook-site
+  .faq-answer-sheet
+  .faq-question-list[data-variant="paper"]
+  h3
+  > button:hover {
+  background: var(--scrap-faq-surface);
+}
+.scrapbook-site
+  .faq-answer-sheet
+  .faq-question-list[data-variant="paper"]
+  .accordion-number {
+  background: var(--scrap-yellow);
+  border: 0;
+  color: var(--scrap-sticker-ink);
+  font-family: var(--font-scrap-mono);
+}
+.scrapbook-site
+  .faq-answer-sheet
+  .faq-question-list[data-variant="paper"]
+  .accordion-item[data-open="true"]
+  > h3
+  > button,
+.scrapbook-site
+  .faq-answer-sheet
+  .faq-question-list[data-variant="paper"]
+  .accordion-item[data-open="true"]
+  > .accordion-panel {
+  background: var(--scrap-faq-surface);
+}
+.scrapbook-site
+  .faq-answer-sheet
+  .faq-question-list[data-variant="paper"]
+  .accordion-item
+  > h3
+  svg {
+  color: var(--scrap-ink);
+}
+.scrapbook-site
+  .faq-answer-sheet
+  .faq-question-list[data-variant="paper"]
+  .accordion-panel
+  p {
+  padding: 0 16px 20px 58px;
+  color: var(--scrap-ink);
+  font-size: 0.9375rem;
+  line-height: 1.8;
+}
+@media (max-width: 767px) {
+  .scrapbook-site .faq-paper-section {
+    padding-block: 48px;
+  }
+  .faq-paper-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .scrapbook-site .faq-paper-section .faq-introduction {
+    padding: 28px 24px;
+  }
+  .scrapbook-site .faq-paper-section .faq-introduction h2 {
+    font-size: clamp(2rem, 7vw, 2.75rem);
+  }
+  .scrapbook-site .faq-paper-section .faq-introduction .eyebrow {
+    margin-bottom: 12px;
+  }
+  .scrapbook-site .faq-paper-section .faq-description {
+    margin-top: 16px;
+  }
+  .scrapbook-site .faq-paper-section .faq-studio-link {
+    margin-top: 20px;
+  }
+  .faq-answer-sheet {
+    padding: 0 8px 4px 28px;
+  }
+  .faq-answer-sheet::before {
+    left: 20px;
+  }
+  .faq-sheet-binding {
+    left: 6px;
+  }
+  .faq-sheet-binding span {
+    width: 7px;
+    height: 7px;
+  }
+  .faq-sheet-heading {
+    padding: 16px 8px;
+    font-size: 0.5625rem;
+    letter-spacing: 0.04em;
+  }
+  .scrapbook-site
+    .faq-answer-sheet
+    .faq-question-list[data-variant="paper"]
+    h3
+    > button {
+    gap: 8px;
+    padding: 14px 8px;
+  }
+  .scrapbook-site
+    .faq-answer-sheet
+    .faq-question-list[data-variant="paper"]
+    .accordion-number {
+    width: 26px;
+    height: 26px;
+  }
+  .scrapbook-site
+    .faq-answer-sheet
+    .faq-question-list[data-variant="paper"]
+    .accordion-question {
+    font-size: 0.875rem;
+  }
+  .scrapbook-site
+    .faq-answer-sheet
+    .faq-question-list[data-variant="paper"]
+    .accordion-panel
+    p {
+    padding: 0 12px 18px 42px;
+    font-size: 0.875rem;
+  }
+}
+
+.section-heading-mark {
+  padding: 0.02em 0.12em;
+  border-radius: 3px;
+  background: var(--color-paper-violet);
+  color: var(--color-accent);
+  font-weight: inherit;
+}
+
+/* An editorial index: three navigation rows and a generous typographic sign-off. */
+.scrapbook-site .notebook-footer {
+  padding-block: var(--space-12) var(--space-4);
+  border-top: 1px solid var(--scrap-rule);
+}
+.footer-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-6);
+  padding-block: var(--space-4) var(--space-8);
+  text-align: center;
+}
+.footer-intro-copy {
+  max-width: 36rem;
+}
+.footer-hand-note {
+  margin-bottom: var(--space-3);
+  color: var(--color-text-secondary);
+  font-family: var(--font-hand);
+  font-size: 1.375rem;
+  line-height: 1.4;
+}
+.footer-intro h2 {
+  margin: 0;
+  color: var(--scrap-ink);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.055em;
+  text-wrap: balance;
+}
+.footer-welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-6);
+  justify-content: center;
+}
+.scrapbook-site .notebook-footer .footer-explore {
+  min-height: 44px;
+  background: var(--scrap-mint);
+  color: var(--scrap-sticker-ink);
+  border-color: transparent;
+}
+.scrapbook-site .notebook-footer .footer-explore:hover {
+  background: var(--scrap-yellow);
+}
+.scrapbook-site .notebook-footer .footer-share {
+  min-height: 44px;
+  border-color: var(--color-control-border);
+  color: var(--scrap-ink);
+  background: var(--color-background);
+}
+.scrapbook-site .notebook-footer .footer-share:hover {
+  background: var(--color-paper-violet);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+.footer-share-modal .momentia-modal-body {
+  display: grid;
+  gap: var(--space-6);
+}
+.footer-share-modal .momentia-modal-body > .momentia-button {
+  justify-self: end;
+}
+.footer-link-groups {
+  border-top: 1px solid var(--scrap-rule);
+}
+.footer-link-group {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: start;
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--scrap-rule);
+}
+.footer-link-group h3 {
+  margin: 0;
+  padding-top: 4px;
+}
+.footer-link-group .paper-sticker {
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  padding: 6px 12px;
+}
+.footer-link-group > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-8);
+}
+.footer-link-group a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 5px;
+  transition:
+    color var(--motion-fast) var(--motion-ease),
+    text-decoration-color var(--motion-fast) var(--motion-ease);
+}
+.footer-link-group a:hover {
+  color: var(--color-accent);
+  text-decoration-color: currentColor;
+}
+.footer-wordmark-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-block: var(--space-6) var(--space-4);
+}
+.footer-wordmark {
+  display: block;
+  min-height: 44px;
+  max-width: 100%;
+  color: var(--color-accent);
+  font-family: var(--font-heading);
+  font-size: clamp(3rem, 16vw, 15rem);
+  font-weight: 650;
+  letter-spacing: -0.075em;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.footer-colour-control {
+  position: absolute;
+  top: 8px;
+  right: 0;
+}
+.footer-colour-control[data-static="true"] {
+  visibility: hidden;
+}
+.scrapbook-site .notebook-footer .footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--scrap-rule);
+}
+.scrapbook-site .notebook-footer .footer-bottom > p {
+  font-size: 0.75rem;
+}
+.scrapbook-site .notebook-footer .footer-legal {
+  margin: 0;
+  gap: var(--space-6);
+}
+.scrapbook-site .notebook-footer .footer-top-link {
+  border-radius: 0;
+  background: var(--scrap-yellow);
+  border-color: transparent;
+  color: var(--scrap-sticker-ink);
+}
+.scrapbook-site .notebook-footer .photo-credit {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  min-height: 44px;
+  margin-top: var(--space-2);
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+.scrapbook-site .notebook-footer .photo-credit:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 767px) {
+  .scrapbook-site .notebook-footer {
+    padding-top: var(--space-8);
+  }
+  .footer-intro {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-6);
+  }
+  .footer-intro-copy {
+    max-width: 25rem;
+  }
+  .footer-welcome-actions {
+    width: 100%;
+    gap: var(--space-3);
+  }
+  .footer-welcome-actions .momentia-button {
+    flex: 1 1 150px;
+    justify-content: center;
+    font-size: 0.8125rem;
+    padding-inline: var(--space-3);
+  }
+  .footer-link-group {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2);
+  }
+  .footer-link-group > div {
+    column-gap: var(--space-6);
+  }
+  .footer-wordmark-wrap {
+    padding-top: var(--space-12);
+  }
+  .scrapbook-site .notebook-footer .footer-bottom {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    text-align: left;
+  }
+  .scrapbook-site .notebook-footer .footer-legal {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: flex-start;
+  }
+  .scrapbook-site .notebook-footer .footer-top-link {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .scrapbook-site .brand,
+  .footer-wordmark {
+    animation: footer-ink-colours var(--motion-colour-cycle) linear infinite;
+  }
+  .scrapbook-site .brand[data-paused="true"],
+  .footer-wordmark[data-paused="true"] {
+    animation-play-state: paused;
+  }
+}
+@keyframes footer-ink-colours {
+  0%,
+  100% {
+    color: var(--color-wordmark-violet);
+  }
+  17% {
+    color: var(--color-wordmark-mint);
+  }
+  34% {
+    color: var(--color-wordmark-pink);
+  }
+  51% {
+    color: var(--color-wordmark-yellow);
+  }
+  68% {
+    color: var(--color-wordmark-blue);
+  }
+  85% {
+    color: var(--color-wordmark-red);
+  }
+}
+
+/* The occasion edit: a ruled-paper folder on a contrasting stationery desk. */
+.scrapbook-site .occasion-section {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  padding-block: clamp(80px, 7vw, 112px) clamp(48px, 5vw, 72px);
+  background: var(--scrap-occasion-desk);
+}
+.occasion-folder {
+  --occasion-folder-gutter: clamp(12px, 2vw, 28px);
+  position: relative;
+  isolation: isolate;
+  margin-inline: calc(-1 * var(--occasion-folder-gutter));
+  padding: clamp(24px, 3vw, 40px) var(--occasion-folder-gutter) 20px;
+  background: var(--scrap-occasion-paper);
+  border: 1px solid var(--scrap-occasion-edge);
+  border-bottom: 4px double var(--scrap-occasion-edge);
+}
+.occasion-folder-tab {
+  position: absolute;
+  inset-block-end: 100%;
+  inset-inline-start: -1px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 8px 36px 8px 20px;
+  background: var(--scrap-yellow);
+  color: var(--scrap-sticker-ink);
+  clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 100%, 0 100%);
+  font-family: var(--font-scrap-mono);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.occasion-folder .occasion-folder-lines {
+  --color-grid-line: var(--scrap-occasion-rule);
+  --grid-vertical-line-color: transparent;
+  --grid-line-spacing: 32px;
+  --grid-opacity: 0.65;
+}
+.occasion-folder-content {
+  position: relative;
+  z-index: 1;
+}
+.scrapbook-site .occasion-folder .section-heading {
+  margin-bottom: 24px;
+}
+.scrapbook-site .occasion-folder .section-description {
+  color: var(--scrap-ink);
+}
+@media (max-width: 767px) {
+  .scrapbook-site .occasion-section {
+    padding-block: 64px 32px;
+  }
+  .occasion-folder {
+    --occasion-folder-gutter: 8px;
+    padding-block: 24px 8px;
+  }
+  .occasion-folder-tab {
+    min-height: 32px;
+    padding-inline: 14px 30px;
+    font-size: 0.625rem;
+  }
+  .scrapbook-site .occasion-folder .section-heading {
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+}
+
+/* Privacy copy follows the existing paper layout without changing the section skin. */
+.studio-privacy-note { max-width: 44rem; margin: 1.5rem auto; padding-block: 1rem; border-block: 1px solid var(--scrap-rule); text-align: center; }
+.studio-privacy-note h3 { margin: 0 0 0.5rem; color: var(--scrap-ink); font-family: var(--font-heading); font-size: 1.125rem; }
+.studio-privacy-note p { margin: 0.5rem 0; color: var(--color-text-secondary); font-size: 0.875rem; line-height: 1.7; }

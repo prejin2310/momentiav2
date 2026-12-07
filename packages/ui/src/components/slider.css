@@ -1,0 +1,41 @@
+﻿.momentia-slider {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.momentia-slider-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 36px;
+}
+.momentia-slider-heading label {
+  color: var(--color-text);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+.momentia-slider output {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+.momentia-slider input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: var(--control-min-size);
+  margin: 0;
+  padding: 0;
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+.momentia-slider input:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-control);
+}
+.momentia-slider input:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}

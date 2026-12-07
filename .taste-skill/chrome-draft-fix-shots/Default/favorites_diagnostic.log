@@ -1,0 +1,23 @@
+2026-12-06 17:33:31.549: [INFO] CurrentProfilePath: D:\Dev Space\momentiav2\.taste-skill\chrome-draft-fix-shots\Default
+2026-12-06 17:33:31.550: [INFO] Profiles total count: 1
+2026-12-06 17:33:31.550: [INFO] Profile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-draft-fix-shots\Default lastActive=null
+2026-12-06 17:33:31.550: [INFO] LastUsedProfileDir: D:\Dev Space\momentiav2\.taste-skill\chrome-draft-fix-shots\Default
+2026-12-06 17:33:31.550: [INFO] VisibilityChanged: 0
+2026-12-06 17:33:31.574: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 17:33:31.575: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 17:33:31.575: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 17:33:31.575: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 17:33:31.643: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 17:33:39.824: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 17:33:52.303: [INFO] CurrentProfilePath: D:\Dev Space\momentiav2\.taste-skill\chrome-draft-fix-shots\Default
+2026-12-06 17:33:52.303: [INFO] Profiles total count: 1
+2026-12-06 17:33:52.303: [INFO] Profile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-draft-fix-shots\Default lastActive=2026-12-06T17:33:31.560Z
+2026-12-06 17:33:52.303: [INFO] LastUsedProfileDir: D:\Dev Space\momentiav2\.taste-skill\chrome-draft-fix-shots\Default
+2026-12-06 17:33:52.303: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-draft-fix-shots\Default lastActive=2026-12-06T17:33:31.560Z
+2026-12-06 17:33:52.303: [INFO] VisibilityChanged: 0
+2026-12-06 17:33:52.335: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 17:33:52.335: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 17:33:52.335: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 17:33:52.335: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 17:33:52.336: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 17:34:00.323: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

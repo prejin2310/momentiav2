@@ -1,0 +1,28 @@
+{
+  "tool": "Built-in image_gen.imagegen",
+  "mode": "New standalone asset generation; six separate calls",
+  "lotus": {
+    "transparent_background": true,
+    "prompt": "Create a single premium wedding stationery decorative asset on a genuinely transparent background: a lush tall botanical arrangement of three pale pink lotus blossoms, two lotus buds on slender stems, and broad deep jade-green lotus leaves clustered at the bottom. Traditional Kerala Indian wedding invitation art, exquisitely detailed fine hand-painted gouache with delicate engraved petal veins, realistic botanical edges, rich but tasteful pink petals, ivory highlights, warm golden pollen. Composition tall narrow 2:3, flowers grow upward, all elements within frame, no cropping. This is ONE standalone side-border lotus bouquet meant to layer on an editable invitation, not an invitation layout. No text, letters, monograms, frames, background, drop shadow, checkerboard pattern or watermark. High-resolution clean alpha cutout."
+  },
+  "corner": {
+    "transparent_background": true,
+    "prompt": "A single luxury Indian Kerala wedding stationery floral corner ornament isolated on transparent background. Upper-left corner L-shaped arrangement, sweeping antique gold curling filigree tendrils mixed with deep green foliage, very small ivory jasmine flowers, two blush pink lotus flowers, tiny maroon accents. Fine gouache botanical painting with delicate gold engraving details, lush and ornate but delicate openwork, no solid backdrop. The long arms extend to the right and downward from the upper-left cluster, plenty of transparent space in the inner lower-right quadrant. All detail contained inside image edges, high resolution clean alpha. One separate decoration asset only, no invitation, no text, no frame around the full image, no watermark, no shadows."
+  },
+  "garland": {
+    "transparent_background": true,
+    "prompt": "One long hanging traditional Kerala wedding jasmine garland, isolated as a clean transparent PNG cutout. Thick strings of numerous detailed ivory-white jasmine flower buds bound closely with tiny touches of green, light pink lotus-bud tassel and antique gold bead tie at the very bottom. Vertical long slender composition, elegant slight natural curve, realistic hand-painted botanical gouache style for premium Indian wedding stationery, crisp detailed petals, warm ivory highlights and fine sage shadows. One standalone floral string, no extra objects, no text, no invitation layout, no background, no cast shadow, no checkerboard."
+  },
+  "lamp": {
+    "transparent_background": true,
+    "prompt": "One traditional Kerala nilavilakku brass oil lamp, full-length isolated on truly transparent background. Slender polished antique brass stem, graceful broad tiered round base, round shallow oil bowl with five tiny lit cotton wicks, classical ornamental finial, authentic elegant Kerala wedding lamp. Front three-quarter view, tasteful warm gold reflections, detailed painterly realism, heirloom engraved brass rather than cartoon. Tall narrow composition all contained, sharp alpha cutout, no floor, no people, no floral garland, no surrounding objects, no text, no watermark, no shadow backdrop. Premium wedding stationery decorative asset."
+  },
+  "petal": {
+    "transparent_background": true,
+    "prompt": "A single detached pale rose pink lotus flower petal isolated on genuinely transparent background, delicate curved elongated teardrop shape, fine pink veining and soft ivory edges, hand-painted botanical gouache detail for luxury Kerala wedding stationery. One petal only centered with empty transparent margins, no text, no composition, no other objects, no shadow, clean alpha cutout, high resolution."
+  },
+  "paper": {
+    "transparent_background": false,
+    "prompt": "Seamless tileable luxury ivory handmade wedding invitation paper background, flat orthographic scan. Extremely delicate low-contrast pale sage and antique beige paisley tendrils with fine Kerala Indian floral damask ornament printed on warm cream paper, subtle tactile cotton fibers, lots of light ivory negative space, softly faded traditional botanical pattern. Perfect even ambient light, no gradients, no border, no text, no flowers in foreground, no 3D objects, no shadows, seamless repeating material texture for a premium invitation website."
+  }
+}

@@ -1,0 +1,195 @@
+/* Portrait catalog layout. Invitation artwork keeps its own colours and type. */
+.momentia-ui .theme-card[data-layout="portrait"] {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 0;
+  box-shadow: var(--shadow-subtle);
+  background: var(--color-background);
+}
+.momentia-ui .theme-card[data-layout="portrait"] .theme-card-visual {
+  aspect-ratio: auto;
+  padding: 30px 0 0;
+  border-radius: 1px;
+  overflow: hidden;
+}
+.momentia-ui .theme-card[data-layout="portrait"] .theme-card-art {
+  width: 100%;
+  max-width: 100%;
+}
+.theme-card-thumbnail {
+  display: block;
+  aspect-ratio: 3 / 4;
+  width: 100%;
+  overflow: hidden;
+  background: var(--scrap-photo-paper);
+  border: 1px solid var(--color-border);
+}
+.theme-card-thumbnail > .invitation-art {
+  aspect-ratio: 3 / 4;
+  min-height: 100%;
+}
+.momentia-ui .theme-card[data-layout="portrait"] .theme-card-badge {
+  top: 9px;
+  left: 9px;
+  font-size: 0.6875rem;
+  padding: 3px 6px;
+}
+.momentia-ui .theme-card[data-layout="portrait"] .theme-card-zoom {
+  display: none;
+}
+.momentia-ui .theme-card[data-layout="portrait"] .theme-card-description {
+  display: block;
+  padding: 8px 2px;
+  margin-bottom: 6px;
+  flex: 1;
+}
+.momentia-ui .theme-card[data-layout="portrait"] .theme-card-category {
+  font-size: 0.75rem;
+  margin-bottom: 5px;
+}
+.momentia-ui .theme-card[data-layout="portrait"] .theme-card-description h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+  overflow-wrap: anywhere;
+}
+.momentia-ui .theme-card[data-layout="portrait"] .theme-card-price {
+  font-size: 0.875rem;
+  margin-top: 7px;
+}
+.momentia-ui .theme-card[data-layout="portrait"] .theme-card-actions {
+  justify-content: space-between;
+  gap: 8px;
+}
+.momentia-ui
+  .theme-card[data-layout="portrait"]
+  .theme-card-actions
+  .momentia-button {
+  flex: 0 1 auto;
+  min-width: 0;
+  min-height: var(--control-min-size);
+  padding: 7px 9px;
+  gap: 5px;
+  font-size: 0.75rem;
+  border-radius: 0;
+  font-weight: 600;
+  box-shadow: none;
+  white-space: normal;
+}
+@media (max-width: 767px) {
+  .momentia-ui .theme-card[data-layout="portrait"] {
+    padding: 5px 5px 8px;
+  }
+  .momentia-ui .theme-card[data-layout="portrait"] .theme-card-visual {
+    padding: 26px 0 0;
+  }
+  .momentia-ui .theme-card[data-layout="portrait"] .theme-card-badge {
+    top: 6px;
+    left: 5px;
+    font-size: 0.625rem;
+    padding: 2px 5px;
+  }
+  .momentia-ui .theme-card[data-layout="portrait"] .theme-card-description h3 {
+    font-size: 0.875rem;
+    min-height: 2.8em;
+  }
+  .momentia-ui .theme-card[data-layout="portrait"] .theme-card-category {
+    font-size: 0.6875rem;
+  }
+  .momentia-ui .theme-card[data-layout="portrait"] .theme-card-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .momentia-ui
+    .theme-card[data-layout="portrait"]
+    .theme-card-actions
+    .momentia-button {
+    width: 100%;
+  }
+  .momentia-ui
+    .theme-card[data-layout="portrait"]
+    .theme-card-actions
+    .momentia-button[data-variant="outline"]
+    svg {
+    display: none;
+  }
+}
+
+/* Editorial actions: a project link and a small paper tab. */
+.momentia-ui
+  .theme-card[data-layout="portrait"]
+  .theme-card-actions
+  .momentia-button[data-variant="outline"] {
+  justify-content: flex-start;
+  padding-inline: 2px;
+  border-color: transparent;
+  background: transparent;
+  color: var(--color-text);
+}
+.momentia-ui
+  .theme-card[data-layout="portrait"]
+  .theme-card-actions
+  .momentia-button[data-variant="outline"]
+  .theme-card-action-label {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.momentia-ui
+  .theme-card[data-layout="portrait"]
+  .theme-card-actions
+  .momentia-button[data-variant="outline"]:hover {
+  background: transparent;
+  color: var(--color-accent);
+}
+.momentia-ui
+  .theme-card[data-layout="portrait"]
+  .theme-card-actions
+  .momentia-button[data-variant="primary"] {
+  background: var(--scrap-yellow);
+  color: var(--scrap-sticker-ink);
+  border: 1px solid transparent;
+  border-bottom: 2px solid
+    color-mix(in srgb, var(--scrap-sticker-ink) 20%, transparent);
+  gap: 6px;
+}
+.momentia-ui
+  .theme-card[data-layout="portrait"]
+  .theme-card-actions
+  .momentia-button[data-variant="primary"]:hover {
+  background: var(--scrap-mint);
+}
+.momentia-ui
+  .theme-card[data-layout="portrait"]
+  .theme-card-actions
+  .momentia-button[data-variant]
+  > svg {
+  display: block;
+  order: 1;
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  background: transparent;
+  color: currentColor;
+}
+.momentia-ui
+  .theme-card[data-layout="portrait"]
+  .theme-card-actions
+  .momentia-button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+@media (max-width: 767px) {
+  .momentia-ui .theme-card[data-layout="portrait"] .theme-card-actions {
+    gap: 2px;
+  }
+  .momentia-ui
+    .theme-card[data-layout="portrait"]
+    .theme-card-actions
+    .momentia-button[data-variant="outline"] {
+    justify-content: center;
+  }
+}

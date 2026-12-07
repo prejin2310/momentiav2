@@ -1,0 +1,186 @@
+.momentia-ui .momentia-accordion[data-variant="paper"] {
+  border: 1px solid var(--color-border);
+  background: var(--color-background);
+  box-shadow: 3px 3px 0 var(--scrap-rule);
+}
+.momentia-ui .momentia-accordion[data-variant="paper"] .accordion-item {
+  --question-paper: var(--color-paper-yellow);
+  border-bottom: 1px solid var(--scrap-rule);
+}
+.momentia-ui
+  .momentia-accordion[data-variant="paper"]
+  .accordion-item:last-child {
+  border-bottom: 0;
+}
+.momentia-ui .momentia-accordion[data-variant="paper"] h3 > button {
+  background: var(--question-paper);
+  color: var(--color-text);
+  justify-content: flex-start;
+  min-height: 72px;
+  padding: 16px;
+  gap: 14px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  line-height: 1.5;
+}
+.momentia-ui .momentia-accordion[data-variant="paper"] h3 > button:hover {
+  background: color-mix(in srgb, var(--question-paper), var(--color-text) 5%);
+}
+.momentia-ui .momentia-accordion[data-variant="paper"] .accordion-number {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  background: transparent;
+  color: var(--color-text);
+  border: 1px solid color-mix(in srgb, var(--color-text) 15%, transparent);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.momentia-ui .momentia-accordion[data-variant="paper"] .accordion-question {
+  flex: 1;
+  min-width: 0;
+  font-size: 1rem;
+}
+.momentia-ui
+  .momentia-accordion[data-variant="paper"]
+  .accordion-item[data-open="true"]
+  h3
+  > button
+  > span {
+  text-decoration: none;
+}
+.momentia-ui .momentia-accordion[data-variant="paper"] .accordion-panel p {
+  padding: 0 46px 20px 62px;
+  font-size: 0.9375rem;
+  line-height: 1.8;
+}
+.momentia-ui
+  .momentia-accordion[data-variant="paper"]
+  h3
+  > button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -3px;
+}
+@media (max-width: 767px) {
+  .momentia-ui .momentia-accordion[data-variant="paper"] h3 > button {
+    padding: 14px 12px;
+    gap: 10px;
+  }
+  .momentia-ui .momentia-accordion[data-variant="paper"] .accordion-number {
+    width: 28px;
+    height: 28px;
+  }
+  .momentia-ui .momentia-accordion[data-variant="paper"] .accordion-question {
+    font-size: 0.9375rem;
+  }
+  .momentia-ui .momentia-accordion[data-variant="paper"] .accordion-panel p {
+    padding: 0 14px 18px 50px;
+    font-size: 0.875rem;
+  }
+}
+
+.momentia-ui
+  .momentia-accordion[data-variant="paper"]
+  .accordion-item:nth-child(6n + 2) {
+  --question-paper: var(--color-paper-green);
+}
+.momentia-ui
+  .momentia-accordion[data-variant="paper"]
+  .accordion-item:nth-child(6n + 3) {
+  --question-paper: var(--color-paper-pink);
+}
+.momentia-ui
+  .momentia-accordion[data-variant="paper"]
+  .accordion-item:nth-child(6n + 4) {
+  --question-paper: var(--color-paper-violet);
+}
+.momentia-ui
+  .momentia-accordion[data-variant="paper"]
+  .accordion-item:nth-child(6n + 5) {
+  --question-paper: var(--color-paper-blue);
+}
+.momentia-ui
+  .momentia-accordion[data-variant="paper"]
+  .accordion-item:nth-child(6n + 6) {
+  --question-paper: var(--color-paper-red);
+}
+
+/* Compact composed panels for application settings and field groups. */
+.momentia-ui .momentia-accordion[data-variant="settings"] {
+  display: grid;
+  gap: var(--space-3);
+  border: 0;
+  min-width: 0;
+}
+.momentia-accordion[data-variant="settings"] > .accordion-item {
+  min-width: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+}
+.momentia-accordion[data-variant="settings"] > .accordion-item > h3 {
+  margin: 0;
+}
+.momentia-accordion[data-variant="settings"] > .accordion-item > h3 > button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 52px;
+  padding: var(--space-3) var(--space-4);
+  gap: var(--space-3);
+  border: 0;
+  border-radius: inherit;
+  background: var(--color-background-secondary);
+  color: var(--color-text);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--motion-fast) var(--motion-ease);
+}
+.momentia-accordion[data-variant="settings"]
+  > .accordion-item
+  > h3
+  > button:hover {
+  background: var(--color-accent-soft);
+}
+.momentia-accordion[data-variant="settings"]
+  > .accordion-item
+  > h3
+  > button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -3px;
+}
+.momentia-accordion[data-variant="settings"]
+  > .accordion-item
+  > h3
+  > button
+  > svg {
+  flex: 0 0 auto;
+  transform: rotate(0);
+  transition: transform var(--motion-fast) var(--motion-ease);
+}
+.momentia-accordion[data-variant="settings"]
+  > .accordion-item[data-open="true"]
+  > h3
+  > button
+  > svg {
+  transform: rotate(180deg);
+}
+.momentia-accordion[data-variant="settings"]
+  > .accordion-item
+  > .accordion-panel
+  > div
+  > .accordion-content {
+  padding: var(--space-4);
+  min-width: 0;
+  display: grid;
+  gap: var(--space-4);
+}
+.momentia-accordion[data-variant="settings"] .accordion-question {
+  min-width: 0;
+}

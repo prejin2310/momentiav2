@@ -1,0 +1,9 @@
+Divine Heritage original artwork was generated with the built-in image_gen tool.
+Original imagined architecture and ceremonial illustrations; no reference assets copied.
+21 PNG originals: output/divine-heritage/originals/.
+Prompt notes: output/divine-heritage/PROMPTS.md.
+Optimized WebP delivery: this directory, mirrored to the Studio public asset tree.
+Asset dimensions/bytes: packages/themes/src/divine-heritage/asset-manifest.json.
+Customer portraits/gallery defaults reuse existing generated Royal Kerala demo assets;
+see ../royal-kerala/asset-origins.txt. No real customers or booked venues are depicted.
+No soundtrack was added. Choose approved shared-library music in Studio.

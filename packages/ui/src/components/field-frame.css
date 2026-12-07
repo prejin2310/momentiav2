@@ -1,0 +1,82 @@
+﻿.momentia-field[data-layout="compact"] {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.momentia-field[data-layout="compact"] > label {
+  display: block;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+.momentia-field-control {
+  display: flex;
+  align-items: flex-start;
+  min-width: 0;
+  border: 1px solid var(--color-control-border);
+  border-radius: var(--radius-control);
+  background: var(--color-background);
+  transition: border-color var(--motion-fast) var(--motion-ease);
+}
+.momentia-field-control:focus-within {
+  border-color: var(--color-accent);
+  outline: 2px solid var(--color-accent);
+  outline-offset: 1px;
+}
+.momentia-field-control:has([aria-invalid="true"]) {
+  border-color: var(--color-error);
+}
+.momentia-field-value {
+  flex: 1;
+  min-width: 0;
+}
+.momentia-field[data-layout="compact"]
+  > .momentia-field-control
+  > .momentia-field-value
+  > .momentia-input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: inherit;
+  outline: 0;
+  box-shadow: none;
+  background: transparent;
+  font: inherit;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.momentia-field[data-layout="compact"]
+  > .momentia-field-control
+  > .momentia-field-value
+  > .styled-select-trigger {
+  display: flex;
+}
+.momentia-field-action {
+  flex: 0 0 44px;
+  display: grid;
+  place-items: center;
+  align-self: flex-start;
+}
+.momentia-field-action > button {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+}
+
+@media (max-width: 1023px) {
+  .momentia-field[data-layout="compact"]
+    > .momentia-field-control
+    > .momentia-field-value
+    > .momentia-input {
+    font-size: 1rem;
+  }
+}

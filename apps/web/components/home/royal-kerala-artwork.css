@@ -1,0 +1,75 @@
+.royal-kerala-artwork {
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  display: grid;
+  place-items: center;
+  padding: 22px 10px;
+  background: #f7f0e1;
+  color: #493021;
+  font-family: Georgia, serif;
+  color-scheme: light;
+  isolation: isolate;
+}
+.royal-kerala-artwork-stage {
+  position: relative;
+  width: min(100%, 360px);
+  aspect-ratio: 2 / 3;
+}
+.royal-kerala-artwork-stage img {
+  object-fit: contain;
+}
+.royal-kerala-artwork-arch {
+  z-index: 1;
+}
+.royal-kerala-artwork-copy {
+  position: absolute;
+  inset: 27% 23% 15%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  text-align: center;
+}
+.royal-kerala-artwork-copy > span {
+  font-size: 10px;
+  line-height: 1.7;
+}
+.royal-kerala-artwork-copy > strong {
+  font-weight: 400;
+  font-size: 39px;
+  line-height: 1.15;
+  white-space: pre-line;
+}
+.royal-kerala-artwork-copy > em {
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+.royal-kerala-artwork-lamp {
+  position: absolute;
+  top: 12%;
+  width: 14%;
+  aspect-ratio: 2 / 3;
+  z-index: 2;
+}
+.royal-kerala-artwork-pot {
+  position: absolute;
+  bottom: -2%;
+  width: 27%;
+  height: 23%;
+  z-index: 2;
+}
+.royal-kerala-artwork-lamp.royal-kerala-artwork-left {
+  left: 13%;
+}
+.royal-kerala-artwork-lamp.royal-kerala-artwork-right {
+  right: 13%;
+}
+.royal-kerala-artwork-pot.royal-kerala-artwork-left {
+  left: -2%;
+}
+.royal-kerala-artwork-pot.royal-kerala-artwork-right {
+  right: -2%;
+}

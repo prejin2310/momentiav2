@@ -1,0 +1,67 @@
+.momentia-rotating-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
+.rotating-text-viewport {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  overflow: hidden;
+  padding-block: 6px;
+}
+.rotating-text-measure {
+  grid-area: 1 / 1;
+  visibility: hidden;
+}
+.rotating-text-current {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+.rotating-text-control {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: var(--control-min-size);
+  height: var(--control-min-size);
+  border: 0;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition:
+    background var(--motion-fast) var(--motion-ease),
+    color var(--motion-fast) var(--motion-ease);
+}
+.rotating-text-control:hover {
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+.rotating-text-control:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+.rotating-text-control[data-static="true"] {
+  visibility: hidden;
+}
+.rotating-text-headline {
+  position: relative;
+  display: block;
+}
+.rotating-text-headline .rotating-text-viewport {
+  padding-block: 0;
+  white-space: nowrap;
+}
+.rotating-text-headline .rotating-text-control {
+  position: absolute;
+  bottom: -44px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+}

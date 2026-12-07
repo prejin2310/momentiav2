@@ -1,0 +1,64 @@
+.momentia-bottom-sheet {
+  width: 100%;
+  max-width: 46rem;
+  max-height: 86dvh;
+  margin: auto auto 0;
+  border-bottom: 0;
+  border-radius: 1rem 1rem 0 0;
+  padding-bottom: env(safe-area-inset-bottom);
+  overscroll-behavior: contain;
+}
+.momentia-bottom-sheet[open] {
+  animation: momentia-sheet-enter var(--motion-standard) var(--motion-ease);
+}
+.momentia-bottom-sheet::before {
+  content: "";
+  display: block;
+  width: 2rem;
+  height: 4px;
+  margin: 0.625rem auto 0;
+  border-radius: 1rem;
+  background: var(--color-control-border);
+}
+.momentia-bottom-sheet .momentia-modal-header {
+  position: sticky;
+  top: 0;
+  background: var(--color-background);
+  z-index: 2;
+  padding: var(--space-3) var(--space-4);
+}
+.momentia-bottom-sheet .momentia-modal-body {
+  padding: var(--space-4);
+}
+@keyframes momentia-sheet-enter {
+  from {
+    transform: translateY(3rem);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.momentia-bottom-sheet-fixed {
+  height: var(--bottom-sheet-height, 86dvh);
+  max-height: calc(100dvh - env(safe-area-inset-top) - var(--space-3));
+  overflow: hidden;
+}
+.momentia-bottom-sheet-fixed[open] {
+  display: flex;
+  flex-direction: column;
+}
+.momentia-bottom-sheet-fixed::before,
+.momentia-bottom-sheet-fixed .momentia-modal-header {
+  flex-shrink: 0;
+}
+.momentia-bottom-sheet-fixed .momentia-modal-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  scroll-padding-block: var(--space-4);
+}

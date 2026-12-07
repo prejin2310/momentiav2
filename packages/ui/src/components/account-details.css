@@ -1,0 +1,43 @@
+.momentia-account-details {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+  background: var(--scrap-paper);
+  color: var(--scrap-ink);
+}
+.momentia-account-details section {
+  width: min(100%, 520px);
+}
+.momentia-account-details h1 {
+  margin-block: 24px 16px;
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+}
+.momentia-account-details p {
+  line-height: 1.7;
+}
+.momentia-account-details dl {
+  margin-block: 24px;
+  border-block: 1px solid var(--scrap-rule);
+}
+.momentia-account-details dl > div {
+  padding-block: 12px;
+}
+.momentia-account-details dt {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+.momentia-account-details dd {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.momentia-account-details {
+  height: 100dvh;
+  overflow-y: auto;
+}
+.momentia-account-details .momentia-account-menu {
+  width: fit-content;
+  margin-left: auto;
+}

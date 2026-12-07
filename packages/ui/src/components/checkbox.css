@@ -1,0 +1,57 @@
+.momentia-checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: var(--control-min-size);
+  cursor: pointer;
+  font-size: 0.8125rem;
+}
+.momentia-checkbox-label {
+  display: block;
+  color: var(--color-text);
+}
+.momentia-checkbox small {
+  display: block;
+  color: var(--color-text-secondary);
+}
+.momentia-checkbox input {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex-shrink: 0;
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+.momentia-checkbox[data-variant="switch"] input {
+  appearance: none;
+  width: 2.25rem;
+  height: 1.25rem;
+  border: 1px solid var(--color-control-border);
+  border-radius: 2rem;
+  background: var(--color-background-secondary);
+  position: relative;
+  transition: background var(--motion-fast);
+}
+.momentia-checkbox[data-variant="switch"] input::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 0.875rem;
+  height: 0.875rem;
+  border-radius: 50%;
+  background: var(--color-text-secondary);
+  transition: transform var(--motion-fast);
+}
+.momentia-checkbox[data-variant="switch"] input:checked {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+.momentia-checkbox[data-variant="switch"] input:checked::before {
+  background: var(--color-on-accent);
+  transform: translateX(1rem);
+}
+.momentia-checkbox:has(input:disabled) {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

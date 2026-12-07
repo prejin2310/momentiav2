@@ -1,0 +1,47 @@
+2026-12-06 13:32:20.950: [INFO] CurrentProfilePath: D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default
+2026-12-06 13:32:20.950: [INFO] Profiles total count: 1
+2026-12-06 13:32:20.950: [INFO] Profile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default lastActive=null
+2026-12-06 13:32:20.950: [INFO] LastUsedProfileDir: D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default
+2026-12-06 13:32:20.950: [INFO] VisibilityChanged: 0
+2026-12-06 13:32:20.978: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 13:32:20.978: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 13:32:20.978: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 13:32:20.978: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 13:32:21.052: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 13:32:29.646: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 13:33:19.557: [INFO] CurrentProfilePath: D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default
+2026-12-06 13:33:19.557: [INFO] Profiles total count: 1
+2026-12-06 13:33:19.557: [INFO] Profile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default lastActive=2026-12-06T13:32:20.961Z
+2026-12-06 13:33:19.557: [INFO] LastUsedProfileDir: D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default
+2026-12-06 13:33:19.557: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default lastActive=2026-12-06T13:32:20.961Z
+2026-12-06 13:33:19.557: [INFO] VisibilityChanged: 0
+2026-12-06 13:33:19.593: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 13:33:19.594: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 13:33:19.594: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 13:33:19.594: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 13:33:19.594: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 13:33:27.950: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 13:35:52.947: [INFO] CurrentProfilePath: D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default
+2026-12-06 13:35:52.947: [INFO] Profiles total count: 1
+2026-12-06 13:35:52.947: [INFO] Profile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default lastActive=2026-12-06T13:33:19.569Z
+2026-12-06 13:35:52.947: [INFO] LastUsedProfileDir: D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default
+2026-12-06 13:35:52.947: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default lastActive=2026-12-06T13:33:19.569Z
+2026-12-06 13:35:52.947: [INFO] VisibilityChanged: 0
+2026-12-06 13:35:53.000: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 13:35:53.000: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 13:35:53.000: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 13:35:53.000: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 13:35:53.000: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 13:36:01.880: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 13:37:09.136: [INFO] CurrentProfilePath: D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default
+2026-12-06 13:37:09.136: [INFO] Profiles total count: 1
+2026-12-06 13:37:09.136: [INFO] Profile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default lastActive=2026-12-06T13:35:52.968Z
+2026-12-06 13:37:09.136: [INFO] LastUsedProfileDir: D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default
+2026-12-06 13:37:09.136: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default lastActive=2026-12-06T13:35:52.968Z
+2026-12-06 13:37:09.136: [INFO] VisibilityChanged: 0
+2026-12-06 13:37:09.213: [INFO] OnDoneLoading sync enabled: 0
+2026-12-06 13:37:09.213: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-06 13:37:09.213: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-06 13:37:09.213: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-06 13:37:09.215: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-12-06 13:37:17.750: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

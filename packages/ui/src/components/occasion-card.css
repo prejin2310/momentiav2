@@ -1,0 +1,88 @@
+.momentia-occasion-card {
+  display: block;
+  min-width: 0;
+  scroll-snap-align: start;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: transform var(--motion-standard) var(--motion-ease);
+}
+.momentia-occasion-card .occasion-print {
+  padding: 8px 8px 0;
+  background: var(--color-background);
+  border-color: var(--color-border);
+  box-shadow: var(--shadow-subtle);
+  transition: border-color var(--motion-standard) var(--motion-ease);
+}
+.occasion-print-number {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 2px 4px 10px;
+  color: var(--color-text-secondary);
+  font-family: var(--font-scrap-mono);
+  font-size: 0.6875rem;
+  line-height: 1;
+}
+.occasion-print-number::after {
+  content: "";
+  flex: 1;
+  border-top: 1px dashed var(--color-border);
+}
+.momentia-occasion-photo {
+  position: relative;
+  aspect-ratio: 0.88;
+  overflow: hidden;
+  background: var(--color-background-secondary);
+}
+.momentia-occasion-photo img {
+  object-fit: cover;
+  transition: transform var(--motion-enter) var(--motion-ease);
+}
+.occasion-print-label {
+  padding: 14px 0 12px;
+}
+.occasion-print-label .paper-sticker {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  font-family: var(--font-heading);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.occasion-print-label svg {
+  flex-shrink: 0;
+}
+.occasion-print-label .paper-sticker > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.momentia-occasion-card:hover {
+  transform: translateY(-2px);
+}
+.momentia-occasion-card:hover .momentia-occasion-photo img {
+  transform: scale(1.025);
+}
+.momentia-occasion-card[data-selected="true"] .occasion-print {
+  border-color: var(--color-accent);
+  outline: 1px solid var(--color-accent);
+  outline-offset: 3px;
+}
+.momentia-occasion-card:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 6px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .momentia-occasion-card,
+  .momentia-occasion-card .occasion-print,
+  .momentia-occasion-photo img {
+    transition: none;
+  }
+  .momentia-occasion-card:hover,
+  .momentia-occasion-card:hover .momentia-occasion-photo img {
+    transform: none;
+  }
+}

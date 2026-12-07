@@ -1,0 +1,11 @@
+{
+ "page": null,
+ "url": "http://localhost:3002/",
+ "root": null,
+ "kind": "software",
+ "category": "Momentia Studio draft manager",
+ "primary": "Create new draft",
+ "rounds": 3,
+ "start": "2026-12-06T17:11:14.419Z",
+ "by": "gate.mjs --start"
+}

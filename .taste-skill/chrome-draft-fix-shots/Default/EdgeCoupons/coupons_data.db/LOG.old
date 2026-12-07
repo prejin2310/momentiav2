@@ -1,0 +1,5 @@
+2026/12/06-23:03:33.870 730 Creating DB D:\Dev Space\momentiav2\.taste-skill\chrome-draft-fix-shots\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/12/06-23:03:33.881 730 Reusing MANIFEST D:\Dev Space\momentiav2\.taste-skill\chrome-draft-fix-shots\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/12/06-23:03:33.999 306c Level-0 table #5: started
+2026/12/06-23:03:34.004 306c Level-0 table #5: 683273 bytes OK
+2026/12/06-23:03:34.007 306c Delete type=0 #3

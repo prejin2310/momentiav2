@@ -1,0 +1,34 @@
+{
+  "name": "@repo/themes",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./the-eternal-vows/defaultContent": "./src/the-eternal-vows/defaultContent.js",
+    "./the-eternal-vows/config": "./src/the-eternal-vows/config.js",
+    "./the-eternal-vows/schema": "./src/the-eternal-vows/schema.js",
+    "./floral-beauty/defaultContent": "./src/floral-beauty/defaultContent.js",
+    "./floral-beauty/config": "./src/floral-beauty/config.js",
+    "./floral-beauty/schema": "./src/floral-beauty/schema.js",
+    "./floral-beauty/palettes": "./src/floral-beauty/palettes.js",
+    "./royal-kerala/defaultContent": "./src/royal-kerala/defaultContent.js",
+    "./royal-kerala/config": "./src/royal-kerala/config.js",
+    "./royal-kerala/schema": "./src/royal-kerala/schema.js",
+    "./royal-kerala/palettes": "./src/royal-kerala/palettes.js",
+    "./the-eternal-vows/palettes": "./src/the-eternal-vows/palettes.js",
+    "./schema": "./src/schema.js",
+    "./field-values": "./src/field-values.js",
+    "./divine-heritage/config": "./src/divine-heritage/config.js",
+    "./divine-heritage/defaultContent": "./src/divine-heritage/defaultContent.js",
+    "./divine-heritage/schema": "./src/divine-heritage/schema.js",
+    "./divine-heritage/palettes": "./src/divine-heritage/palettes.js"
+  },
+  "dependencies": {
+    "@repo/config": "*",
+    "@repo/ui": "*",
+    "framer-motion": "^15.0.1",
+    "lucide-react": "^1.88.0",
+    "react": "19.2.8"
+  }
+}

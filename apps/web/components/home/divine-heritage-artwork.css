@@ -1,0 +1,56 @@
+.divine-heritage-artwork {
+  position: relative;
+  isolation: isolate;
+  height: 100%;
+  min-height: 400px;
+  overflow: hidden;
+  container-type: inline-size;
+  background: #0877d9;
+  color: #fff9e9;
+}
+.divine-heritage-artwork-stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.divine-heritage-artwork-sky {
+  object-fit: cover;
+  z-index: -1;
+}
+.divine-heritage-artwork-copy {
+  position: absolute;
+  z-index: 3;
+  left: 9%;
+  top: 8%;
+  width: 82%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.divine-heritage-artwork-copy > span {
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+.divine-heritage-artwork-copy > strong {
+  font:
+    400 clamp(28px, 10cqw, 48px)/1.1 Georgia,
+    serif;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  overflow-wrap: anywhere;
+}
+.divine-heritage-artwork-temple {
+  object-fit: contain !important;
+  top: 28% !important;
+  height: 82% !important;
+  z-index: 1;
+}
+.divine-heritage-artwork-greenery {
+  object-fit: cover !important;
+  top: 67% !important;
+  height: 38% !important;
+  z-index: 2;
+}

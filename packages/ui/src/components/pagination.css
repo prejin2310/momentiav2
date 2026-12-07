@@ -1,0 +1,42 @@
+.momentia-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-6);
+}
+.momentia-pagination button {
+  min-width: var(--control-min-size);
+  min-height: var(--control-min-size);
+  display: inline-grid;
+  place-items: center;
+  padding: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+  background: var(--scrap-paper);
+  color: var(--color-text);
+  font: 500 0.875rem/1 var(--font-body);
+  cursor: pointer;
+  transition:
+    background var(--motion-fast) var(--motion-ease),
+    transform var(--motion-fast) var(--motion-ease);
+}
+.momentia-pagination button[aria-current="page"] {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  border-color: var(--color-accent);
+}
+.momentia-pagination button:hover:not(:disabled):not([aria-current="page"]) {
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  transform: translateY(-1px);
+}
+.momentia-pagination button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.momentia-pagination button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}

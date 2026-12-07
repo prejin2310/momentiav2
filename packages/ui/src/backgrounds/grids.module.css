@@ -1,0 +1,39 @@
+.grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+  opacity: var(--grid-opacity);
+}
+
+.dots {
+  background-image: radial-gradient(
+    circle,
+    var(--color-grid-dot) var(--grid-dot-size),
+    transparent var(--grid-dot-size)
+  );
+  background-size: var(--grid-dot-spacing) var(--grid-dot-spacing);
+}
+
+.lines {
+  background-image:
+    linear-gradient(
+      var(--color-grid-line) var(--border-width),
+      transparent var(--border-width)
+    ),
+    linear-gradient(
+      90deg,
+      var(--grid-vertical-line-color, var(--color-grid-line)) var(--border-width),
+      transparent var(--border-width)
+    );
+  background-size: var(--grid-line-spacing) var(--grid-line-spacing);
+}
+
+.faded {
+  -webkit-mask-image: radial-gradient(
+    ellipse at center,
+    black,
+    transparent 75%
+  );
+  mask-image: radial-gradient(ellipse at center, black, transparent 75%);
+}

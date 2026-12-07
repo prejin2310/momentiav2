@@ -1,0 +1,90 @@
+.paper-sticker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 14px;
+  background: var(--scrap-yellow);
+  color: var(--scrap-sticker-ink);
+  font: 500 0.75rem/1.2 var(--font-scrap-mono);
+  border-radius: 2px;
+}
+.paper-sticker[data-tone="mint"] {
+  background: var(--scrap-mint);
+}
+.paper-sticker[data-tone="pink"] {
+  background: var(--scrap-pink);
+}
+.paper-sticker[data-tone="blue"] {
+  background: var(--scrap-blue);
+  color: #fff;
+}
+.paper-sticker[data-tone="lavender"] {
+  background: var(--scrap-lavender);
+}
+.paper-sticker-torn {
+  padding-inline: 20px;
+  clip-path: polygon(
+    2% 0,
+    98% 0,
+    100% 9%,
+    97% 20%,
+    100% 31%,
+    97% 42%,
+    100% 55%,
+    97% 69%,
+    100% 83%,
+    98% 100%,
+    2% 100%,
+    0 88%,
+    3% 76%,
+    0 63%,
+    3% 51%,
+    0 38%,
+    3% 25%,
+    0 12%
+  );
+}
+.tape-photo {
+  position: relative;
+  margin: 0;
+  padding: 8px 8px 0;
+  background: var(--scrap-photo-paper);
+  box-shadow: 0 3px 9px rgb(0 0 0 / 12%);
+  border: 1px solid var(--scrap-photo-edge);
+}
+.tape-photo-image {
+  position: relative;
+  overflow: hidden;
+}
+.tape-photo figcaption {
+  padding: 8px 4px 10px;
+  color: var(--scrap-sticker-ink);
+  font: 400 0.875rem/1.2 var(--font-hand);
+  text-align: center;
+}
+.paper-tape {
+  position: absolute;
+  z-index: 3;
+  width: 44px;
+  height: 16px;
+  opacity: 0.78;
+  background: var(--scrap-lavender);
+}
+.paper-tape-start {
+  top: -5px;
+  left: -12px;
+  transform: rotate(-38deg);
+}
+.paper-tape-end {
+  top: -5px;
+  right: -12px;
+  transform: rotate(37deg);
+  background: var(--scrap-tape-yellow);
+}
+.tape-photo[data-tape="mint"] .paper-tape-start {
+  background: var(--scrap-mint);
+}
+.tape-photo[data-tape="pink"] .paper-tape-start {
+  background: var(--scrap-pink);
+}

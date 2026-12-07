@@ -1,0 +1,36 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null && request.auth.token.firebase.sign_in_provider == 'google.com';
+    }
+    function activeOwner(uid) {
+      return signedIn() && request.auth.uid == uid
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.accountStatus == 'active';
+    }
+    function boundedQuery() { return request.query.limit != null && request.query.limit > 0 && request.query.limit <= 50; }
+    match /users/{uid} {
+      allow get: if activeOwner(uid);
+      // All profile creation/updates, roles and account privileges are server-only.
+      allow list, create, update, delete: if false;
+    }
+    match /invitations/{id} {
+      // Verified server DTOs redact expired content; browsers cannot read snapshots.
+      allow get, list: if false;
+      allow write: if false;
+    }
+    match /orders/{id} {
+      allow get: if activeOwner(resource.data.customerUid);
+      allow list: if boundedQuery() && activeOwner(resource.data.customerUid);
+      allow write: if false;
+    }
+    // Catalog/pricing/settings are server-only. Document rules cannot hide fields.
+    match /templates/{id} { allow read, write: if false; }
+    match /music/{id} { allow read, write: if false; }
+    match /settings/{id} { allow read, write: if false; }
+    match /payments/{id} { allow read, write: if false; }
+    match /cleanupJobs/{id} { allow read, write: if false; }
+    // Includes all unknown collections/subcollections. Never create cloud drafts.
+    match /{document=**} { allow read, write: if false; }
+  }
+}

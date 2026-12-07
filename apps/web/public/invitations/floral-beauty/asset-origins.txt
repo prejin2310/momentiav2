@@ -1,0 +1,15 @@
+Decorative illustrations: original assets generated with the built-in image_gen tool for Floral Beauty.
+Arch mask, ornamental border and mandala: original deterministic raster artwork.
+Original generated PNGs are preserved in source/. Runtime decorations are separate transparent WebP/PNG layers.
+
+Wedding photography: Unsplash stand-ins, not portraits of the fictional couple.
+wedding-moment.webp:
+https://unsplash.com/photos/a-close-up-of-two-people-holding-hands-lAze38kfdAs
+https://images.unsplash.com/photo-1654156577076-e0350ba86cc1
+wedding-detail.webp:
+https://unsplash.com/photos/couple-in-traditional-indian-wedding-attire-holding-hands-2XXQkrL0k-Q
+https://images.unsplash.com/photo-1756190564669-215843660e93
+https://unsplash.com/license
+
+Audio: original synthesized instrumental demo cue, generated with packages/themes/scripts/create-demo-music.js.
+No customer-specific text is embedded in any decorative image.

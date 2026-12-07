@@ -1,0 +1,65 @@
+{
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "file": "arch.png",
+      "transparent_background": true,
+      "prompt": "Photorealistic architectural product photograph, one standalone Kerala palace carved teak doorway surround: two slender richly carved dark warm teak pillars and a broad ornamental rounded arch lintel with traditional lotus wood carvings. Front elevation perfectly symmetrical, very tall portrait 2:3 composition. EMPTY genuinely transparent opening and transparent surroundings, no doors, no walls, no floor, no lettering, no lamps, no flowers. The opening occupies 70 percent of width and 80 percent of height, slim beautiful frame, exquisitely realistic aged polished teak grain and antique brass details. This is an independent PNG layer for an elegant Kerala wedding invitation."
+    },
+    {
+      "file": "doors.png",
+      "transparent_background": false,
+      "prompt": "Photorealistic front elevation of CLOSED paired traditional Kerala palace wooden doors, portrait composition 2:3, straight-on perfectly symmetrical. Rich warm dark sandalwood teak panels, intricate lotus relief carving and small antique brass studs and a pair of central brass ring handles. Door leaves fill the ENTIRE frame edge to edge, narrow vertical seam at exact center. No surround, no arch, no perspective, no people, no text, no flowers. Authentic tactile natural wood, museum-quality detail, softly lit heritage architecture photography. Meant to be split at the center into two independently opening door leaves."
+    },
+    {
+      "file": "palace.png",
+      "transparent_background": false,
+      "prompt": "Photorealistic Kerala heritage palace courtyard seen straight-on, portrait composition 2:3. Pale ivory limewashed walls, authentic traditional Kerala timber colonnades receding on both sides, old pale stone floor, distant small tranquil courtyard with tropical greenery. Warm soft morning daylight, muted ivory and sandalwood tones, stately symmetrical architectural photography. Large quiet almost blank ivory wall and airy space at center for editable invitation typography. No text, no people, no decorations, no painted illustration, no gradients."
+    },
+    {
+      "file": "lamp.png",
+      "transparent_background": true,
+      "prompt": "One single traditional Kerala hanging brass oil lamp, thookku vilakku, suspended from a long fine brass chain, photorealistic antique object product photograph. Portrait very tall image, full chain visible from top edge to beautiful round brass oil bowl near bottom. Rich realistic aged polished brass with intricate authentic ornament. NO lit flames, no candles, no background, isolated on genuinely transparent background. Front view, sharp fine detail, elegant warm light, no text. Independent transparent PNG decorative layer for a wedding invitation."
+    },
+    {
+      "file": "pot.png",
+      "transparent_background": true,
+      "prompt": "One elegant traditional Kerala antique brass flower urn, filled with fresh white jasmine, pink lotus blossoms and a little dark green foliage, realistic photographic product cutout, full pot and arrangement visible, square composition, carefully arranged symmetrical graceful shape. Aged polished brass footed uruli vase, no people, no lettering, no ground plane, genuinely transparent background, soft warm light, exceptional fine botanical detail. Independent transparent PNG layer for a heritage wedding invitation."
+    },
+    {
+      "file": "bride.png",
+      "transparent_background": false,
+      "prompt": "Photorealistic editorial wedding portrait of a fictional adult Kerala bride aged 27, wearing an elegant ivory kasavu sari with antique gold border, traditional gold jewellery, small bindi, fresh jasmine in her dark hair. Waist-up portrait, looking gently at camera, relaxed sincere smile. Warm ivory Kerala heritage palace background softly out of focus, natural morning light, quiet refined authentic wedding photography, portrait 2:3 composition, no text or watermarks."
+    },
+    {
+      "file": "groom.png",
+      "transparent_background": false,
+      "prompt": "Photorealistic editorial wedding portrait of a fictional adult Kerala groom aged 30, wearing an elegant ivory traditional kurta and kasavu mundu, subtle gold edging, short well-groomed dark hair, neat beard, relaxed sincere smile. Waist-up portrait looking gently at camera. Warm ivory Kerala heritage palace background softly out of focus, natural morning light, quiet refined authentic wedding photography, portrait 2:3 composition, no text or watermarks."
+    },
+    {
+      "file": "flame.png",
+      "transparent_background": true,
+      "prompt": "Single small realistic golden yellow oil-lamp flame with a tiny dark wick at the bottom, straight upright warm luminous teardrop of fire, macro photograph, no lamp no bowl no text no background, isolated on genuinely transparent background, portrait composition. No exaggerated lens flare or smoke. Independent transparent PNG layer for flicker animation over a brass lamp."
+    },
+    {
+      "file": "lotus.png",
+      "transparent_background": true,
+      "prompt": "A single realistic pale blush-pink lotus flower in full bloom, with a short curved stem and two dark green lotus leaves, elegant sideways arrangement, botanical photographic cutout, warm natural light, fully visible no clipping, genuinely transparent background, no pot, no text, square composition. Premium subtle Kerala wedding invitation independent decorative PNG layer."
+    },
+    {
+      "file": "petal.png",
+      "transparent_background": true,
+      "prompt": "One single small pale pink lotus petal, delicately curved, photographed from above, realistic silky botanical texture, soft natural light, isolated on a genuinely transparent background, no shadow plane no text no other objects, square composition. Small independent PNG decorative layer for falling petals."
+    },
+    {
+      "file": "together.png",
+      "transparent_background": false,
+      "prompt": "Photorealistic wedding editorial portrait of a fictional adult Kerala couple, bride in an ivory kasavu sari with gold jewellery and jasmine hair, groom in ivory kurta and traditional mundu. Walking together hand in hand through a teak-colonnaded Kerala palace courtyard with ivory walls, relaxed and smiling at each other. Generous architectural context, full length, refined authentic warm natural morning light, portrait composition 2:3, no text or watermark."
+    },
+    {
+      "file": "ritual.png",
+      "transparent_background": false,
+      "prompt": "Photorealistic close-up wedding editorial photograph of hands of an adult Kerala bride and groom resting together over an ivory kasavu sari, traditional gold bangles, pink lotus flower and fresh jasmine on the side. Tactile linen, beautiful warm natural morning light, quietly intimate authentic detail, landscape composition 3:2, no faces no text no watermark."
+    }
+  ]
+}

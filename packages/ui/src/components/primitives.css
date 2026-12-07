@@ -1,0 +1,230 @@
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--control-min-size);
+  min-height: var(--control-min-size);
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+  transition:
+    background var(--motion-fast) var(--motion-ease),
+    transform var(--motion-fast) var(--motion-ease);
+}
+.icon-button:hover {
+  background: var(--color-background-secondary);
+}
+.icon-button:active {
+  transform: scale(0.96);
+}
+.momentia-modal {
+  width: min(64rem, calc(100% - var(--space-8)));
+  max-height: calc(100dvh - var(--space-8));
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-panel);
+  background: var(--color-background);
+  color: var(--color-text);
+  font: inherit;
+}
+.momentia-modal::backdrop {
+  background: rgb(0 0 0 / 45%);
+}
+.momentia-modal[open] {
+  animation: modal-arrive var(--motion-standard) var(--motion-ease);
+}
+.momentia-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-6);
+  border-bottom: 1px solid var(--color-border);
+}
+.momentia-modal-header h2 {
+  font-size: var(--text-lg);
+  letter-spacing: -0.02em;
+}
+.momentia-modal-body {
+  padding: var(--space-6);
+}
+@keyframes modal-arrive {
+  from {
+    opacity: 0.7;
+    transform: translateY(var(--motion-distance));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.momentia-accordion {
+  border-top: 1px solid var(--color-border);
+}
+.accordion-item {
+  border-bottom: 1px solid var(--color-border);
+}
+.accordion-item > h3 {
+  margin: 0;
+  font-size: 1rem;
+  letter-spacing: -0.015em;
+}
+.accordion-item > h3 button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  text-align: left;
+  padding: var(--space-6) 0;
+  min-height: var(--control-min-size);
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+}
+.accordion-item > h3 svg {
+  flex: 0 0 auto;
+  color: var(--color-text-secondary);
+  transition: transform var(--motion-standard) var(--motion-ease);
+}
+.accordion-item[data-open="true"] > h3 svg {
+  transform: rotate(45deg);
+  color: var(--color-accent);
+}
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--motion-standard) var(--motion-ease);
+}
+.accordion-item[data-open="true"] > .accordion-panel {
+  grid-template-rows: 1fr;
+}
+.accordion-panel > div {
+  overflow: hidden;
+}
+.accordion-panel p {
+  margin: 0;
+  padding: 0 var(--space-8) var(--space-6) 0;
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.theme-card {
+  min-width: 0;
+}
+.theme-card-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1 / 1.05;
+  padding: var(--space-8);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-panel);
+  background: var(--preview-ground-sage);
+  color: var(--color-text);
+  cursor: pointer;
+  text-align: initial;
+}
+.theme-card-visual[data-backdrop="rose"] {
+  background: var(--preview-ground-rose);
+}
+.theme-card-visual[data-backdrop="lilac"] {
+  background: var(--preview-ground-lilac);
+}
+.theme-card-visual[data-backdrop="sand"] {
+  background: var(--preview-ground-sand);
+}
+.theme-card-art {
+  width: 72%;
+  display: block;
+  transition: transform var(--motion-enter) var(--motion-ease);
+}
+.theme-card-visual:hover .theme-card-art {
+  transform: translateY(-2px) scale(1.025);
+}
+.theme-card-badge {
+  position: absolute;
+  inset-block-start: var(--space-4);
+  inset-inline-start: var(--space-4);
+  font-size: 0.7rem;
+  padding: var(--space-1) var(--space-3);
+  background: var(--color-background);
+  color: var(--color-text);
+  border-radius: var(--radius-control);
+}
+.theme-card-zoom {
+  position: absolute;
+  inset-inline-end: var(--space-4);
+  inset-block-end: var(--space-4);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--color-background);
+}
+.theme-card-description {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: var(--space-6) var(--space-4);
+  align-items: flex-end;
+}
+.theme-card-category {
+  color: var(--color-text-secondary);
+  font-size: 0.75rem;
+  margin-bottom: var(--space-2);
+}
+.theme-card-description h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+.theme-card-price {
+  white-space: nowrap;
+  font-size: 0.875rem;
+}
+.theme-card-actions {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+}
+.momentia-ui .theme-card-actions .momentia-button {
+  flex: 1;
+  padding-inline: var(--space-3);
+  font-size: 0.75rem;
+}
+@media (max-width: 479px) {
+  .theme-card-art {
+    width: 68%;
+  }
+  .theme-card-visual {
+    aspect-ratio: 1 / 0.96;
+  }
+}
+
+.theme-card-folder-label {
+  display: none;
+}
+
+.momentia-modal-heading {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex: 1;
+  min-width: 0;
+}
+.momentia-modal-heading h2 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.momentia-modal-heading h2:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}

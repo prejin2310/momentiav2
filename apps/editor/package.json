@@ -1,0 +1,33 @@
+{
+  "name": "editor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/sync-preview-assets.js",
+    "dev": "next dev --port 3002",
+    "prebuild": "node scripts/sync-preview-assets.js",
+    "build": "next build",
+    "start": "next start --port 3002",
+    "lint": "eslint --max-warnings 0"
+  },
+  "dependencies": {
+    "@repo/config": "*",
+    "@repo/content": "*",
+    "@repo/theme-engine": "*",
+    "@repo/themes": "*",
+    "@repo/ui": "*",
+    "lucide-react": "^1.88.0",
+    "next": "16.3.8",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "zustand": "^5.1.0",
+    "@repo/auth": "*",
+    "@repo/storage": "*",
+    "@repo/firebase": "*"
+  },
+  "devDependencies": {
+    "@repo/eslint-config": "*",
+    "eslint": "10.9.1"
+  }
+}

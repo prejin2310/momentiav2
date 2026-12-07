@@ -1,0 +1,6 @@
+Royal Kerala artwork generated with the built-in image_gen tool for this template.
+All portraits, people and event details are fictional demonstration material.
+The palace is imagined heritage architecture, not a photograph of a booked venue.
+Original PNGs and generation prompts: output/imagegen/royal-kerala/.
+Wood finishes are photographic raster grades prepared with sharp; no CSS wood filters.
+Music: existing original Momentia wedding-prelude.wav; user-started, never autoplayed.

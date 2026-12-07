@@ -1,0 +1,754 @@
+{
+ "start": "2026-12-06T17:11:14.419Z",
+ "round": 2,
+ "idle": 0,
+ "errors": 2,
+ "status": "fail",
+ "history": [
+  {
+   "at": "2026-12-06T17:23:34.907Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 19,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-06T17:35:55.190Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 19,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "url": "http://localhost:3002/",
+  "root": null,
+  "kind": "software",
+  "category": "Momentia Studio draft manager",
+  "primary": "Create new draft",
+  "rounds": 3,
+  "start": "2026-12-06T17:11:14.419Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "509818377314db15:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "509818377314db15",
+ "page": "http://localhost:3002/",
+ "found": {
+  "fails": [
+   {
+    "check": "cta",
+    "where": "section#invitation-canvas",
+    "msg": "the hero has no button (the nav's does not count)",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cta"
+    ],
+    "wheres": [
+     "section#invitation-canvas"
+    ]
+   },
+   {
+    "check": "copy-headline",
+    "where": "(the page)",
+    "msg": "the page has no visible h1",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headline"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "header.studio-toolbar > div.studio-toolbar-brand > a.studio-brand > span \"momentia studio\"",
+    "msg": "left edge at 68px, 24px off a common edge of its section at 92px (13 elements, like label)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "header.studio-toolbar > div.studio-toolbar-brand > a.studio-brand > span \"momentia studio\""
+    ]
+   },
+   {
+    "check": "contrast",
+    "where": "section#invitation-canvas > div.studio-canvas-heading > span:nth-of-type(1) \"The Eternal Vows\"",
+    "msg": "body text over a effect reads at 1.4:1 at its worst tenth (needs 4.5:1)",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "contrast"
+    ],
+    "wheres": [
+     "section#invitation-canvas > div.studio-canvas-heading > span:nth-of-type(1) \"The Eternal Vows\""
+    ]
+   },
+   {
+    "check": "focus-ring",
+    "where": ".gooey-actionButton:focus:not(:focus-visible)",
+    "msg": "\".gooey-actionButton:focus:not(:focus-visible)\" in %5Broot-of-the-server%5D__1xsj_sf._.css removes the focus outline and sets nothing in its place",
+    "fix": "keep the kit's :focus-visible ring, or put a change of the same strength (a 2px line in --action) in the rule that removes it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-ring"
+    ],
+    "wheres": [
+     ".gooey-actionButton:focus:not(:focus-visible)"
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "section#invitation-canvas \"The Eternal VowsPreview (not published)7\"",
+    "msg": "the hero ends at 870px on a 900px screen, 30px above the fold: it ends at the fold, 1px either way (SR-1)",
+    "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "section#invitation-canvas \"The Eternal VowsPreview (not published)7\""
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\"",
+    "msg": "30px of the next section shows on the first screen (from 870px on a 900px screen): nothing below the hero shows at load (SR-1)",
+    "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\"",
+    "msg": "the section is 30px tall (0 screens), 870px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#invitation-canvas \"The Eternal VowsPreview (not published)7\"",
+    "msg": "the section starts at 72px, 72px below the screen grid (0 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#invitation-canvas \"The Eternal VowsPreview (not published)7\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\"",
+    "msg": "the screen at scroll 0px (stride 0) shows 30px of section 2 beside section 1: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#invitation-canvas \"The Eternal VowsPreview (not published)7\"",
+    "msg": "the content of section 1 runs 322px from the left and 370px from the right (read from its outermost blocks: no .wrap): the page's container starts at 20px; 322 and 370px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#invitation-canvas \"The Eternal VowsPreview (not published)7\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.studio-app > header.studio-toolbar \"momentia studioSaved locallyLast saved 2\"",
+    "msg": "the nav's content runs 12px from the left and 20px from the right (read from its outermost blocks: no .wrap): the page's container starts at 20px; 12 and 20px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.studio-app > header.studio-toolbar \"momentia studioSaved locallyLast saved 2\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\"",
+    "msg": "the content of section 2 runs 20px from the left and 20px from the right (read from its outermost blocks: no .wrap): the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.studio-app \"Invitation editorSkip to invitation canv\"",
+    "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.studio-app \"Invitation editorSkip to invitation canv\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#invitation-canvas > div.grids-module__LSP5xG__grid.grids-module__LSP5xG__dots",
+    "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 1440px; z-index auto, not 0 (and 1 more like it: \"Drafts stay on this devi\") (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#invitation-canvas > div.grids-module__LSP5xG__grid.grids-module__LSP5xG__dots"
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.studio-app > header.studio-toolbar > div.studio-toolbar-brand > a.momentia-button.studio-icon-button \"Back to Momentia\"",
+    "msg": "\"Back to Momentia\" runs 12-56px, outside the container lines of the nav at 20-1420px: full width is for background layers and grounds only (SR-6)",
+    "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.studio-app > header.studio-toolbar > div.studio-toolbar-brand > a.momentia-button.studio-icon-button \"Back to Momentia\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "div.studio-app > dialog.momentia-modal.studio-guide-welcome > div.momentia-modal-body > p \"A quick tour of the editing tools. Try e\"",
+    "msg": "body text in #737373 on #ffffff reads 4.74:1 (needs 7:1); 3 like it, like \"Your invitation drafts\", \"Clearing your browser'\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "div.studio-app > dialog.momentia-modal.studio-guide-welcome > div.momentia-modal-body > p \"A quick tour of the editing tools. Try e\""
+    ]
+   },
+   {
+    "check": "menu-toggle",
+    "where": "div.studio-app:nth-of-type(2) > header.studio-toolbar > div.studio-toolbar-history:nth-of-type(3) > button.icon-button.theme-toggle-compact:nth-of-type(3) \"Studio theme: System. Light\"",
+    "msg": "the menu button (\"Studio theme: System. Light\") has no aria-expanded: a screen reader cannot tell the menu is open or shut",
+    "fix": "use the starter's button: <button class=\"nav__toggle\" type=\"button\" aria-expanded=\"false\" aria-label=\"Menu\">; system.js flips it",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "menu-toggle"
+    ],
+    "wheres": [
+     "div.studio-app:nth-of-type(2) > header.studio-toolbar > div.studio-toolbar-history:nth-of-type(3) > button.icon-button.theme-toggle-compact:nth-of-type(3) \"Studio theme: System. Light\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "copy-buttons",
+    "where": "div.studio-app > header.studio-toolbar > div.studio-toolbar-actions > button.momentia-button.studio-preview-button \"Preview\"",
+    "msg": "\"Preview\" does not start with a verb (book, buy, try, start, get, see...) (and 2 more like it: \"Continue\", \"Reset section\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "(the page)",
+    "msg": "the page has no visible h1",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "off-grid",
+    "where": "aside.studio-left-sidebar > div.studio-section-navigation > div.studio-panel-intro > span.studio-eyebrow \"STUDIO\"",
+    "msg": "two common left edges of one section 6px apart: 98px (3 elements, like this one) and 92px (13)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "section#invitation-canvas \"The Eternal Vows Preview (not published)\"",
+    "msg": "40% of the section is empty: 40% beside content that covers under half the container, in its 798px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "dialog.momentia-modal.studio-guide-welcome:nth-of-type(6) > div.momentia-modal-body:nth-of-type(2) > div.studio-guide-actions > button.momentia-button:nth-of-type(1) \"Explore on my own\"",
+    "msg": "the first Tab stop is \"Explore on my own\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "share-meta",
+    "where": "head",
+    "msg": "the head lacks og:title, og:description, og:image, twitter:card, theme-color: a shared link shows no picture or title of its own",
+    "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "body-size",
+    "where": "div.studio-app > dialog.momentia-modal.studio-guide-welcome > div.momentia-modal-body > p \"A quick tour of the editing tools. Try e\"",
+    "msg": "3 of 3 paragraphs of running text are set under 16px (13px)",
+    "fix": "set running text at 16px or more",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-footer-signoff",
+    "msg": "a sign-off line in the footer",
+    "fix": "the footer holds facts: the brand, the year, Privacy, Terms, the credits line (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x1: \"Made personal, with M...\"",
+    "exact": false
+   }
+  ],
+  "crashed": [
+   "check.mjs could not run (exit 2: no Chrome found (set CHROME_PATH))"
+  ],
+  "seconds": {
+   "consistency": 54,
+   "layout": 0
+  }
+ },
+ "open": [
+  {
+   "check": "cta",
+   "where": "section#invitation-canvas",
+   "msg": "the hero has no button (the nav's does not count)",
+   "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cta"
+   ],
+   "wheres": [
+    "section#invitation-canvas"
+   ]
+  },
+  {
+   "check": "copy-headline",
+   "where": "(the page)",
+   "msg": "the page has no visible h1",
+   "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headline"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "header.studio-toolbar > div.studio-toolbar-brand > a.studio-brand > span \"momentia studio\"",
+   "msg": "left edge at 68px, 24px off a common edge of its section at 92px (13 elements, like label)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "header.studio-toolbar > div.studio-toolbar-brand > a.studio-brand > span \"momentia studio\""
+   ]
+  },
+  {
+   "check": "contrast",
+   "where": "section#invitation-canvas > div.studio-canvas-heading > span:nth-of-type(1) \"The Eternal Vows\"",
+   "msg": "body text over a effect reads at 1.4:1 at its worst tenth (needs 4.5:1)",
+   "fix": "put the text on a calm part of the picture, or on a solid panel",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "contrast"
+   ],
+   "wheres": [
+    "section#invitation-canvas > div.studio-canvas-heading > span:nth-of-type(1) \"The Eternal Vows\""
+   ]
+  },
+  {
+   "check": "focus-ring",
+   "where": ".gooey-actionButton:focus:not(:focus-visible)",
+   "msg": "\".gooey-actionButton:focus:not(:focus-visible)\" in %5Broot-of-the-server%5D__1xsj_sf._.css removes the focus outline and sets nothing in its place",
+   "fix": "keep the kit's :focus-visible ring, or put a change of the same strength (a 2px line in --action) in the rule that removes it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-ring"
+   ],
+   "wheres": [
+    ".gooey-actionButton:focus:not(:focus-visible)"
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "section#invitation-canvas \"The Eternal VowsPreview (not published)7\"",
+   "msg": "the hero ends at 870px on a 900px screen, 30px above the fold: it ends at the fold, 1px either way (SR-1)",
+   "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "section#invitation-canvas \"The Eternal VowsPreview (not published)7\""
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\"",
+   "msg": "30px of the next section shows on the first screen (from 870px on a 900px screen): nothing below the hero shows at load (SR-1)",
+   "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\"",
+   "msg": "the section is 30px tall (0 screens), 870px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#invitation-canvas \"The Eternal VowsPreview (not published)7\"",
+   "msg": "the section starts at 72px, 72px below the screen grid (0 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#invitation-canvas \"The Eternal VowsPreview (not published)7\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\"",
+   "msg": "the screen at scroll 0px (stride 0) shows 30px of section 2 beside section 1: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#invitation-canvas \"The Eternal VowsPreview (not published)7\"",
+   "msg": "the content of section 1 runs 322px from the left and 370px from the right (read from its outermost blocks: no .wrap): the page's container starts at 20px; 322 and 370px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#invitation-canvas \"The Eternal VowsPreview (not published)7\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.studio-app > header.studio-toolbar \"momentia studioSaved locallyLast saved 2\"",
+   "msg": "the nav's content runs 12px from the left and 20px from the right (read from its outermost blocks: no .wrap): the page's container starts at 20px; 12 and 20px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.studio-app > header.studio-toolbar \"momentia studioSaved locallyLast saved 2\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\"",
+   "msg": "the content of section 2 runs 20px from the left and 20px from the right (read from its outermost blocks: no .wrap): the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.studio-app > footer.studio-status-bar \"Drafts stay on this deviceMade personal,\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.studio-app \"Invitation editorSkip to invitation canv\"",
+   "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.studio-app \"Invitation editorSkip to invitation canv\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#invitation-canvas > div.grids-module__LSP5xG__grid.grids-module__LSP5xG__dots",
+   "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 1440px; z-index auto, not 0 (and 1 more like it: \"Drafts stay on this devi\") (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#invitation-canvas > div.grids-module__LSP5xG__grid.grids-module__LSP5xG__dots"
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.studio-app > header.studio-toolbar > div.studio-toolbar-brand > a.momentia-button.studio-icon-button \"Back to Momentia\"",
+   "msg": "\"Back to Momentia\" runs 12-56px, outside the container lines of the nav at 20-1420px: full width is for background layers and grounds only (SR-6)",
+   "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.studio-app > header.studio-toolbar > div.studio-toolbar-brand > a.momentia-button.studio-icon-button \"Back to Momentia\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "div.studio-app > dialog.momentia-modal.studio-guide-welcome > div.momentia-modal-body > p \"A quick tour of the editing tools. Try e\"",
+   "msg": "body text in #737373 on #ffffff reads 4.74:1 (needs 7:1); 3 like it, like \"Your invitation drafts\", \"Clearing your browser'\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "div.studio-app > dialog.momentia-modal.studio-guide-welcome > div.momentia-modal-body > p \"A quick tour of the editing tools. Try e\""
+   ]
+  },
+  {
+   "check": "menu-toggle",
+   "where": "div.studio-app:nth-of-type(2) > header.studio-toolbar > div.studio-toolbar-history:nth-of-type(3) > button.icon-button.theme-toggle-compact:nth-of-type(3) \"Studio theme: System. Light\"",
+   "msg": "the menu button (\"Studio theme: System. Light\") has no aria-expanded: a screen reader cannot tell the menu is open or shut",
+   "fix": "use the starter's button: <button class=\"nav__toggle\" type=\"button\" aria-expanded=\"false\" aria-label=\"Menu\">; system.js flips it",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "menu-toggle"
+   ],
+   "wheres": [
+    "div.studio-app:nth-of-type(2) > header.studio-toolbar > div.studio-toolbar-history:nth-of-type(3) > button.icon-button.theme-toggle-compact:nth-of-type(3) \"Studio theme: System. Light\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 8,
+ "at": "2026-12-06T17:35:55.190Z"
+}

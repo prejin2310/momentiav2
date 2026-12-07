@@ -1,0 +1,56 @@
+/* Optional paper tone; existing primary/outline buttons retain their defaults. */
+.momentia-ui .momentia-button[data-variant][data-tone="yellow"] {
+  background: var(--scrap-yellow);
+  border-color: var(--scrap-sticker-ink);
+  color: var(--scrap-sticker-ink);
+}
+.momentia-ui
+  .momentia-button[data-variant][data-tone="yellow"]:not(:disabled):not(
+    [aria-disabled="true"]
+  ):hover {
+  background: var(--scrap-sticker-ink);
+  color: var(--scrap-yellow);
+}
+.momentia-ui .momentia-button[data-appearance="paper"] {
+  border-radius: 0;
+  border: 1px solid var(--scrap-ink);
+  background: var(--scrap-ink);
+  color: var(--scrap-ink-inverse);
+  min-height: 44px;
+  transition:
+    background var(--motion-fast) var(--motion-ease),
+    color var(--motion-fast) var(--motion-ease),
+    transform var(--motion-fast) var(--motion-ease);
+}
+.momentia-ui
+  .momentia-button[data-appearance="paper"]:is(
+    [data-variant="outline"],
+    [data-variant="ghost"]
+  ) {
+  background: transparent;
+  color: var(--scrap-ink);
+}
+.momentia-ui .momentia-button[data-appearance="paper"][data-variant="ghost"] {
+  border-color: transparent;
+}
+.momentia-ui
+  .momentia-button[data-appearance="paper"]:not(:disabled):not(
+    [aria-disabled="true"]
+  ):hover {
+  background: var(--scrap-yellow);
+  color: var(--scrap-sticker-ink);
+  transform: translateY(-2px);
+}
+.momentia-ui .momentia-button[data-appearance="paper"]:not(:disabled):active {
+  transform: translateY(1px);
+}
+.momentia-ui .momentia-button[data-appearance="paper"]:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+@media (prefers-reduced-motion: reduce) {
+  .momentia-ui .momentia-button[data-appearance="paper"]:is(:hover, :active) {
+    transform: none;
+    transition: none;
+  }
+}

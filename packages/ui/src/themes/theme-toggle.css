@@ -1,0 +1,46 @@
+.theme-menu {
+  position: relative;
+}
+.theme-menu > summary {
+  list-style: none;
+  cursor: pointer;
+}
+.theme-menu > summary::-webkit-details-marker {
+  display: none;
+}
+.theme-menu-options {
+  position: absolute;
+  z-index: 60;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 160px;
+  padding: 6px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-background);
+  color: var(--color-text);
+  box-shadow: var(--shadow-subtle);
+}
+.theme-menu-options button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+.theme-menu-options button:hover,
+.theme-menu-options button[aria-pressed="true"] {
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+.theme-menu :focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}

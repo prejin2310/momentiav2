@@ -1,0 +1,11 @@
+{
+ "page": null,
+ "url": "http://localhost:3000/sign-in",
+ "root": null,
+ "kind": "software",
+ "category": "Momentia account sign-in",
+ "primary": "Continue with Google",
+ "rounds": 3,
+ "start": "2026-12-06T13:30:04.441Z",
+ "by": "gate.mjs --start"
+}

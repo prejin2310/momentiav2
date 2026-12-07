@@ -1,0 +1,6 @@
+2026/12/06-19:07:12.311 351c Reusing MANIFEST D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/12/06-19:07:12.312 351c Recovering log #10
+2026/12/06-19:07:12.312 351c Reusing old log D:\Dev Space\momentiav2\.taste-skill\chrome-sign-in\Default\EdgeCoupons/coupons_data.db/000010.log 
+2026/12/06-19:07:13.012 4904 Level-0 table #14: started
+2026/12/06-19:07:13.015 4904 Level-0 table #14: 683376 bytes OK
+2026/12/06-19:07:13.018 4904 Delete type=0 #10
