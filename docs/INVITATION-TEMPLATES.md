@@ -1,5 +1,9 @@
 # Invitation template contract
 
+Signature Premium 06 adds `bougainvillea-villa` at semantic version `1.0.0`.
+See [Bougainvillea Villa](BOUGAINVILLEA-VILLA.md) for its isolated 3D architecture,
+fallbacks, editing contract, original assets and deliberately skipped verification.
+
 The registered templates are `the-eternal-vows`, `floral-beauty` (the template
 previously called Kerala Heritage), `royal-kerala`, and `divine-heritage`. Existing IDs, asset paths,
 and demo URLs remain stable. Templates keep their own markup, colours, fonts,

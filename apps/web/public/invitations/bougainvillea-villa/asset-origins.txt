@@ -1,0 +1,5 @@
+Original artwork generated with OpenAI built-in image_gen for Bougainvillea Villa.
+Source PNGs: output/bougainvillea-villa/originals/
+Prompt set: output/bougainvillea-villa/PROMPTS.md
+Metadata: packages/themes/src/bougainvillea-villa/asset-manifest.json
+No customer photographs are included.

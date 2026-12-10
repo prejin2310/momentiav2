@@ -2,6 +2,7 @@ export { eternalVowsTemplate } from "./the-eternal-vows/index.js";
 export { floralBeautyTemplate } from "./floral-beauty/index.js";
 export { royalKeralaTemplate } from "./royal-kerala/index.js";
 export { divineHeritageTemplate } from "./divine-heritage/index.js";
+export { bougainvilleaVillaTemplate } from "./bougainvillea-villa/index.js";
 export { mergeTemplateData } from "./merge-template-data.js";
 
 export {

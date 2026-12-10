@@ -1,0 +1,25 @@
+const base = "/invitations/bougainvillea-villa";
+export const assets = Object.fromEntries(
+  [
+    "thumbnail",
+    "wall",
+    "floor",
+    "door",
+    "handle",
+    "arch",
+    "pink-branch",
+    "magenta-branch",
+    "white-branch",
+    "hanging",
+    "petal",
+    "foliage",
+    "garden",
+    "lantern",
+    "lights",
+    "paper",
+    "envelope",
+    "seal",
+    "frame",
+    "sunset",
+  ].map((name) => [name, `${base}/${name}.webp`]),
+);

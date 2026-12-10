@@ -11,6 +11,22 @@ export function InvitationArtwork({
   priority = false,
   className = "",
 }) {
+  if (design.treatment === "bougainvillea-villa")
+    return (
+      <div
+        className={`invitation-art ${className}`}
+        style={{ position: "relative", overflow: "hidden" }}
+      >
+        <Image
+          src={design.image}
+          alt={`${design.name}: a Mediterranean villa entrance covered in bougainvillea`}
+          fill
+          sizes="(max-width: 768px) 90vw, 480px"
+          priority={priority}
+          style={{ objectFit: "cover" }}
+        />
+      </div>
+    );
   if (design.treatment === "divine-heritage")
     return (
       <DivineHeritageArtwork

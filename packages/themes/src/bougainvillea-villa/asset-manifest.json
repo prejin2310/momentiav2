@@ -1,0 +1,202 @@
+[
+  {
+    "name": "thumbnail",
+    "path": "/invitations/bougainvillea-villa/thumbnail.webp",
+    "width": 800,
+    "height": 1200,
+    "bytes": 303320,
+    "alpha": false,
+    "source": "output/bougainvillea-villa/originals/thumbnail.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "pink-branch",
+    "path": "/invitations/bougainvillea-villa/pink-branch.webp",
+    "width": 1024,
+    "height": 683,
+    "bytes": 184194,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/pink-branch.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "magenta-branch",
+    "path": "/invitations/bougainvillea-villa/magenta-branch.webp",
+    "width": 1024,
+    "height": 683,
+    "bytes": 158654,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/magenta-branch.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "white-branch",
+    "path": "/invitations/bougainvillea-villa/white-branch.webp",
+    "width": 1024,
+    "height": 683,
+    "bytes": 152538,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/white-branch.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "foliage",
+    "path": "/invitations/bougainvillea-villa/foliage.webp",
+    "width": 792,
+    "height": 1024,
+    "bytes": 177632,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/foliage.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "wall",
+    "path": "/invitations/bougainvillea-villa/wall.webp",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 153558,
+    "alpha": false,
+    "source": "output/bougainvillea-villa/originals/wall.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "floor",
+    "path": "/invitations/bougainvillea-villa/floor.webp",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 284390,
+    "alpha": false,
+    "source": "output/bougainvillea-villa/originals/floor.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "door",
+    "path": "/invitations/bougainvillea-villa/door.webp",
+    "width": 576,
+    "height": 1024,
+    "bytes": 125382,
+    "alpha": false,
+    "source": "output/bougainvillea-villa/originals/door.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "petal",
+    "path": "/invitations/bougainvillea-villa/petal.webp",
+    "width": 128,
+    "height": 85,
+    "bytes": 4578,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/petal.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "handle",
+    "path": "/invitations/bougainvillea-villa/handle.webp",
+    "width": 256,
+    "height": 512,
+    "bytes": 23614,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/handle.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "arch",
+    "path": "/invitations/bougainvillea-villa/arch.webp",
+    "width": 1024,
+    "height": 936,
+    "bytes": 121448,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/arch.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "hanging",
+    "path": "/invitations/bougainvillea-villa/hanging.webp",
+    "width": 1024,
+    "height": 683,
+    "bytes": 202000,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/hanging.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "garden",
+    "path": "/invitations/bougainvillea-villa/garden.webp",
+    "width": 1024,
+    "height": 576,
+    "bytes": 199720,
+    "alpha": false,
+    "source": "output/bougainvillea-villa/originals/garden.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "lantern",
+    "path": "/invitations/bougainvillea-villa/lantern.webp",
+    "width": 341,
+    "height": 512,
+    "bytes": 23828,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/lantern.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "lights",
+    "path": "/invitations/bougainvillea-villa/lights.webp",
+    "width": 1024,
+    "height": 341,
+    "bytes": 44324,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/lights.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "paper",
+    "path": "/invitations/bougainvillea-villa/paper.webp",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 101400,
+    "alpha": false,
+    "source": "output/bougainvillea-villa/originals/paper.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "envelope",
+    "path": "/invitations/bougainvillea-villa/envelope.webp",
+    "width": 1024,
+    "height": 512,
+    "bytes": 54884,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/envelope.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "seal",
+    "path": "/invitations/bougainvillea-villa/seal.webp",
+    "width": 512,
+    "height": 341,
+    "bytes": 17328,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/seal.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "frame",
+    "path": "/invitations/bougainvillea-villa/frame.webp",
+    "width": 819,
+    "height": 1024,
+    "bytes": 158920,
+    "alpha": true,
+    "source": "output/bougainvillea-villa/originals/frame.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  },
+  {
+    "name": "sunset",
+    "path": "/invitations/bougainvillea-villa/sunset.webp",
+    "width": 1024,
+    "height": 576,
+    "bytes": 75882,
+    "alpha": false,
+    "source": "output/bougainvillea-villa/originals/sunset.png",
+    "provenance": "Original OpenAI built-in image_gen generation"
+  }
+]

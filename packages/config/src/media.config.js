@@ -9,6 +9,16 @@ const freeze = (value) => {
 };
 /** Public data-only policies. They never authorize publishing or customer uploads. */
 export const templateMediaConfig = freeze({
+  "bougainvillea-villa": {
+    "1.0.0": {
+      fields: {
+        bride: { path: "images.bride", maxCount: 1 },
+        groom: { path: "images.groom", maxCount: 1 },
+        gallery: { path: "images.gallery", maxCount: 4 },
+      },
+      music: { enabled: true, allowedTrackIds: "approved-library" },
+    },
+  },
   "divine-heritage": {
     "1.0.0": {
       fields: {

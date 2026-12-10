@@ -17,6 +17,7 @@ export const routesConfig = {
     floralBeautyDemo: "/demo/floral-beauty",
     royalKeralaDemo: "/demo/royal-kerala",
     divineHeritageDemo: "/demo/divine-heritage",
+    bougainvilleaVillaDemo: "/demo/bougainvillea-villa",
     about: "/about",
     contact: "/contact",
     faq: "/faq",

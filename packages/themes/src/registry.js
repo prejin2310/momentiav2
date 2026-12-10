@@ -2,6 +2,7 @@ import { eternalVowsTemplate } from "./the-eternal-vows/index.js";
 import { floralBeautyTemplate } from "./floral-beauty/index.js";
 import { royalKeralaTemplate } from "./royal-kerala/index.js";
 import { divineHeritageTemplate } from "./divine-heritage/index.js";
+import { bougainvilleaVillaTemplate } from "./bougainvillea-villa/index.js";
 
 function freeze(value) {
   if (value && typeof value === "object" && !Object.isFrozen(value)) {
@@ -16,6 +17,9 @@ function freeze(value) {
  * config, schema, defaults, palette, styles and component implementation.
  */
 export const invitationTemplateVersions = freeze({
+  [bougainvilleaVillaTemplate.id]: {
+    [bougainvilleaVillaTemplate.version]: bougainvilleaVillaTemplate,
+  },
   [eternalVowsTemplate.id]: {
     [eternalVowsTemplate.version]: eternalVowsTemplate,
   },
