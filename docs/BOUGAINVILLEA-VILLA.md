@@ -11,14 +11,18 @@ versions are retained. Demo route: `/demo/bougainvillea-villa`.
    wooden doors, textured stucco archway, lanterns, flowers, pointer parallax and
    a small floating-petal effect. Guests can read details without opening the doors.
 2. A five-second user-triggered entrance rotates both doors and moves the camera
-   through the arch. Skip works immediately; replay restores the entrance. Normal
-   browser scrolling remains available throughout.
-3. A perspective stationery scene opens an envelope flap and slides out the ivory
-   letter. Wax-seal initials and every editable word remain accessible HTML.
+   through the arch on desktop and mobile. Its progress follows elapsed time so a
+   slower phone does not stretch the animation. The layered fallback also opens
+   its doors and moves into the garden. The final view settles before navigation.
+   Skip works immediately; replay restores the entrance. Normal browser scrolling
+   remains available throughout.
+3. The invitation words sit within the villa scene and travel through the viewport
+   as guests scroll. Names, date, time and every editable word remain accessible HTML.
 4. Couple/family introductions support optional portraits in architectural frames,
    parents, family details and personal quotes. The story has its own optional section.
 5. Ordered garden celebration cards support dates, local times, addresses, directions,
    descriptions, visibility, event kinds and curated original artwork.
+   Story, event and venue copy use translucent garden surfaces without paper texture.
 6. Up to four local gallery images have architectural frames, perspective movement,
    optional captions and a shared native-dialog viewer with Escape and focus handling.
 7. Countdown and venue use the configured wedding instant/timezone. Completed events
@@ -52,6 +56,10 @@ The same scroll parallax is enabled at mobile widths. Passive primary-touch and 
 events also provide the subtle pointer depth, releasing to neutral without capturing
 gestures or preventing native scrolling. Visual-viewport and content-resize observers
 refresh progress when the mobile browser chrome or loaded content changes size.
+Section text follows its own local scroll progress on mobile and desktop. The mobile
+backdrop uses a sticky viewport layer so its architectural planes stay visible while
+the invitation scrolls inside the iframe. The separate envelope and wax-seal
+presentation has been removed.
 foreground flowers, intermediate architecture and distant courtyard have different depths.
 Lighting warms near the closing section. DPR caps at 1.5; performance decline reduces it
 to 1 and removes shadows. Shadows use a single 512px map; no real-time reflections or

@@ -106,11 +106,11 @@ function Wall({ textures, palette, position = [0, 0, 0] }) {
       {[-1, 1].map((side) => (
         <mesh
           key={side}
-          position={[side * 4.1, 3.5, 0]}
+          position={[side * 9.7, 3.5, 0]}
           castShadow
           receiveShadow
         >
-          <boxGeometry args={[4.8, 7, 0.55]} />
+          <boxGeometry args={[16, 7, 0.55]} />
           <meshStandardMaterial
             map={textures.wall}
             color={palette.stone}
@@ -352,11 +352,18 @@ function World({ textures, movement, intro, palette, settings, onReady }) {
     const travel = MathUtils.smoothstep(opened, 0.25, 1);
     const targetZ = 10 - travel * 12 - progress * 10;
     const targetX = settings.motion.parallax
-      ? Math.sin(progress * Math.PI * 2) * 0.5 + movement.pointer.get() * 0.15
+      ? movement.pointer.get() * 0.15
       : 0;
+    const targetY = settings.motion.parallax ? 2.7 + progress * 0.16 : 2.7;
     camera.position.x = MathUtils.damp(
       camera.position.x,
       targetX,
+      3,
+      Math.min(delta, 0.05),
+    );
+    camera.position.y = MathUtils.damp(
+      camera.position.y,
+      targetY,
       3,
       Math.min(delta, 0.05),
     );
@@ -370,7 +377,10 @@ function World({ textures, movement, intro, palette, settings, onReady }) {
     const golden = MathUtils.smoothstep(progress, 0.65, 1);
     light.current.color.setRGB(1, 1 - golden * 0.22, 1 - golden * 0.5);
     scene.background.copy(day).lerp(warm, golden);
-    if (movement.active || Math.abs(camera.position.z - targetZ) > 0.01)
+    if (
+      (movement.active && movement.visible) ||
+      Math.abs(camera.position.z - targetZ) > 0.01
+    )
       invalidate();
   });
   return (
@@ -472,7 +482,7 @@ export default function VillaScene({
       tabIndex={-1}
       shadows={!low}
       dpr={low ? 1 : [1, 1.5]}
-      frameloop={movement.visible ? "demand" : "never"}
+      frameloop="demand"
       gl={{ alpha: false, antialias: false, powerPreference: "low-power" }}
       fallback={null}
     >

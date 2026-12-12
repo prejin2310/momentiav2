@@ -15,4 +15,55 @@ html{scroll-behavior:smooth;color-scheme:light}body{margin:0}*{box-sizing:border
 @media(min-width:700px){.bv-portrait-grid,.bv-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bv-gallery figure:nth-child(even){margin-top:5rem}.bv-event{width:70%;padding:4rem}.bv-event:nth-child(even){justify-self:end}.bv-css-doorway{left:33%;width:34%}.bv-css-arch{left:27%;width:46%}.bv-css-wall{mask:linear-gradient(#000 0 0) left/33% 100% no-repeat,linear-gradient(#000 0 0) right/33% 100% no-repeat,linear-gradient(#000 0 0) top/100% 8% no-repeat}.bv-css-lantern-left{left:20%}.bv-css-lantern-right{right:20%}.bv-controls{left:auto;right:1rem;bottom:1rem;width:auto;border:1px solid #d6c8b5;padding:.3rem .7rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bv *,.bv *:before,.bv *:after{animation:none!important;transition:none!important}.bv-letter{transform:none!important}.bv-section{min-height:auto}.bv-opening{min-height:100svh}}
 .bv[data-motion=off] .bv-letter{transition:none;transform:none}.bv[data-motion=off] .bv-envelope-flap{transition:none}.bv[data-motion=off] .bv-button{transition:none}.bv[data-motion=off] .bv-button:hover{transform:none}
+/* The invitation sits within the villa journey. Its words travel with each
+   scroll instead of opening as a separate envelope or wax-sealed letter. */
+.bv-backdrop{z-index:0}
+.bv-css-doorway,.bv-css-arch{left:50%}.bv-css-doorway{transform:translateX(-50%)}
+.bv-opening,.bv main{position:relative;z-index:1}
+.bv-letter-section{padding-block:clamp(5rem,10vw,9rem);background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--bv-background) 72%,transparent) 50%,transparent)}
+.bv-invitation-content{width:min(100%,760px);padding:clamp(2rem,6vw,5rem);background:radial-gradient(ellipse,color-mix(in srgb,var(--bv-background) 94%,transparent) 0%,color-mix(in srgb,var(--bv-background) 80%,transparent) 62%,transparent 76%);color:var(--bv-ink)}
+.bv-invitation-content .bv-names{font-family:var(--bv-script);font-size:clamp(3.1rem,9vw,6rem);line-height:1.3;color:var(--bv-accent)}
+.bv-invitation-content .bv-names span{display:block;font-family:var(--bv-display);font-size:.5em;margin:.1em}
+.bv-invitation-content h3{font-size:clamp(1.6rem,3vw,2.2rem)}
+.bv-invitation-content .bv-blessing{font-family:var(--bv-display);font-style:italic;font-size:1.5rem}
+.bv-invitation-content .bv-letter-date{display:flex;flex-direction:column;border-block:1px solid #ab967955;padding:1.4rem 0;margin:2rem 0;gap:.3rem}
+.bv-portraits{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--bv-background) 88%,transparent) 45%,transparent)}
+.bv-gallery{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--bv-background) 88%,transparent) 50%,transparent)}
+.bv-person{padding:clamp(1rem,3vw,2rem);background:color-mix(in srgb,var(--bv-background) 90%,transparent)}
+.bv-venue{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--bv-background) 72%,transparent),transparent)}
+.bv-heading{padding:1rem 1.5rem;background:color-mix(in srgb,var(--bv-background) 80%,transparent)}
+.bv-closing .bv-heading{background:transparent}
+/* These three chapters read as part of the garden, without a paper surface. */
+.bv-story,.bv-events,.bv-venue{background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--bv-background) 58%,transparent) 50%,transparent)}
+.bv-story .bv-paper,.bv-venue .bv-paper,.bv-event{background:color-mix(in srgb,var(--bv-background) 86%,transparent);box-shadow:none}
+@media(max-width:699px){
+  .bv-backdrop{position:fixed;inset:0;height:100svh;margin:0}
+  .bv-fallback{height:100svh}
+  .bv-opening{min-height:100svh;display:flex;align-items:flex-start;justify-content:center;padding:clamp(1.25rem,5svh,3rem) .75rem calc(5.5rem + env(safe-area-inset-bottom))}
+  .bv-opening-copy{z-index:2;width:min(100%,390px);max-width:none;padding:.65rem 1rem 1rem;background:radial-gradient(ellipse at 50% 42%,#241b16cf 0%,#241b1699 56%,#241b164d 78%,transparent 100%);will-change:transform}
+  .bv-opening .bv-eyebrow{font-size:.6rem;letter-spacing:.16em}
+  .bv-opening .bv-monogram{font-size:clamp(2.2rem,9vw,3.4rem);line-height:1.1}
+  .bv-opening h1{font-size:clamp(2.55rem,11vw,4rem);line-height:.98;margin:.15em 0}
+  .bv-opening .bv-script{font-size:clamp(1.35rem,5.6vw,1.9rem);line-height:1.2;margin:.25rem 0}
+  .bv-opening-copy>p:not(.bv-eyebrow):not(.bv-monogram):not(.bv-script){margin:.5rem 0}
+  .bv-opening .bv-button{min-height:44px;padding:.65rem 1rem}
+  .bv-opening .bv-link{margin:.15rem auto}
+  .bv-scroll-note{display:none}
+  .bv-hanging-flowers{z-index:0;top:auto;bottom:7%;right:-20%;width:min(62vw,270px);opacity:.65}
+  .bv-css-doorway{position:absolute;left:50%;top:32%;width:min(76vw,350px);height:58%;transform:translateX(-50%)}
+  .bv-css-arch{left:50%;top:24%;width:min(96vw,440px);height:72%}
+  .bv-css-flowers{width:58%;height:55%;top:34%}
+  .bv-css-flowers-left{left:-25%}.bv-css-flowers-right{right:-25%}
+  .bv-css-lantern{top:54%;width:13%}.bv-css-lantern-left{left:2%}.bv-css-lantern-right{right:2%}
+  .bv-invitation-content{padding-inline:1.25rem}
+  .bv-section{padding-inline:1rem}
+  .bv-person{width:100%}
+}
+@media(max-width:699px) and (max-height:620px){
+  .bv-opening{padding-top:.75rem}
+  .bv-opening-copy{padding:.35rem .75rem .55rem}
+  .bv-opening .bv-monogram{font-size:2rem}
+  .bv-opening h1{font-size:clamp(2.2rem,9vw,3rem)}
+  .bv-opening .bv-script{font-size:1.25rem}
+}
 `;

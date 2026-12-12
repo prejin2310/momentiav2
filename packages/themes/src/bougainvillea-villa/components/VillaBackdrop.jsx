@@ -24,9 +24,15 @@ export function VillaBackdrop({ movement, intro, palette, settings }) {
   const [ready, setReady] = useState(false);
   const leftDoor = useTransform(intro, [0, 0.55], [0, -110]);
   const rightDoor = useTransform(intro, [0, 0.55], [0, 110]);
+  const entranceScale = useTransform(intro, [0, 0.35, 1], [1, 1, 1.38]);
   const sunset = useTransform(movement.progress, [0.65, 1], [0, 0.8]);
-  const gardenScale = useTransform(movement.progress, [0, 1], [1, 1.12]);
-  const foregroundY = useTransform(movement.progress, [0, 1], [0, -90]);
+  const gardenScale = useTransform(
+    movement.progress,
+    (progress) => 1.08 + (settings.motion.parallax ? progress * 0.12 : 0),
+  );
+  const gardenY = useTransform(movement.progress, (value) => -value * 36);
+  const foregroundY = useTransform(movement.progress, (value) => -value * 64);
+  const archY = useTransform(movement.progress, (value) => -value * 24);
   useEffect(() => {
     if (movement.reduced) return;
     // Renderer creation is the capability probe; boundary also catches context failure.
@@ -36,12 +42,19 @@ export function VillaBackdrop({ movement, intro, palette, settings }) {
     capable && !failed && !movement.reduced && settings.motion.enabled;
   return (
     <div className="bv-backdrop" aria-hidden="true">
-      <div className="bv-fallback" data-covered={render3d && ready}>
+      <motion.div
+        className="bv-fallback"
+        data-covered={render3d && ready}
+        style={{ scale: entranceScale }}
+      >
         <motion.img
           className="bv-garden"
           src={assets.garden}
           alt=""
-          style={{ scale: settings.motion.parallax ? gardenScale : 1 }}
+          style={{
+            scale: gardenScale,
+            y: settings.motion.parallax ? gardenY : 0,
+          }}
         />
         <div className="bv-css-wall" />
         <div className="bv-css-doorway">
@@ -54,7 +67,12 @@ export function VillaBackdrop({ movement, intro, palette, settings }) {
             style={{ rotateY: rightDoor }}
           />
         </div>
-        <img className="bv-css-arch" src={assets.arch} alt="" />
+        <motion.img
+          className="bv-css-arch"
+          src={assets.arch}
+          alt=""
+          style={{ x: "-50%", y: settings.motion.parallax ? archY : 0 }}
+        />
         {settings.decorations.flowers && (
           <>
             <motion.img
@@ -86,7 +104,7 @@ export function VillaBackdrop({ movement, intro, palette, settings }) {
           </>
         )}
         <motion.div className="bv-sunset-wash" style={{ opacity: sunset }} />
-      </div>
+      </motion.div>
       {render3d && (
         <SceneBoundary onFail={() => setFailed(true)}>
           <Suspense fallback={null}>

@@ -64,6 +64,7 @@ export function useVillaMotion(root, enabled, paused) {
     media.addEventListener("change", preferences);
     doc.addEventListener("visibilitychange", visibility);
     view.addEventListener("scroll", scroll, { passive: true });
+    doc.addEventListener("scroll", scroll, { passive: true, capture: true });
     view.addEventListener("resize", scroll);
     view.visualViewport?.addEventListener("resize", scroll);
     view.visualViewport?.addEventListener("scroll", scroll, { passive: true });
@@ -71,12 +72,14 @@ export function useVillaMotion(root, enabled, paused) {
     node.addEventListener("pointermove", move, { passive: true });
     node.addEventListener("pointerup", release, { passive: true });
     node.addEventListener("pointercancel", release, { passive: true });
+    node.addEventListener("touchmove", scroll, { passive: true });
     return () => {
       observer.disconnect();
       resizeObserver?.disconnect();
       media.removeEventListener("change", preferences);
       doc.removeEventListener("visibilitychange", visibility);
       view.removeEventListener("scroll", scroll);
+      doc.removeEventListener("scroll", scroll, true);
       view.removeEventListener("resize", scroll);
       view.visualViewport?.removeEventListener("resize", scroll);
       view.visualViewport?.removeEventListener("scroll", scroll);
@@ -84,6 +87,7 @@ export function useVillaMotion(root, enabled, paused) {
       node.removeEventListener("pointermove", move);
       node.removeEventListener("pointerup", release);
       node.removeEventListener("pointercancel", release);
+      node.removeEventListener("touchmove", scroll);
       if (frame != null) view.cancelAnimationFrame(frame);
     };
   }, [root, pointer, progress, enabled, paused]);
@@ -92,7 +96,7 @@ export function useVillaMotion(root, enabled, paused) {
     pointer,
     reduced,
     visible,
-    active: enabled && !paused && !reduced && visible,
+    active: enabled && !paused && !reduced,
     timing,
   };
 }

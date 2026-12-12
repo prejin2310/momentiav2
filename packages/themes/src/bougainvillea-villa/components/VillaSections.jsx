@@ -1,19 +1,20 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { motion, useTransform } from "framer-motion";
+import { motion, useMotionValue, useTransform } from "framer-motion";
 import { Modal } from "@repo/ui/components";
 import { studioConfig } from "@repo/config";
 import { formatEventTime } from "../../content.js";
 import { useGallerySelection } from "../../hooks/useGallerySelection.js";
 import { assets } from "../assets.js";
 
-function Heading({ copy }) {
-  return (
+function Heading({ copy, movement }) {
+  const heading = (
     <header className="bv-heading">
       <p className="bv-eyebrow">{copy.eyebrow}</p>
       <h2>{copy.title}</h2>
     </header>
   );
+  return movement ? <Reveal movement={movement}>{heading}</Reveal> : heading;
 }
 function Directions({ url, children }) {
   let href;
@@ -35,54 +36,68 @@ function Directions({ url, children }) {
   ) : null;
 }
 function Reveal({ children, movement, className = "" }) {
+  const ref = useRef(null);
+  const travel = useMotionValue(0);
+  useEffect(() => {
+    const node = ref.current;
+    if (!node || !movement.active) {
+      travel.set(0);
+      return;
+    }
+    const view = node.ownerDocument.defaultView;
+    let frame = null;
+    const measure = () => {
+      frame = null;
+      const rect = node.getBoundingClientRect();
+      // Remove our own translation from the measured position so the motion
+      // cannot feed back into itself as the guest scrolls.
+      const top = rect.top - travel.get();
+      const progress = Math.max(
+        0,
+        Math.min(
+          1,
+          (view.innerHeight - top) / (view.innerHeight + rect.height),
+        ),
+      );
+      travel.set((0.5 - progress) * 96);
+    };
+    const schedule = () => {
+      if (frame === null) frame = view.requestAnimationFrame(measure);
+    };
+    measure();
+    view.addEventListener("scroll", schedule, { passive: true });
+    node.ownerDocument.addEventListener("scroll", schedule, {
+      passive: true,
+      capture: true,
+    });
+    node.addEventListener("touchmove", schedule, { passive: true });
+    view.addEventListener("resize", schedule);
+    view.visualViewport?.addEventListener("resize", schedule);
+    return () => {
+      view.removeEventListener("scroll", schedule);
+      node.ownerDocument.removeEventListener("scroll", schedule, true);
+      node.removeEventListener("touchmove", schedule);
+      view.removeEventListener("resize", schedule);
+      view.visualViewport?.removeEventListener("resize", schedule);
+      if (frame !== null) view.cancelAnimationFrame(frame);
+    };
+  }, [movement.active, travel]);
   return (
-    <motion.div
-      className={className}
-      initial={false}
-      whileInView={
-        movement.active ? { y: [20, 0], rotateX: [2, 0] } : undefined
-      }
-      viewport={{ once: true, amount: 0.15 }}
-      transition={{ duration: 0.8, ease: "easeOut" }}
-    >
+    <motion.div ref={ref} className={className} style={{ y: travel }}>
       {children}
     </motion.div>
   );
 }
 
-export function VillaLetter({
-  copy,
-  people,
-  initials,
-  date,
-  time,
-  venue,
-  movement,
-}) {
-  const ref = useRef();
-  const [opened, setOpened] = useState(false);
-  useEffect(() => {
-    const node = ref.current;
-    const observer = new node.ownerDocument.defaultView.IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) setOpened(true);
-      },
-      { threshold: 0.15 },
-    );
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, []);
+export function VillaLetter({ copy, people, date, time, venue, movement }) {
   return (
     <section
-      ref={ref}
       id="bv-invitation"
       className="bv-section bv-letter-section"
       tabIndex={-1}
     >
-      <div className="bv-envelope" data-open={opened || !movement.active}>
-        <div className="bv-envelope-back" aria-hidden="true" />
-        <div className="bv-envelope-flap" aria-hidden="true" />
-        <article className="bv-letter">
+      <Reveal movement={movement} className="bv-invitation-content">
+        <article>
           <p className="bv-eyebrow">{copy.eyebrow}</p>
           {copy.blessing && <p className="bv-blessing">{copy.blessing}</p>}
           <p>{copy.families}</p>
@@ -100,10 +115,7 @@ export function VillaLetter({
           </div>
           <p className="bv-script">{copy.closing}</p>
         </article>
-        <div className="bv-envelope-front" aria-hidden="true">
-          <span className="bv-wax">{initials}</span>
-        </div>
-      </div>
+      </Reveal>
     </section>
   );
 }
@@ -111,7 +123,7 @@ export function VillaLetter({
 export function VillaPortraits({ copy, people, images, movement, branch }) {
   return (
     <section id="bv-portraits" className="bv-section bv-portraits">
-      <Heading copy={copy} />
+      <Heading copy={copy} movement={movement} />
       <div className="bv-portrait-grid">
         {people.map((person) => (
           <Reveal key={person.id} movement={movement} className="bv-person">
@@ -183,7 +195,7 @@ export function VillaEvents({ copy, locale, movement, branch }) {
   };
   return (
     <section id="bv-events" className="bv-section bv-events">
-      <Heading copy={copy} />
+      <Heading copy={copy} movement={movement} />
       <div className="bv-event-list">
         {copy.items
           .filter((event) => !event.hidden)
@@ -238,7 +250,7 @@ export function VillaGallery({ copy, images, movement }) {
   if (!images.length) return null;
   return (
     <section id="bv-gallery" className="bv-section bv-gallery">
-      <Heading copy={copy} />
+      <Heading copy={copy} movement={movement} />
       <div className="bv-gallery-grid">
         {images.slice(0, 4).map((photo, index) => (
           <motion.figure
@@ -322,14 +334,14 @@ function Countdown({ copy, wedding }) {
   );
 }
 
-export function VillaVenue({ copy, countdown, wedding, date, time }) {
+export function VillaVenue({ copy, countdown, wedding, date, time, movement }) {
   const email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(copy.email)
     ? copy.email
     : null;
   const phone = /^\+?[\d\s()-]{6,40}$/.test(copy.phone) ? copy.phone : null;
   return (
     <section id="bv-venue" className="bv-section bv-venue">
-      <div className="bv-paper">
+      <Reveal movement={movement} className="bv-paper">
         <Heading copy={copy} />
         <Countdown copy={countdown} wedding={wedding} />
         <p className="bv-event-date">
@@ -349,7 +361,7 @@ export function VillaVenue({ copy, countdown, wedding, date, time }) {
             )}
           </div>
         )}
-      </div>
+      </Reveal>
     </section>
   );
 }
@@ -360,6 +372,7 @@ export function VillaClosing({
   onCelebrate,
   celebrating,
   settings,
+  movement,
 }) {
   return (
     <section id="bv-closing" className="bv-section bv-closing">
@@ -377,7 +390,7 @@ export function VillaClosing({
           loading="lazy"
         />
       )}
-      <div className="bv-closing-copy">
+      <Reveal movement={movement} className="bv-closing-copy">
         <Heading copy={copy} />
         <p>{copy.message}</p>
         <p className="bv-script bv-signature">{names}</p>
@@ -400,7 +413,7 @@ export function VillaClosing({
         >
           {copy.brand}
         </a>
-      </div>
+      </Reveal>
     </section>
   );
 }

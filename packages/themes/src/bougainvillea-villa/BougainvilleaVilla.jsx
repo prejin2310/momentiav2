@@ -1,6 +1,11 @@
 "use client";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { MotionConfig, motion, useMotionValue } from "framer-motion";
+import {
+  MotionConfig,
+  motion,
+  useMotionValue,
+  useTransform,
+} from "framer-motion";
 import { OrderedSections } from "@repo/ui/components";
 import { mergeTemplateData } from "../merge-template-data.js";
 import { resolveTemplateContent } from "../content.js";
@@ -46,6 +51,7 @@ export function BougainvilleaVilla({
   const [demoPalette, setDemoPalette] = useState(null);
   const intro = useMotionValue(settings.sections.opening ? 0 : 1);
   const movement = useVillaMotion(root, settings.motion.enabled, paused);
+  const openingTravel = useTransform(movement.progress, [0, 0.16], [0, -110]);
   const paletteId = demoPalette ?? settings.paletteId;
   const palette = mergeTemplateData(
     palettes[paletteId] ?? palettes[config.paletteId],
@@ -98,30 +104,23 @@ export function BougainvilleaVilla({
       finish();
       return;
     }
-    if (!movement.active) return;
     const view = root.current.ownerDocument.defaultView;
     let frame;
-    let previous;
+    let finishTimer;
+    const startedAt = view.performance.now() - intro.get() * 5000;
     const tick = (now) => {
-      const delta = previous == null ? 0 : Math.min(50, now - previous);
-      previous = now;
-      intro.set(Math.min(1, intro.get() + delta / 5000));
-      if (intro.get() >= 1) finish();
+      intro.set(Math.min(1, (now - startedAt) / 5000));
+      if (intro.get() >= 1) finishTimer = view.setTimeout(finish, 700);
       else frame = view.requestAnimationFrame(tick);
     };
     frame = view.requestAnimationFrame(tick);
-    return () => view.cancelAnimationFrame(frame);
-  }, [
-    phase,
-    movement.active,
-    movement.reduced,
-    settings.motion.enabled,
-    intro,
-    finish,
-  ]);
+    return () => {
+      view.cancelAnimationFrame(frame);
+      view.clearTimeout(finishTimer);
+    };
+  }, [phase, movement.reduced, settings.motion.enabled, intro, finish]);
   function open() {
-    if (!movement.active) finish();
-    else setPhase("opening");
+    setPhase("opening");
   }
   function replay() {
     intro.set(0);
@@ -143,7 +142,6 @@ export function BougainvilleaVilla({
       <VillaLetter
         copy={content.invitation}
         people={people}
-        initials={initials}
         date={date}
         time={time}
         venue={content.venue}
@@ -182,6 +180,7 @@ export function BougainvilleaVilla({
         wedding={content.wedding}
         date={date}
         time={time}
+        movement={textMovement}
       />
     ),
     closing: (
@@ -191,6 +190,7 @@ export function BougainvilleaVilla({
         onCelebrate={celebrate}
         celebrating={celebrating}
         settings={settings}
+        movement={textMovement}
       />
     ),
   };
@@ -265,7 +265,10 @@ export function BougainvilleaVilla({
                   ))}
                 </div>
               )}
-            <div className="bv-opening-copy">
+            <motion.div
+              className="bv-opening-copy"
+              style={{ y: movement.active ? openingTravel : 0 }}
+            >
               <p className="bv-eyebrow">{content.opening.eyebrow}</p>
               <p className="bv-monogram">{initials}</p>
               <h1>{names}</h1>
@@ -288,7 +291,7 @@ export function BougainvilleaVilla({
               >
                 {content.opening.skip}
               </button>
-            </div>
+            </motion.div>
             <p className="bv-scroll-note">{content.opening.scroll}</p>
           </section>
         )}

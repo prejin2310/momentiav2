@@ -41,7 +41,7 @@ export const defaultContent = {
     entering: "Welcome to our celebration",
   },
   invitation: {
-    eyebrow: "A letter for you",
+    eyebrow: "The invitation",
     blessing: "Love grows wherever we are together.",
     families: "Together with their families",
     title: "You are warmly invited",
