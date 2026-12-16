@@ -1,0 +1,203 @@
+/* A footage-matched scene, scoped independently of the application theme. */
+.homepage.cinematic-homepage { overflow: visible; }
+.cinematic-hero {
+  --hero-bg: #e2e8e1;
+  --hero-paper: #f3f0e7;
+  --hero-ink: #10201f;
+  --hero-title-ink: #263b32;
+  --hero-ink-secondary: #2e3d3a;
+  --hero-muted: #4e5e58;
+  --hero-line: rgb(16 32 31 / 14%);
+  --hero-ghost: #aeb7ad;
+  --hero-gold: #b8862a;
+  --hero-gold-light: #e2b85a;
+  --hero-cobalt: #1f55a8;
+  --hero-emerald: #0e7a5f;
+  --hero-panel: #0f1d1c;
+  --hero-panel-secondary: #172a28;
+  --intro-ease: cubic-bezier(.2, .7, .1, 1);
+  --hero-gutter: clamp(24px, 5vw, 80px);
+  --hero-header-height: 80px;
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  background: var(--hero-bg);
+  color: var(--hero-ink);
+  font-family: var(--font-body);
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 32px;
+  color-scheme: light;
+}
+.cinema-scenery { position: absolute; inset: 0; overflow: hidden; z-index: -2; pointer-events: none; }
+.cinema-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 51% 50%; }
+.cinema-wordmark {
+  position: absolute;
+  top: 20svh;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-editorial, Georgia), serif;
+  font-size: clamp(80px, 13vw, 250px);
+  line-height: .8;
+  white-space: nowrap;
+  letter-spacing: .01em;
+  color: var(--hero-ghost);
+  opacity: 0;
+  mix-blend-mode: darken;
+  mask-image: linear-gradient(180deg, #000 0%, #000 78%, rgb(0 0 0 / 60%) 92%, rgb(0 0 0 / 35%) 100%);
+  transition: opacity 1.6s ease, letter-spacing 2.4s ease;
+}
+.cinematic-hero[data-started="true"] .cinema-wordmark { opacity: 1; letter-spacing: -.02em; }
+.cinematic-hero[data-fan="true"] .cinema-wordmark { opacity: 0; transition: opacity 1.4s ease; }
+.cinematic-hero[data-started="false"] .cinema-wordmark { transition: none; }
+.cinematic-hero[data-failed="true"] .cinema-video { visibility: hidden; }
+.cinema-legibility {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, rgb(226 232 225 / 82%), transparent 47%, transparent 65%, rgb(226 232 225 / 70%)),
+    linear-gradient(180deg, rgb(226 232 225 / 90%), transparent 22%, transparent 64%, #e2e8e1);
+}
+@supports (background: color-mix(in srgb, white, transparent)) {
+  .cinema-legibility {
+    background:
+      linear-gradient(90deg, color-mix(in srgb, var(--hero-bg) 82%, transparent), transparent 47%, transparent 65%, color-mix(in srgb, var(--hero-bg) 70%, transparent)),
+      linear-gradient(180deg, color-mix(in srgb, var(--hero-bg) 90%, transparent), transparent 22%, transparent 64%, var(--hero-bg));
+  }
+}
+.scrapbook-site .cinematic-hero .site-header { background: transparent; border-bottom: 1px solid var(--hero-line); color: var(--hero-ink); }
+.scrapbook-site .cinematic-hero .page-container { max-width: 1480px; padding-inline: var(--hero-gutter); }
+.scrapbook-site .cinematic-hero .header-inner { height: var(--hero-header-height); }
+.scrapbook-site .cinematic-hero .brand { color: var(--hero-ink); }
+.scrapbook-site .cinematic-hero .brand > span { color: var(--hero-ink); animation: none; }
+.cinematic-hero .brand-period { background: var(--hero-ink); }
+.scrapbook-site .cinematic-hero .nav-link,
+.scrapbook-site .cinematic-hero .sign-in,
+.cinematic-hero .header-search,
+.cinematic-hero .mobile-menu-button { color: var(--hero-ink); }
+.scrapbook-site .cinematic-hero .nav-link:hover,
+.scrapbook-site .cinematic-hero .nav-link[data-active="true"] { background: var(--hero-paper); color: var(--hero-ink); }
+.cinematic-hero .occasion-dropdown-panel { color: var(--scrap-ink); background: var(--scrap-paper); }
+.cinematic-hero :is(a, button, summary):focus-visible { outline: 2px solid var(--hero-cobalt); outline-offset: 4px; }
+.cinema-layout {
+  width: 100%; flex: 1; display: grid;
+  grid-template-columns: minmax(0, 400px) minmax(80px, 1fr) minmax(280px, 320px);
+  align-items: start;
+  align-content: center;
+  column-gap: 32px;
+  padding-block: clamp(80px, 12svh, 128px) 48px;
+}
+.cinema-copy { max-width: 400px; min-width: 0; }
+.cinema-label,
+.experience-highlights p {
+  font-family: var(--font-jetbrains-mono, monospace);
+  font-size: .625rem;
+  letter-spacing: .12em;
+  line-height: 1.8;
+  text-transform: uppercase;
+}
+.scrapbook-site .cinema-copy h1 { font-family: var(--font-heading); font-size: clamp(44px, 3.4vw, 58px); font-weight: 500; line-height: 1.15; letter-spacing: -.04em; margin: 0; color: var(--hero-title-ink); text-wrap: balance; overflow-wrap: break-word; }
+.cinema-right { grid-column: 3; min-width: 0; display: grid; gap: 24px; }
+.cinema-controls { display: grid; gap: 12px; min-width: 0; }
+.cinema-actions { display: grid; grid-template-columns: 1fr; gap: 12px; --scrap-ink: var(--hero-ink); --scrap-ink-inverse: var(--hero-paper); }
+.scrapbook-site .cinema-actions .momentia-button[data-size] { width: 100%; min-height: 52px; padding-block: 8px; justify-content: center; }
+.cinema-features { list-style: none; padding: 0; margin: 24px 0 0; display: flex; gap: 12px 16px; flex-wrap: wrap; }
+.cinema-features li { display: flex; align-items: center; gap: 6px; color: var(--hero-ink-secondary); font-size: 13px; line-height: 1.5; }
+.cinema-features svg { color: var(--hero-emerald); }
+.cinema-featured { display: grid; gap: 16px; min-width: 0; }
+.cinema-featured-card { min-width: 0; }
+.cinema-template { display: grid; grid-template-columns: 112px minmax(0, 1fr); min-height: 144px; height: 100%; color: var(--hero-ink); text-decoration: none; border: 1px solid var(--hero-line); background: var(--hero-paper); transition: translate var(--motion-standard) var(--motion-ease), border-color var(--motion-standard) var(--motion-ease); }
+.cinema-template-image { position: relative; min-height: 100%; overflow: hidden; background: var(--hero-bg); }
+.cinema-template-image img { object-fit: cover; object-position: center; transition: scale var(--motion-enter) var(--motion-ease); }
+.cinema-template-number { position: absolute; top: 8px; left: 8px; background: var(--hero-paper); color: var(--hero-ink); font-family: var(--font-jetbrains-mono, monospace); font-size: 13px; padding: 2px 6px; }
+.cinema-template-copy { padding: 16px; display: flex; flex-direction: column; align-items: start; gap: 8px; min-width: 0; }
+.cinema-template-copy .cinema-label { color: var(--hero-muted); font-size: 13px; letter-spacing: 0; line-height: 1.5; }
+.cinema-template-title { font-family: var(--font-heading); font-size: 18px; font-weight: 600; line-height: 1.3; letter-spacing: -.035em; }
+.cinema-template-action { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; font-size: 13px; line-height: 1.5; margin-top: auto; }
+.cinema-playback { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+.scrapbook-site .cinema-playback .momentia-button { color: var(--hero-ink); font-size: .65rem; padding: 8px 12px; min-height: 44px; background: rgb(243 240 231 / 85%); backdrop-filter: blur(8px); border: 1px solid var(--hero-line); }
+.cinema-theme-transition { position: absolute; inset: auto 0 0; height: 5rem; pointer-events: none; background: linear-gradient(transparent, var(--scrap-paper)); }
+@media (hover: hover) and (pointer: fine) {
+  .cinema-template:hover { translate: 0 -2px; border-color: var(--hero-muted); }
+  .cinema-template:hover img { scale: 1.03; }
+}
+.cinema-template:focus-visible { border-color: var(--hero-muted); }
+/* Server markup is visible. Only a successfully initialized intro can hide copy.
+   Navigation and playback controls stay available, with immediate focus reveal. */
+.cinema-reveal { transition: opacity .9s var(--intro-ease), transform .9s var(--intro-ease), filter .9s var(--intro-ease); transition-delay: calc(var(--reveal-order, 0) * 90ms); }
+.cinematic-hero[data-revealed="false"] .cinema-reveal { opacity: 0; transform: translateY(18px); filter: blur(6px); transition: none; }
+.cinematic-hero[data-revealed="true"] .cinema-reveal { opacity: 1; transform: none; filter: none; }
+.cinematic-hero[data-fallback="true"] .cinema-reveal { transition: none; }
+.cinematic-hero:focus-within .cinema-reveal { opacity: 1; transform: none; filter: none; transition-delay: 0s; }
+.cinematic-hero[data-revealed="true"] .header-inner { animation: cinema-navigation .9s var(--intro-ease) both; }
+@keyframes cinema-navigation { from { transform: translateY(-6px); } to { transform: none; } }
+
+/* The existing feature strip and closing CTA retain the application paper palette. */
+.scrapbook-site .cinema-closing h2 { font-family: var(--font-editorial, Georgia), serif; font-size: clamp(2.5rem, 4.5vw, 4.5rem); line-height: 1.08; letter-spacing: -.025em; font-weight: 400; margin: 0; }
+.experience-highlights { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-bottom: 3rem; border-block: 1px solid var(--scrap-rule); }
+.experience-highlights > div { padding: 28px 20px; border-right: 1px solid var(--scrap-rule); }
+.experience-highlights > div:first-child { padding-left: 0; }
+.experience-highlights > div:last-child { border-right: 0; }
+.experience-highlights p { display: flex; gap: 9px; align-items: center; margin: 0 0 8px; font-size: .65rem; }
+.experience-highlights span { font-size: .8rem; color: var(--color-text-soft); }
+.experience-indicator { width: 6px; height: 6px; border-radius: 50%; background: var(--scrap-ink); flex-shrink: 0; }
+.experience-highlights > div:hover .experience-indicator { transform: scale(1.5); transition: transform var(--motion-standard) var(--motion-ease); }
+.cinema-closing { border-top: 1px solid var(--scrap-rule); padding-block: clamp(5rem, 10vw, 9rem); text-align: center; }
+.cinema-closing h2 { max-width: 800px; margin-inline: auto !important; }
+.cinema-closing p { color: var(--color-text-soft); margin: 1.5rem auto 2rem; max-width: 500px; }
+
+@media (min-width: 1101px) and (max-width: 1250px) {
+  .scrapbook-site .cinematic-hero .desktop-navigation { display: none; }
+  .scrapbook-site .cinematic-hero .mobile-menu-button { display: inline-flex; }
+}
+@media (max-width: 1199px) {
+  .cinematic-hero .cinema-scenery { inset: 0; height: auto; }
+  .cinema-video { top: 0; height: 100svh; object-fit: cover; object-position: 50% 50%; }
+  .cinema-wordmark { top: 128px; font-size: 15vw; }
+  .cinema-legibility {
+    background:
+      linear-gradient(180deg, rgb(226 232 225 / 82%), transparent 15svh, transparent 36svh, rgb(226 232 225 / 82%) 62svh, #e2e8e1 100svh),
+      linear-gradient(90deg, rgb(226 232 225 / 20%), transparent 30%, transparent 70%, rgb(226 232 225 / 20%));
+  }
+  @supports (background: color-mix(in srgb, white, transparent)) {
+    .cinema-legibility {
+      background:
+        linear-gradient(180deg, color-mix(in srgb, var(--hero-bg) 82%, transparent), transparent 15svh, transparent 36svh, color-mix(in srgb, var(--hero-bg) 82%, transparent) 62svh, var(--hero-bg) 100svh),
+        linear-gradient(90deg, color-mix(in srgb, var(--hero-bg) 20%, transparent), transparent 30%, transparent 70%, color-mix(in srgb, var(--hero-bg) 20%, transparent));
+    }
+  }
+  .cinema-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-content: start; gap: 32px; padding-top: clamp(280px, 52svh, 560px); padding-bottom: 32px; }
+  .cinema-copy { max-width: none; }
+  .scrapbook-site .cinema-copy h1 { font-size: clamp(36px, 4.7vw, 52px); }
+  .cinema-right { display: contents; }
+  .cinema-controls { align-self: start; }
+  .cinema-featured { grid-column: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .cinema-playback { justify-content: flex-start; }
+  .experience-highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .experience-highlights > div { border-bottom: 1px solid var(--scrap-rule); padding: 22px 16px; }
+  .experience-highlights > div:first-child { padding-left: 16px; }
+  .experience-highlights > div:nth-child(2n) { border-right: 0; }
+  .experience-highlights > div:nth-last-child(-n+2) { border-bottom: 0; }
+}
+@media (max-width: 599px) {
+  .cinematic-hero { --hero-gutter: 20px; --hero-header-height: 68px; }
+  .scrapbook-site .cinematic-hero .header-inner { gap: 6px; }
+  .cinematic-hero .header-actions { gap: 2px; }
+  .cinematic-hero .header-search,
+  .cinematic-hero .cinema-get-started { display: none; }
+  .scrapbook-site .cinematic-hero .header-inner { padding-inline: var(--hero-gutter); }
+  .cinema-wordmark { top: 112px; font-size: 17vw; }
+  .cinema-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: clamp(260px, 52svh, 480px); padding-bottom: 24px; }
+  .scrapbook-site .cinema-copy h1 { font-size: clamp(32px, 8.5vw, 48px); max-width: 16ch; text-wrap: balance; }
+  .cinema-features { gap: 8px 16px; margin-top: 16px; }
+  .cinema-features li { font-size: 12px; }
+  .cinema-actions { gap: 12px; }
+  .cinema-featured { grid-template-columns: 1fr; gap: 12px; }
+  .cinema-template { grid-template-columns: 96px minmax(0, 1fr); min-height: 128px; }
+  .cinema-template-copy { padding: 16px; }
+  .experience-highlights > div { padding: 20px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-hero *, .experience-indicator { animation: none !important; transition: none !important; }
+  .cinematic-hero .cinema-reveal { opacity: 1 !important; transform: none !important; filter: none !important; }
+  .cinematic-hero .cinema-wordmark { display: none; }
+}

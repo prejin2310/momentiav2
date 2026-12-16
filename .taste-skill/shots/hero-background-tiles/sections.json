@@ -1,0 +1,318 @@
+{
+ "url": "http://localhost:3000/",
+ "views": {
+  "mobile": {
+   "width": 390,
+   "height": 844,
+   "navH": 0,
+   "scrollHeight": 7966,
+   "screens": 9.44,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "top",
+     "cls": "cinematic-hero",
+     "top": 0,
+     "h": 1188,
+     "hScreens": 1.41,
+     "offGrid": 344,
+     "tiles": [
+      {
+       "file": "mobile-sec-01-a.jpg",
+       "scrollY": 0
+      },
+      {
+       "file": "mobile-sec-01-b.jpg",
+       "scrollY": 344
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "div",
+     "id": "",
+     "cls": "page-container",
+     "top": 1188,
+     "h": 272,
+     "hScreens": 0.32,
+     "offGrid": 272,
+     "tiles": [
+      {
+       "file": "mobile-sec-02-a.jpg",
+       "scrollY": 1188
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "occasions",
+     "cls": "home-section occasion-section",
+     "top": 1509,
+     "h": 608,
+     "hScreens": 0.72,
+     "offGrid": 608,
+     "tiles": [
+      {
+       "file": "mobile-sec-03-a.jpg",
+       "scrollY": 1509
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "designs",
+     "cls": "home-section featured-section",
+     "top": 2117,
+     "h": 1247,
+     "hScreens": 1.48,
+     "offGrid": 403,
+     "tiles": [
+      {
+       "file": "mobile-sec-04-a.jpg",
+       "scrollY": 2117
+      },
+      {
+       "file": "mobile-sec-04-b.jpg",
+       "scrollY": 2520
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "how-it-works",
+     "cls": "home-section studio-section",
+     "top": 3364,
+     "h": 2085,
+     "hScreens": 2.47,
+     "offGrid": 397,
+     "tiles": [
+      {
+       "file": "mobile-sec-05-a.jpg",
+       "scrollY": 3364
+      },
+      {
+       "file": "mobile-sec-05-b.jpg",
+       "scrollY": 4208
+      },
+      {
+       "file": "mobile-sec-05-c.jpg",
+       "scrollY": 4605
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "faq",
+     "cls": "home-section faq-section faq-paper-section",
+     "top": 5448,
+     "h": 1122,
+     "hScreens": 1.33,
+     "offGrid": 278,
+     "tiles": [
+      {
+       "file": "mobile-sec-06-a.jpg",
+       "scrollY": 5448
+      },
+      {
+       "file": "mobile-sec-06-b.jpg",
+       "scrollY": 5726
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "section",
+     "id": "",
+     "cls": "cinema-closing",
+     "top": 6571,
+     "h": 404,
+     "hScreens": 0.48,
+     "offGrid": 404,
+     "tiles": [
+      {
+       "file": "mobile-sec-07-a.jpg",
+       "scrollY": 6571
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tag": "footer",
+     "id": "",
+     "cls": "site-footer notebook-footer",
+     "top": 6975,
+     "h": 992,
+     "hScreens": 1.18,
+     "offGrid": 148,
+     "tiles": [
+      {
+       "file": "mobile-sec-08-a.jpg",
+       "scrollY": 6975
+      },
+      {
+       "file": "mobile-sec-08-b.jpg",
+       "scrollY": 7122
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  },
+  "desktop": {
+   "width": 1440,
+   "height": 900,
+   "navH": 0,
+   "scrollHeight": 6469,
+   "screens": 7.19,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "top",
+     "cls": "cinematic-hero",
+     "top": 0,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-01-a.jpg",
+       "scrollY": 0
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "div",
+     "id": "",
+     "cls": "page-container",
+     "top": 900,
+     "h": 139,
+     "hScreens": 0.15,
+     "offGrid": 139,
+     "tiles": [
+      {
+       "file": "desktop-sec-02-a.jpg",
+       "scrollY": 900
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "occasions",
+     "cls": "home-section occasion-section",
+     "top": 1087,
+     "h": 699,
+     "hScreens": 0.78,
+     "offGrid": 699,
+     "tiles": [
+      {
+       "file": "desktop-sec-03-a.jpg",
+       "scrollY": 1087
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "designs",
+     "cls": "home-section featured-section",
+     "top": 1786,
+     "h": 940,
+     "hScreens": 1.04,
+     "offGrid": 40,
+     "tiles": [
+      {
+       "file": "desktop-sec-04-a.jpg",
+       "scrollY": 1786
+      },
+      {
+       "file": "desktop-sec-04-b.jpg",
+       "scrollY": 1826
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "how-it-works",
+     "cls": "home-section studio-section",
+     "top": 2726,
+     "h": 1315,
+     "hScreens": 1.46,
+     "offGrid": 415,
+     "tiles": [
+      {
+       "file": "desktop-sec-05-a.jpg",
+       "scrollY": 2726
+      },
+      {
+       "file": "desktop-sec-05-b.jpg",
+       "scrollY": 3141
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "faq",
+     "cls": "home-section faq-section faq-paper-section",
+     "top": 4041,
+     "h": 855,
+     "hScreens": 0.95,
+     "offGrid": 855,
+     "tiles": [
+      {
+       "file": "desktop-sec-06-a.jpg",
+       "scrollY": 4041
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "section",
+     "id": "",
+     "cls": "cinema-closing",
+     "top": 4896,
+     "h": 586,
+     "hScreens": 0.65,
+     "offGrid": 586,
+     "tiles": [
+      {
+       "file": "desktop-sec-07-a.jpg",
+       "scrollY": 4896
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tag": "footer",
+     "id": "",
+     "cls": "site-footer notebook-footer",
+     "top": 5481,
+     "h": 988,
+     "hScreens": 1.1,
+     "offGrid": 88,
+     "tiles": [
+      {
+       "file": "desktop-sec-08-a.jpg",
+       "scrollY": 5481
+      },
+      {
+       "file": "desktop-sec-08-b.jpg",
+       "scrollY": 5569
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  }
+ },
+ "at": "2026-12-16T03:06:26.370Z"
+}

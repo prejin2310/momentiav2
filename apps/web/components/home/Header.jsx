@@ -12,9 +12,9 @@ import {
   Search,
   ChevronDown,
 } from "lucide-react";
-import { navigationConfig } from "@repo/config";
+import { navigationConfig, homeConfig } from "@repo/config";
 import { homeContent } from "@repo/content";
-import { Modal } from "@repo/ui/components";
+import { Modal, Button } from "@repo/ui/components";
 import { ThemeToggle } from "@repo/ui/themes";
 import { AccountLink } from "../auth/AccountLink.jsx";
 import { Brand } from "./Brand.jsx";
@@ -100,7 +100,7 @@ function NavigationLinks({ activeHref, onSelect, onNavigate }) {
   });
 }
 
-export function Header() {
+export function Header({ cinematic = false }) {
   const { coloursPaused } = useHome();
   const pathname = usePathname();
   const [activeHref, setActiveHref] = useState(
@@ -146,6 +146,7 @@ export function Header() {
           </button>
           <ThemeToggle variant="toggle" />
           <AccountLink />
+          {cinematic && <Button className="cinema-get-started" href={homeConfig.templatesHref}>{labels.getStarted}<ArrowUpRight size={15} aria-hidden="true" /></Button>}
           <button
             type="button"
             className="icon-button mobile-menu-button"

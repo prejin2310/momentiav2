@@ -1,4 +1,5 @@
 export { siteConfig } from "./site.config.js";
+export { homeConfig } from "./home.config.js";
 export { dashboardConfig } from "./dashboard.config.js";
 export { navigationConfig } from "./navigation.config.js";
 export { routesConfig } from "./routes.config.js";

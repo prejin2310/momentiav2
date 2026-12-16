@@ -1,0 +1,2853 @@
+{
+ "start": "2026-12-06T13:30:04.441Z",
+ "round": 2,
+ "idle": 0,
+ "errors": 0,
+ "status": "fail",
+ "history": [
+  {
+   "at": "2026-12-06T13:35:13.100Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 24,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-16T02:56:32.428Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 74,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-16T02:57:42.122Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 74,
+   "round": 2,
+   "reused": true,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "url": "http://localhost:3000/",
+  "root": null,
+  "kind": "software",
+  "category": "digital invitations",
+  "primary": "Explore Templates",
+  "rounds": 3,
+  "start": "2026-12-06T13:30:04.441Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "6c9aaf09529fde83:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "6c9aaf09529fde83",
+ "page": "http://localhost:3000/",
+ "found": {
+  "fails": [
+   {
+    "check": "sample-label",
+    "where": "article#design-olive > div.theme-card-description > p.theme-card-price \"Sample price: ₹1,499\"",
+    "msg": "3 lines tag the page's figures as samples: \"Sample price: ₹1,499\", \"Sample price: ₹1,299\", \"Sample price: ₹999\"; one quiet note at most",
+    "fix": "drop the \"sample\" tags and any note that names and figures are examples: take each from the brief, or remove the claim",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "sample-label"
+    ],
+    "wheres": [
+     "article#design-olive > div.theme-card-description > p.theme-card-price \"Sample price: ₹1,499\""
+    ]
+   },
+   {
+    "check": "caption",
+    "where": "span.theme-card-thumbnail > div.invitation-art > div.invitation-art-inner > span.invitation-footer \"A day for love. A lifetime to follow.\"",
+    "msg": "a line about the page, not the client: \"to follow.\" (and 2 more like it: \"A day for love. A lifeti\", \"A day for love. A lifeti\")",
+    "fix": "no line under a picture: never how it was made, what it shows, what is missing or what will follow (credits: one footer line)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "caption"
+    ],
+    "wheres": [
+     "span.theme-card-thumbnail > div.invitation-art > div.invitation-art-inner > span.invitation-footer \"A day for love. A lifetime to follow.\""
+    ]
+   },
+   {
+    "check": "spill",
+    "where": "div#customize > div.studio-stage > div.studio-mobile-preview > div.phone-shell \"E & O Together with our families Elena &\"",
+    "msg": "runs 171px past the right edge of the panel it sits on (div#customize > div.studio-stage > div.studio-window)",
+    "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "spill"
+    ],
+    "wheres": [
+     "div#customize > div.studio-stage > div.studio-mobile-preview > div.phone-shell \"E & O Together with our families Elena &\""
+    ]
+   },
+   {
+    "check": "cut-text",
+    "where": "div.invitation-art > div.invitation-art-inner > div.invitation-art-copy > span.invitation-monogram \"S\"",
+    "msg": "cut 10px at the top by the overflow of button.theme-card-visual > span.theme-card-art > span.theme-card-thumbnail > div.invitation-art",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cut-text"
+    ],
+    "wheres": [
+     "div.invitation-art > div.invitation-art-inner > div.invitation-art-copy > span.invitation-monogram \"S\""
+    ]
+   },
+   {
+    "check": "cut-text",
+    "where": "div.invitation-art > div.invitation-art-inner > div.invitation-art-copy > span.invitation-monogram \"E & A\"",
+    "msg": "cut 4px at the top by the overflow of a.theme-card-visual > span.theme-card-art > span.theme-card-thumbnail > div.invitation-art",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cut-text"
+    ],
+    "wheres": [
+     "div.invitation-art > div.invitation-art-inner > div.invitation-art-copy > span.invitation-monogram \"E & A\""
+    ]
+   },
+   {
+    "check": "cut-text",
+    "where": "div.studio-workspace > div.studio-canvas > div.studio-cursor > span \"Your story, in every detail\"",
+    "msg": "cut 16px at the right by the overflow of div#customize > div.studio-stage > div.studio-window",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "cut-text"
+    ],
+    "wheres": [
+     "div.studio-workspace > div.studio-canvas > div.studio-cursor > span \"Your story, in every detail\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(1) \"NO CODE Create effortlessly.\"",
+    "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(1) \"NO CODE Create effortlessly.\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(2) \"LIVE PREVIEW See every change instantly.\"",
+    "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(2) \"LIVE PREVIEW See every change instantly.\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(3) \"PRIVATE DRAFTS Your device. Your content\"",
+    "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(3) \"PRIVATE DRAFTS Your device. Your content\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(4) \"PAY AFTER PREVIEW Perfect it before purc\"",
+    "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(4) \"PAY AFTER PREVIEW Perfect it before purc\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.page-container > div.occasion-folder > div.occasion-folder-content > div.section-heading \"Find Your Invitation! Pick your occasion\"",
+    "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.page-container > div.occasion-folder > div.occasion-folder-content > div.section-heading \"Find Your Invitation! Pick your occasion\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#designs > div.page-container > div.section-heading \"pick your favourite Invitation designs\"",
+    "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#designs > div.page-container > div.section-heading \"pick your favourite Invitation designs\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#how-it-works > div.page-container > div.section-heading.heading-centered \"A little change. A whole lot of you. How\"",
+    "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#how-it-works > div.page-container > div.section-heading.heading-centered \"A little change. A whole lot of you. How\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div#customize > div.studio-stage \"Momentia Studio Interactive preview Deta\"",
+    "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div#customize > div.studio-stage \"Momentia Studio Interactive preview Deta\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "main#main-content > section.cinema-closing > div.page-container \"Your celebration. Your story. Your invit\"",
+    "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "main#main-content > section.cinema-closing > div.page-container \"Your celebration. Your story. Your invit\""
+    ]
+   },
+   {
+    "check": "card-layout",
+    "where": "section#designs > div.page-container > div.design-grid.grid \"Editorial E & O Together with our famili\"",
+    "msg": "4 of 4 cards drawn one way (one panel, ground, placement and fragment): copies of one card",
+    "fix": "a card layout at most twice on a page: build the other sections another way",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-layout"
+    ],
+    "wheres": [
+     "section#designs > div.page-container > div.design-grid.grid \"Editorial E & O Together with our famili\""
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(one screen)",
+    "msg": "4 button styles on one screen: square, fill #191b17, outline #191b17 (\"Get Started\"); square, fill #f3f0e7 (\"Explore Designs\"); square, fill #10201f (\"How It Works\"); square, outline #000000 (\"How It Works\"); the odd ones out: \"How It Works\", \"How It Works\"",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(one screen)"
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(the page)",
+    "msg": "8 button styles on the page: square, fill #f3f0e7 x3 (\"Explore Designs\"); square, fill #10201f x2 (\"How It Works\"); square, fill #191b17, outline #191b17 x4 (\"Get Started\"); square, outline #000000 x2 (\"How It Works\"); square, fill #f1ca4d x4 (\"Customize\"); soft, fill #f3eeff x1 (\"Details\"); square, fill #a8d8c3 x1 (\"Explore Designs\"); square, fill #ffffff, outline #737373 x1 (\"Share Momentia\")",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "div.page-container.cinema-layout > div.cinema-right > div.cinema-actions.cinema-reveal > a.momentia-button:nth-of-type(1) \"Explore Templates\"",
+    "msg": "one button style (square, fill #191b17, outline #191b17) in 3 heights: 44, 46, 52px (\"Explore Templates\" 52px, \"Get Started\" 44px)",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "div.page-container.cinema-layout > div.cinema-right > div.cinema-actions.cinema-reveal > a.momentia-button:nth-of-type(1) \"Explore Templates\""
+    ]
+   },
+   {
+    "check": "same-action",
+    "where": "header.site-header > div.page-container.header-inner > nav.desktop-navigation > a.nav-link:nth-of-type(2) \"How It Works\"",
+    "msg": "\"How It Works\" appears 2 times in different looks: square, fill #10201f and square, outline #000000",
+    "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "same-action"
+    ],
+    "wheres": [
+     "header.site-header > div.page-container.header-inner > nav.desktop-navigation > a.nav-link:nth-of-type(2) \"How It Works\""
+    ]
+   },
+   {
+    "check": "copy-headline",
+    "where": "(the page)",
+    "msg": "the page has no visible h1",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headline"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "div.page-container > ol.studio-guide > li:nth-of-type(1) > h3 \"Find your favourite\"",
+    "msg": "\"Find your favourite\" names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: \"Make it personal\", \"Love every detail\", \"Let the celebration begi\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "div.page-container > ol.studio-guide > li:nth-of-type(1) > h3 \"Find your favourite\""
+    ]
+   },
+   {
+    "check": "copy-buttons",
+    "where": "div.studio-window > div.studio-workspace > nav.studio-sidebar > button:nth-of-type(1) \"Details\"",
+    "msg": "\"Details\" says nothing about what comes next",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-buttons"
+    ],
+    "wheres": [
+     "div.studio-window > div.studio-workspace > nav.studio-sidebar > button:nth-of-type(1) \"Details\""
+    ]
+   },
+   {
+    "check": "copy-actions",
+    "where": "section#top > div.page-container.cinema-footer > div.cinema-playback > button.momentia-button:nth-of-type(2) \"Replay Intro\"",
+    "msg": "3 actions in the hero (\"Get Started\", \"Pause Intro\", \"Replay Intro\"); at most 2",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-actions"
+    ],
+    "wheres": [
+     "section#top > div.page-container.cinema-footer > div.cinema-playback > button.momentia-button:nth-of-type(2) \"Replay Intro\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "header.site-header > div.page-container.header-inner > a.brand > span \"momentia\"",
+    "msg": "a caption, label or muted line in #906e4a on #b5bdb1 reads 2.41:1 (needs 3:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "header.site-header > div.page-container.header-inner > a.brand > span \"momentia\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "section#how-it-works > div.page-container > aside.studio-privacy-note > p:nth-of-type(1) \"Create freely, customize privately. Your\"",
+    "msg": "body text in #737373 on #fafaf7 reads 4.53:1 (needs 7:1); 2 like it, like \"Studio drafts and phot\"",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "section#how-it-works > div.page-container > aside.studio-privacy-note > p:nth-of-type(1) \"Create freely, customize privately. Your\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#top / main#main-content > div.page-container",
+    "msg": "31px between these sections, -76% against the median 129px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#top / main#main-content > div.page-container"
+    ]
+   },
+   {
+    "check": "photo-upscale",
+    "where": "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"img: Flowers and candlelight at a weddin\"",
+    "msg": "image: 209x140 shown at 174x197, blown up 1.41x",
+    "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "photo-upscale"
+    ],
+    "wheres": [
+     "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"img: Flowers and candlelight at a weddin\""
+    ]
+   },
+   {
+    "check": "motion-layer",
+    "where": "html[data-motion]",
+    "msg": "the page marks <html data-motion> but motion.css is not loaded: buttons, links, cards and photos answer nothing on hover",
+    "fix": "link assets/motion/motion.css after cards.css and keep data-motion on <html> (both, or neither)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "motion-layer"
+    ],
+    "wheres": [
+     "html[data-motion]"
+    ]
+   },
+   {
+    "check": "empty-area",
+    "where": "main#main-content > section.cinema-closing \"Your celebration. Your story. Your invit\"",
+    "msg": "69% of the section is empty: 16px under its last (a.momentia-button), 67% beside content that covers under half the container, in its 370px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-area"
+    ],
+    "wheres": [
+     "main#main-content > section.cinema-closing \"Your celebration. Your story. Your invit\""
+    ]
+   },
+   {
+    "check": "field-label",
+    "where": "div.studio-workspace:nth-of-type(2) > div.studio-properties:nth-of-type(1) > div.studio-photo-control:nth-of-type(3) > input.sr-only",
+    "msg": "a input[type=file] without a label you can see: only an aria-label names it",
+    "fix": "put a <label for> with the field's name above it (references/system.md, Forms); a placeholder is no label",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "field-label"
+    ],
+    "wheres": [
+     "div.studio-workspace:nth-of-type(2) > div.studio-properties:nth-of-type(1) > div.studio-photo-control:nth-of-type(3) > input.sr-only"
+    ]
+   },
+   {
+    "check": "focus-ring",
+    "where": ".gooey-actionButton:focus:not(:focus-visible)",
+    "msg": "\".gooey-actionButton:focus:not(:focus-visible)\" in %5Broot-of-the-server%5D__1kwblil._.css removes the focus outline and sets nothing in its place",
+    "fix": "keep the kit's :focus-visible ring, or put a change of the same strength (a 2px line in --action) in the rule that removes it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-ring"
+    ],
+    "wheres": [
+     ".gooey-actionButton:focus:not(:focus-visible)"
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.occasion-folder > div.occasion-folder-content:nth-of-type(2) > div.occasion-rail:nth-of-type(2) > a.momentia-occasion-card:nth-of-type(1) \"Flowers and candlelight at a wedding rec\"",
+    "msg": "Tab stop 16, a \"Flowers and candlelight at a wedding reception Wed\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.occasion-folder > div.occasion-folder-content:nth-of-type(2) > div.occasion-rail:nth-of-type(2) > a.momentia-occasion-card:nth-of-type(1) \"Flowers and candlelight at a wedding rec\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "article#design-olive > button.theme-card-visual \"Live Preview: The Olive Edit\"",
+    "msg": "Tab stop 30, button \"Live Preview: The Olive Edit\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "article#design-olive > button.theme-card-visual \"Live Preview: The Olive Edit\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "article#design-olive > div.theme-card-actions:nth-of-type(2) > button.momentia-button:nth-of-type(1) \"Live Preview: The Olive Edit\"",
+    "msg": "Tab stop 31, button \"Live Preview: The Olive Edit\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "article#design-olive > div.theme-card-actions:nth-of-type(2) > button.momentia-button:nth-of-type(1) \"Live Preview: The Olive Edit\""
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "main#main-content > div.page-container \"NO CODECreate effortlessly.LIVE PREVIEWS\"",
+    "msg": "the section is 139px tall (0.2 screens), 761px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "main#main-content > div.page-container \"NO CODECreate effortlessly.LIVE PREVIEWS\"",
+     "main#main-content > section.cinema-closing \"Your celebration. Your story. Your invit\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#how-it-works \"A little change. A whole lot of you.How \"",
+    "msg": "the section is 1315px tall (1.5 screens), 415px over one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#how-it-works \"A little change. A whole lot of you.How \""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#faq \"A few things you might be wonderingGood \"",
+    "msg": "the section starts at 4041px, 441px below the screen grid (4 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#faq \"A few things you might be wonderingGood \""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#occasions \"The occasion editFind Your Invitation!Pi\"",
+    "msg": "the section starts at 1087px, 187px below the screen grid (1 x 900px): sections start on whole screens (and 3 more like it: \"momentiaa little note fr\", \"A little change. A whole\", \"pick your favouriteInvit\") (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#occasions \"The occasion editFind Your Invitation!Pi\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "div.scrapbook-site > footer.site-footer.notebook-footer \"momentiaa little note from momentiaFor t\"",
+    "msg": "the section's content does not fit it: its lowest content ends 972px below its top, past 916px (the section less 72px of bottom padding) (SR-2)",
+    "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "div.scrapbook-site > footer.site-footer.notebook-footer \"momentiaa little note from momentiaFor t\""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "div.scrapbook-site > footer.site-footer.notebook-footer > div.page-container > div.footer-link-groups \"ExploreAll designsBrowse occasionsTry th\"",
+    "msg": "a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "div.scrapbook-site > footer.site-footer.notebook-footer > div.page-container > div.footer-link-groups \"ExploreAll designsBrowse occasionsTry th\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#how-it-works \"A little change. A whole lot of you.How \"",
+    "msg": "the screen at scroll 3600px (stride 4) shows 441px of section 5 and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "section#how-it-works \"A little change. A whole lot of you.How \""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#faq \"A few things you might be wonderingGood \"",
+    "msg": "the screen at scroll 4500px (stride 5) shows 396px of section 6 and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "section#faq \"A few things you might be wonderingGood \""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "div.scrapbook-site > footer.site-footer.notebook-footer \"momentiaa little note from momentiaFor t\"",
+    "msg": "the screen at scroll 4896px (the top of section 7) shows 315px of section 8 and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (and 5 more like it: scroll 1087px, scroll 900px, scroll 5400px) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "div.scrapbook-site > footer.site-footer.notebook-footer \"momentiaa little note from momentiaFor t\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "main#main-content > div.page-container \"NO CODECreate effortlessly.LIVE PREVIEWS\"",
+    "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+    "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "main#main-content > div.page-container \"NO CODECreate effortlessly.LIVE PREVIEWS\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#occasions > div.page-container > div.occasion-folder \"The occasion editFind Your Invitation!Pi\"",
+    "msg": "a band: a box 94% of the section wide on a ground of its own that holds the heading or the intro: the section's own ground is the band (SR-4)",
+    "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "section#occasions > div.page-container > div.occasion-folder \"The occasion editFind Your Invitation!Pi\""
+    ]
+   },
+   {
+    "check": "one-heading",
+    "where": "h2#featured-heading \"Invitation designs\"",
+    "msg": "headings of two sections show whole on one screen at 6 of 112 scroll positions (5.4%; at scroll 1050, 1100, 1150, 1200px), here with \"Find Your Invitation!\": at most 3% on a desktop (SR-5)",
+    "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-heading"
+    ],
+    "wheres": [
+     "h2#featured-heading \"Invitation designs\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "main#main-content > section.cinema-closing \"Your celebration. Your story. Your invit\"",
+    "msg": "the content of section 7 runs 320px from the left and 320px from the right (read from its outermost blocks: no .wrap): the page's container starts at 72px; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "main#main-content > section.cinema-closing \"Your celebration. Your story. Your invit\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#occasions \"The occasion editFind Your Invitation!Pi\"",
+    "msg": "the content of section 3 runs 44px from the left and 44px from the right (read from its outermost blocks: no .wrap): the page's container starts at 72px; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#occasions \"The occasion editFind Your Invitation!Pi\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.scrapbook-site \"MOMENTIASkip to contentmomentiaExplore D\"",
+    "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.scrapbook-site \"MOMENTIASkip to contentmomentiaExplore D\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#top \"MOMENTIASkip to contentmomentiaExplore D\"",
+    "msg": "the section needs exactly one in-flow child .wrap (it has 3 in-flow children, 0 .wrap) (and 10 more like it: \"MOMENTIA\", section#top > div.cinema-theme-transition, \"MOMENTIASkip to contentm\") (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#top \"MOMENTIASkip to contentmomentiaExplore D\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#top > div.cinema-scenery > div.cinema-legibility",
+    "msg": "a box runs 0-1440px, outside the container lines of section 1 at 72-1368px: full width is for background layers and grounds only (and 2 more like it: \"Skip to contentmomentiaE\", section#top > div.cinema-theme-transition) (SR-6)",
+    "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#top > div.cinema-scenery > div.cinema-legibility"
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div#customize > div.studio-stage > div.studio-mobile-preview > p \"Mobile invitation preview\"",
+    "msg": "1 text block starts on a left line at x 1179, 1107px from the container's left: text starts on the container's left, or on one split line (x 622, 732, 842) (and 15 more like it: x 619, x 607, x 522) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div#customize > div.studio-stage > div.studio-mobile-preview > p \"Mobile invitation preview\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "h2#closing-heading \"Your celebration. Your story. Your invit\"",
+    "msg": "\"Your celebration. Your story. Yo\" is set centred across 800px, over half the 800px container: text that wide is set left (and 6 more like it: \"Make your special moment\", \"A little change. A whole\", \"How Momentia works\") (SR-6)",
+    "fix": "set the text left (text-align: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "h2#closing-heading \"Your celebration. Your story. Your invit\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#how-it-works > div.page-container > aside.studio-privacy-note \"Your moments. Your privacy.Create freely\"",
+    "msg": "a box over half the container wide runs 368-1072px, not on the container's lines at 72-1368px (and 4 more like it: \"Momentia StudioInteracti\", section#top > div.cinema-scenery > div.cinema-legibility, \"Skip to contentmomentiaE\") (SR-6)",
+    "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#how-it-works > div.page-container > aside.studio-privacy-note \"Your moments. Your privacy.Create freely\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "div#customize > div.studio-stage > div.studio-window > div.studio-workspace \"DetailsPhotosStyleYour invitationNames /\"",
+    "msg": "a row of 3 items: its last item ends at 1197px, the container's right line at 1368px (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "div#customize > div.studio-stage > div.studio-window > div.studio-workspace \"DetailsPhotosStyleYour invitationNames /\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#faq > div.page-container > div.faq-paper-layout \"A few things you might be wonderingGood \"",
+    "msg": "a row of 2 items: its items are 550/651px tall, not one height (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#faq > div.page-container > div.faq-paper-layout \"A few things you might be wonderingGood \""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "div.page-container > div.occasion-folder > div.occasion-folder-content > div.occasion-rail \"01Wedding02Engagement03Birthday04Baptism\"",
+    "msg": "a row of 6 items: its first item starts at 85px, the container's left line at 44px; its last item ends at 1355px, the container's right line at 1396px (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "div.page-container > div.occasion-folder > div.occasion-folder-content > div.occasion-rail \"01Wedding02Engagement03Birthday04Baptism\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fcelebration-cake.w\"",
+    "msg": "the picture image?url=%2Fimages%2Fcelebration-cake.webp&w=3840&q=75 never loaded: its frame shows empty",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fcelebration-cake.w\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fblossoms.webp&w=38\"",
+    "msg": "the picture image?url=%2Fimages%2Fblossoms.webp&w=3840&q=75 never loaded: its frame shows empty",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fblossoms.webp&w=38\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fnew-beginnings.web\"",
+    "msg": "the picture image?url=%2Fimages%2Fnew-beginnings.webp&w=3840&q=75 never loaded: its frame shows empty",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fnew-beginnings.web\""
+    ]
+   },
+   {
+    "check": "empty-visual",
+    "where": "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fhome-gathering.web\"",
+    "msg": "the picture image?url=%2Fimages%2Fhome-gathering.webp&w=3840&q=75 never loaded: its frame shows empty",
+    "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-visual"
+    ],
+    "wheres": [
+     "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fhome-gathering.web\""
+    ]
+   },
+   {
+    "check": "spill",
+    "where": "section#top > div.cinema-scenery > div.cinema-legibility",
+    "msg": "runs 68px past the top edge of the panel it sits on (section#top > div.cinema-scenery > video.cinema-video)",
+    "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "spill"
+    ],
+    "wheres": [
+     "section#top > div.cinema-scenery > div.cinema-legibility"
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div#customize > div.studio-stage \"Momentia Studio Details Photos Style You\"",
+    "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div#customize > div.studio-stage \"Momentia Studio Details Photos Style You\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#how-it-works \"How Momentia works\"",
+    "msg": "pictures, effects and mocks cover 10% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#how-it-works \"How Momentia works\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "section#occasions > div.page-container > div.occasion-folder > span.occasion-folder-tab \"THE OCCASION EDIT\"",
+    "msg": "left edge at 12px, 8px off the page margin at 20px (31 elements, like h2#occasion-heading); 1 more in this section off the grid too (div.grids-module__LSP5xG__grid.grids-module__LSP5xG__lines at 13px)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "section#occasions > div.page-container > div.occasion-folder > span.occasion-folder-tab \"THE OCCASION EDIT\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "div.page-container > div.experience-highlights > div:nth-of-type(1) > p \"NO CODE\"",
+    "msg": "left edge at 36px, 16px off the page margin at 20px (31 elements, like button.momentia-button:nth-of-type(1)); 3 more in this section off the grid too (div:nth-of-type(1) at 36px, p at 32px, div:nth-of-type(3) at 32px)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "div.page-container > div.experience-highlights > div:nth-of-type(1) > p \"NO CODE\""
+    ]
+   },
+   {
+    "check": "right-edge",
+    "where": "section#occasions > div.page-container > div.occasion-folder > div.grids-module__LSP5xG__grid.grids-module__LSP5xG__lines",
+    "msg": "its right edge runs 7px past the content's right edge (370px, where 7 boxes end)",
+    "fix": "end it on the content's right edge, like the other blocks of its section",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "right-edge"
+    ],
+    "wheres": [
+     "section#occasions > div.page-container > div.occasion-folder > div.grids-module__LSP5xG__grid.grids-module__LSP5xG__lines"
+    ]
+   },
+   {
+    "check": "contrast",
+    "where": "header.site-header > div.page-container.header-inner > a.brand > span \"momentia\"",
+    "msg": "body text over a effect reads at 2.5:1 at its worst tenth (needs 4.5:1)",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "contrast"
+    ],
+    "wheres": [
+     "header.site-header > div.page-container.header-inner > a.brand > span \"momentia\""
+    ]
+   },
+   {
+    "check": "fold-action",
+    "where": "section#top > div.page-container.cinema-footer > div.cinema-playback > button.momentia-button:nth-of-type(1)",
+    "msg": "the hero's main button \"Pause Intro\" starts 80px below the first screen (844px tall): it is not seen on load",
+    "fix": "bring the hero's buttons onto the first screen: a shorter headline or line, the picture under the buttons",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "fold-action"
+    ],
+    "wheres": [
+     "section#top > div.page-container.cinema-footer > div.cinema-playback > button.momentia-button:nth-of-type(1)"
+    ]
+   },
+   {
+    "check": "menu-toggle",
+    "where": "header.site-header > div.page-container.header-inner > div.header-actions.flex > button.icon-button.theme-toggle-direct:nth-of-type(2) \"Appearance: Dark\"",
+    "msg": "the menu button (\"Appearance: Dark\") has no aria-expanded: a screen reader cannot tell the menu is open or shut",
+    "fix": "use the starter's button: <button class=\"nav__toggle\" type=\"button\" aria-expanded=\"false\" aria-label=\"Menu\">; system.js flips it",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "menu-toggle"
+    ],
+    "wheres": [
+     "header.site-header > div.page-container.header-inner > div.header-actions.flex > button.icon-button.theme-toggle-direct:nth-of-type(2) \"Appearance: Dark\""
+    ]
+   },
+   {
+    "check": "container",
+    "where": "page",
+    "msg": "no .wrap",
+    "fix": "put the content in one .wrap",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "container"
+    ],
+    "wheres": [
+     "page"
+    ]
+   },
+   {
+    "check": "copy-slop-word",
+    "msg": "old slop words (effortlessly)",
+    "fix": "replace each word with the fact it stands in for: the step count, the figure, the material, the place (a word in the client's own name is not counted when the logo, the title before its \":\" or og:site_name writes the name) (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy \"effortlessly\" in \"Create effortlessly.\"",
+    "ids": [
+     "copy-slop-word"
+    ],
+    "wheres": [
+     "copy \"effortlessly\" in \"Create effortlessly.\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "assets",
+    "where": "(the page)",
+    "msg": "the data file api/auth/session did not load (401)",
+    "fix": "fix the path, or remove the reference",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "flush",
+    "where": "div.page-container > div.experience-highlights > div:nth-of-type(1) > p \"NO CODE\"",
+    "msg": "its first line sits 31px under the top edge of div.page-container, where the ground changes",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "flush",
+    "where": "div.page-container > div.section-heading > div > p.eyebrow \"pick your favourite\"",
+    "msg": "its first line sits 28px under the top edge of section#designs, where the ground changes",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "div.page-container.header-inner > nav.desktop-navigation > details.occasion-dropdown > summary.nav-link \"Occasions\"",
+    "msg": "\"Occasions\" does not start with a verb (book, buy, try, start, get, see...) (and 8 more like it: \"How It Works\", \"About Us\", \"Pause Intro\", \"Replay Intro\", ...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "16 different button labels on the page (at most 10)",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "header.site-header > div.page-container.header-inner > nav.desktop-navigation > a.nav-link:nth-of-type(1) \"Explore Designs\"",
+    "msg": "3 labels for one target /#designs: \"Explore Designs\", \"Get Started\", \"Find Your Perfect Template\"",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "(the page)",
+    "msg": "the page has no visible h1",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "h2#closing-heading \"Your celebration. Your story. Your invit\"",
+    "msg": "h2 headings in 2 sizes, 56px (\"Find Your Invitation!\") to 64.8px (x1.16)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "body-size",
+    "where": "section#how-it-works > div.page-container > aside.studio-privacy-note > p:nth-of-type(1) \"Create freely, customize privately. Your\"",
+    "msg": "3 of 3 paragraphs of running text are set under 16px (14, 15px)",
+    "fix": "set running text at 16px or more",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#occasions / section#designs",
+    "msg": "100px between these sections, -37% against the median 158px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#designs / section#how-it-works",
+    "msg": "92px between these sections, -29% against the median 129px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#faq / main#main-content > section.cinema-closing",
+    "msg": "239px between these sections, +51% against the median 158px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#how-it-works / section#faq",
+    "msg": "uneven space at the edge of a band: 56px outside its edge, 102px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image\"",
+    "msg": "6 photographs in more than one look: lightness from 0.22 to 0.76; saturation from 0.16 to 0.70; the odd one out is image",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (unsplash): the page credits unsplash; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-family",
+    "where": "section#top > header.site-header",
+    "msg": "the nav's links come in 2 sizes (16, 14px)",
+    "fix": "keep one nav on every screen: the same bar, fill, links and type",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "fake-button",
+    "where": "section#occasions > div.page-container > div.occasion-folder > span.occasion-folder-tab \"THE OCCASION EDIT\"",
+    "msg": "\"THE OCCASION EDIT\" looks like a button (slanted (cut by clip-path), fill #f1ca4d) but is not a link or a button",
+    "fix": "make it a real link or button, or drop its button look",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "stranded-action",
+    "where": "div.page-container.cinema-layout > div.cinema-right > div.cinema-actions.cinema-reveal > a.momentia-button:nth-of-type(1) \"Explore Templates\"",
+    "msg": "stands 576px across from the nearest text of its block (\"Made for your moments.\") (and 1 more like it: \"How It Works\")",
+    "fix": "put the button under or beside the text it belongs to",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-length",
+    "where": "section#how-it-works \"How Momentia works\"",
+    "msg": "2 sections over 90 words a screen outside the UI mocks (\"How Momentia works\" 105, \"Good questions. Simple a\" 98); 57 words a screen across the page (428 words in 7.5 screens): a tech page says it in about 80 or fewer",
+    "fix": "cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-contrast",
+    "where": "div.studio-window > div.studio-workspace > nav.studio-sidebar > button:nth-of-type(1) \"Details\"",
+    "msg": "the button \"Details\" (#f3eeff) stands only 1.11:1 off the ground around it: it reads as part of the ground, or as switched off",
+    "fix": "give the button a fill that stands at least 1.5:1 off what is around it, or an outline in the ink",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "grounds",
+    "where": "section#top \"MOMENTIA Skip to content momentia Explor\"",
+    "msg": "5 flat grounds across the page (#b5bdb1 section, #fafaf7 section x4, #2a3027 section, #f4efd9 band, #e4eee4 section): three at most (the base, a surface, an inverse)",
+    "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "one-screen",
+    "where": "section#occasions \"Find Your Invitation!\"",
+    "msg": "1 section is shorter than the screen, so the next one's heading or picture shows with it: \"Find Your Invitation!\" is 699px of the 900px under the nav, and \"Invitation designs\" shows below it",
+    "fix": "give each section the screen (min-height: 100svh less the nav, its content centred), or join two short ones into one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "share-meta",
+    "where": "head",
+    "msg": "the head lacks og:image: a shared link shows no picture or title of its own",
+    "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#designs / section#how-it-works",
+    "msg": "92px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)",
+    "fix": "keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "main#main-content > section.cinema-closing \"Your celebration. Your story. Your invit\"",
+    "msg": "the content fills 51.9% of the section's height (304 of 586px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "main#main-content > div.page-container \"NO CODECreate effortlessly.LIVE PREVIEWS\"",
+    "msg": "the content fills 53.1% of the section's height (74 of 139px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav",
+    "where": "header.site-header > div.page-container.header-inner > div.header-actions.flex > button.icon-button.mobile-menu-button",
+    "msg": "the nav is lopsided: its last item ends 11px inside the content's edge (370px), while its first starts on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "section#how-it-works > div.page-container > aside.studio-privacy-note > h3 \"Your moments. Your privacy.\"",
+    "msg": "h3 headings in 3 sizes, 14px (\"01 Where are my invitati\") to 18px (x1.29)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#top / main#main-content > div.page-container",
+    "msg": "55px between these sections, -38% against the median 89px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#main-content > div.page-container / section#occasions",
+    "msg": "117px between these sections, +31% against the median 89px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-align",
+    "where": "h2#closing-heading \"Your celebration. Your story. Your invit\"",
+    "msg": "4 section headings sit on the left, 1 centred: \"Your celebration. Your s\"",
+    "fix": "set every section heading in one place: all on the left grid, or all centred",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "stranded-action",
+    "where": "section#top > div.page-container.cinema-footer > div.cinema-playback > button.momentia-button:nth-of-type(1) \"Pause Intro\"",
+    "msg": "stands 464px down from the nearest text of its block (\"Privacy-First\") (and 1 more like it: \"Replay Intro\")",
+    "fix": "put the button under or beside the text it belongs to",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "grounds",
+    "where": "section#top \"MOMENTIA Skip to content momentia Sign i\"",
+    "msg": "6 flat grounds across the page (#b5bdb2 section, #fafaf7 section x6, #2a3027 section, #f4efd9 band, #e4eee4 section, #f6e6a8 band): three at most (the base, a surface, an inverse)",
+    "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "fold-action",
+    "where": "section#top > div.page-container.cinema-footer > div.cinema-playback > button.momentia-button:nth-of-type(2)",
+    "msg": "the hero's second button \"Replay Intro\" starts 80px below the first screen (844px tall): it is not seen on load",
+    "fix": "bring the hero's buttons onto the first screen: a shorter headline or line, the picture under the buttons",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-two-fragment",
+    "msg": "two-fragment headings \"X. Y.\": 2, budget 1",
+    "fix": "spend it once where it lands hardest; give the other headings a plain label, a claim or the thing they name (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x2: \"Your moments. Your pr...\", \"Good questions. Simpl...\"",
+    "exact": false
+   },
+   {
+    "check": "copy-exclaim",
+    "msg": "1 line with an exclamation mark",
+    "fix": "end on a full stop: copy.md bans exclamation marks (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x1: \"Find Your Invitation!\"",
+    "exact": false
+   },
+   {
+    "check": "copy-numbered",
+    "msg": "7 step numbers",
+    "fix": "number only steps that happen in order (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false
+   },
+   {
+    "check": "copy-cast",
+    "msg": "default-cast names: Maya",
+    "fix": "person names come only from the brief; a mock's names fit its locale and are not the names every model picks (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x1: \"Maya\"",
+    "exact": false
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 159,
+   "layout": 15
+  }
+ },
+ "open": [
+  {
+   "check": "sample-label",
+   "where": "article#design-olive > div.theme-card-description > p.theme-card-price \"Sample price: ₹1,499\"",
+   "msg": "3 lines tag the page's figures as samples: \"Sample price: ₹1,499\", \"Sample price: ₹1,299\", \"Sample price: ₹999\"; one quiet note at most",
+   "fix": "drop the \"sample\" tags and any note that names and figures are examples: take each from the brief, or remove the claim",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "sample-label"
+   ],
+   "wheres": [
+    "article#design-olive > div.theme-card-description > p.theme-card-price \"Sample price: ₹1,499\""
+   ]
+  },
+  {
+   "check": "caption",
+   "where": "span.theme-card-thumbnail > div.invitation-art > div.invitation-art-inner > span.invitation-footer \"A day for love. A lifetime to follow.\"",
+   "msg": "a line about the page, not the client: \"to follow.\" (and 2 more like it: \"A day for love. A lifeti\", \"A day for love. A lifeti\")",
+   "fix": "no line under a picture: never how it was made, what it shows, what is missing or what will follow (credits: one footer line)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "caption"
+   ],
+   "wheres": [
+    "span.theme-card-thumbnail > div.invitation-art > div.invitation-art-inner > span.invitation-footer \"A day for love. A lifetime to follow.\""
+   ]
+  },
+  {
+   "check": "spill",
+   "where": "div#customize > div.studio-stage > div.studio-mobile-preview > div.phone-shell \"E & O Together with our families Elena &\"",
+   "msg": "runs 171px past the right edge of the panel it sits on (div#customize > div.studio-stage > div.studio-window)",
+   "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "spill"
+   ],
+   "wheres": [
+    "div#customize > div.studio-stage > div.studio-mobile-preview > div.phone-shell \"E & O Together with our families Elena &\""
+   ]
+  },
+  {
+   "check": "cut-text",
+   "where": "div.invitation-art > div.invitation-art-inner > div.invitation-art-copy > span.invitation-monogram \"S\"",
+   "msg": "cut 10px at the top by the overflow of button.theme-card-visual > span.theme-card-art > span.theme-card-thumbnail > div.invitation-art",
+   "fix": "give the text room: no overflow clipping a line, no line past its box",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cut-text"
+   ],
+   "wheres": [
+    "div.invitation-art > div.invitation-art-inner > div.invitation-art-copy > span.invitation-monogram \"S\""
+   ]
+  },
+  {
+   "check": "cut-text",
+   "where": "div.invitation-art > div.invitation-art-inner > div.invitation-art-copy > span.invitation-monogram \"E & A\"",
+   "msg": "cut 4px at the top by the overflow of a.theme-card-visual > span.theme-card-art > span.theme-card-thumbnail > div.invitation-art",
+   "fix": "give the text room: no overflow clipping a line, no line past its box",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cut-text"
+   ],
+   "wheres": [
+    "div.invitation-art > div.invitation-art-inner > div.invitation-art-copy > span.invitation-monogram \"E & A\""
+   ]
+  },
+  {
+   "check": "cut-text",
+   "where": "div.studio-workspace > div.studio-canvas > div.studio-cursor > span \"Your story, in every detail\"",
+   "msg": "cut 16px at the right by the overflow of div#customize > div.studio-stage > div.studio-window",
+   "fix": "give the text room: no overflow clipping a line, no line past its box",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "cut-text"
+   ],
+   "wheres": [
+    "div.studio-workspace > div.studio-canvas > div.studio-cursor > span \"Your story, in every detail\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(1) \"NO CODE Create effortlessly.\"",
+   "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(1) \"NO CODE Create effortlessly.\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(2) \"LIVE PREVIEW See every change instantly.\"",
+   "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(2) \"LIVE PREVIEW See every change instantly.\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(3) \"PRIVATE DRAFTS Your device. Your content\"",
+   "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(3) \"PRIVATE DRAFTS Your device. Your content\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(4) \"PAY AFTER PREVIEW Perfect it before purc\"",
+   "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "main#main-content > div.page-container > div.experience-highlights > div:nth-of-type(4) \"PAY AFTER PREVIEW Perfect it before purc\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.page-container > div.occasion-folder > div.occasion-folder-content > div.section-heading \"Find Your Invitation! Pick your occasion\"",
+   "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.page-container > div.occasion-folder > div.occasion-folder-content > div.section-heading \"Find Your Invitation! Pick your occasion\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#designs > div.page-container > div.section-heading \"pick your favourite Invitation designs\"",
+   "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#designs > div.page-container > div.section-heading \"pick your favourite Invitation designs\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#how-it-works > div.page-container > div.section-heading.heading-centered \"A little change. A whole lot of you. How\"",
+   "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#how-it-works > div.page-container > div.section-heading.heading-centered \"A little change. A whole lot of you. How\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div#customize > div.studio-stage \"Momentia Studio Interactive preview Deta\"",
+   "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div#customize > div.studio-stage \"Momentia Studio Interactive preview Deta\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "main#main-content > section.cinema-closing > div.page-container \"Your celebration. Your story. Your invit\"",
+   "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "main#main-content > section.cinema-closing > div.page-container \"Your celebration. Your story. Your invit\""
+   ]
+  },
+  {
+   "check": "card-layout",
+   "where": "section#designs > div.page-container > div.design-grid.grid \"Editorial E & O Together with our famili\"",
+   "msg": "4 of 4 cards drawn one way (one panel, ground, placement and fragment): copies of one card",
+   "fix": "a card layout at most twice on a page: build the other sections another way",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-layout"
+   ],
+   "wheres": [
+    "section#designs > div.page-container > div.design-grid.grid \"Editorial E & O Together with our famili\""
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(one screen)",
+   "msg": "4 button styles on one screen: square, fill #191b17, outline #191b17 (\"Get Started\"); square, fill #f3f0e7 (\"Explore Designs\"); square, fill #10201f (\"How It Works\"); square, outline #000000 (\"How It Works\"); the odd ones out: \"How It Works\", \"How It Works\"",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(one screen)"
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(the page)",
+   "msg": "8 button styles on the page: square, fill #f3f0e7 x3 (\"Explore Designs\"); square, fill #10201f x2 (\"How It Works\"); square, fill #191b17, outline #191b17 x4 (\"Get Started\"); square, outline #000000 x2 (\"How It Works\"); square, fill #f1ca4d x4 (\"Customize\"); soft, fill #f3eeff x1 (\"Details\"); square, fill #a8d8c3 x1 (\"Explore Designs\"); square, fill #ffffff, outline #737373 x1 (\"Share Momentia\")",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "div.page-container.cinema-layout > div.cinema-right > div.cinema-actions.cinema-reveal > a.momentia-button:nth-of-type(1) \"Explore Templates\"",
+   "msg": "one button style (square, fill #191b17, outline #191b17) in 3 heights: 44, 46, 52px (\"Explore Templates\" 52px, \"Get Started\" 44px)",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "div.page-container.cinema-layout > div.cinema-right > div.cinema-actions.cinema-reveal > a.momentia-button:nth-of-type(1) \"Explore Templates\""
+   ]
+  },
+  {
+   "check": "same-action",
+   "where": "header.site-header > div.page-container.header-inner > nav.desktop-navigation > a.nav-link:nth-of-type(2) \"How It Works\"",
+   "msg": "\"How It Works\" appears 2 times in different looks: square, fill #10201f and square, outline #000000",
+   "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "same-action"
+   ],
+   "wheres": [
+    "header.site-header > div.page-container.header-inner > nav.desktop-navigation > a.nav-link:nth-of-type(2) \"How It Works\""
+   ]
+  },
+  {
+   "check": "copy-headline",
+   "where": "(the page)",
+   "msg": "the page has no visible h1",
+   "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headline"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "div.page-container > ol.studio-guide > li:nth-of-type(1) > h3 \"Find your favourite\"",
+   "msg": "\"Find your favourite\" names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: \"Make it personal\", \"Love every detail\", \"Let the celebration begi\")",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "div.page-container > ol.studio-guide > li:nth-of-type(1) > h3 \"Find your favourite\""
+   ]
+  },
+  {
+   "check": "copy-buttons",
+   "where": "div.studio-window > div.studio-workspace > nav.studio-sidebar > button:nth-of-type(1) \"Details\"",
+   "msg": "\"Details\" says nothing about what comes next",
+   "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-buttons"
+   ],
+   "wheres": [
+    "div.studio-window > div.studio-workspace > nav.studio-sidebar > button:nth-of-type(1) \"Details\""
+   ]
+  },
+  {
+   "check": "copy-actions",
+   "where": "section#top > div.page-container.cinema-footer > div.cinema-playback > button.momentia-button:nth-of-type(2) \"Replay Intro\"",
+   "msg": "3 actions in the hero (\"Get Started\", \"Pause Intro\", \"Replay Intro\"); at most 2",
+   "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-actions"
+   ],
+   "wheres": [
+    "section#top > div.page-container.cinema-footer > div.cinema-playback > button.momentia-button:nth-of-type(2) \"Replay Intro\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "header.site-header > div.page-container.header-inner > a.brand > span \"momentia\"",
+   "msg": "a caption, label or muted line in #906e4a on #b5bdb1 reads 2.41:1 (needs 3:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "header.site-header > div.page-container.header-inner > a.brand > span \"momentia\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "section#how-it-works > div.page-container > aside.studio-privacy-note > p:nth-of-type(1) \"Create freely, customize privately. Your\"",
+   "msg": "body text in #737373 on #fafaf7 reads 4.53:1 (needs 7:1); 2 like it, like \"Studio drafts and phot\"",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "section#how-it-works > div.page-container > aside.studio-privacy-note > p:nth-of-type(1) \"Create freely, customize privately. Your\""
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "section#top / main#main-content > div.page-container",
+   "msg": "31px between these sections, -76% against the median 129px",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#top / main#main-content > div.page-container"
+   ]
+  },
+  {
+   "check": "photo-upscale",
+   "where": "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"img: Flowers and candlelight at a weddin\"",
+   "msg": "image: 209x140 shown at 174x197, blown up 1.41x",
+   "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "photo-upscale"
+   ],
+   "wheres": [
+    "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"img: Flowers and candlelight at a weddin\""
+   ]
+  },
+  {
+   "check": "motion-layer",
+   "where": "html[data-motion]",
+   "msg": "the page marks <html data-motion> but motion.css is not loaded: buttons, links, cards and photos answer nothing on hover",
+   "fix": "link assets/motion/motion.css after cards.css and keep data-motion on <html> (both, or neither)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "motion-layer"
+   ],
+   "wheres": [
+    "html[data-motion]"
+   ]
+  },
+  {
+   "check": "empty-area",
+   "where": "main#main-content > section.cinema-closing \"Your celebration. Your story. Your invit\"",
+   "msg": "69% of the section is empty: 16px under its last (a.momentia-button), 67% beside content that covers under half the container, in its 370px of rows (WARN over 35%, FAIL over 50%)",
+   "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-area"
+   ],
+   "wheres": [
+    "main#main-content > section.cinema-closing \"Your celebration. Your story. Your invit\""
+   ]
+  },
+  {
+   "check": "field-label",
+   "where": "div.studio-workspace:nth-of-type(2) > div.studio-properties:nth-of-type(1) > div.studio-photo-control:nth-of-type(3) > input.sr-only",
+   "msg": "a input[type=file] without a label you can see: only an aria-label names it",
+   "fix": "put a <label for> with the field's name above it (references/system.md, Forms); a placeholder is no label",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "field-label"
+   ],
+   "wheres": [
+    "div.studio-workspace:nth-of-type(2) > div.studio-properties:nth-of-type(1) > div.studio-photo-control:nth-of-type(3) > input.sr-only"
+   ]
+  },
+  {
+   "check": "focus-ring",
+   "where": ".gooey-actionButton:focus:not(:focus-visible)",
+   "msg": "\".gooey-actionButton:focus:not(:focus-visible)\" in %5Broot-of-the-server%5D__1kwblil._.css removes the focus outline and sets nothing in its place",
+   "fix": "keep the kit's :focus-visible ring, or put a change of the same strength (a 2px line in --action) in the rule that removes it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-ring"
+   ],
+   "wheres": [
+    ".gooey-actionButton:focus:not(:focus-visible)"
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.occasion-folder > div.occasion-folder-content:nth-of-type(2) > div.occasion-rail:nth-of-type(2) > a.momentia-occasion-card:nth-of-type(1) \"Flowers and candlelight at a wedding rec\"",
+   "msg": "Tab stop 16, a \"Flowers and candlelight at a wedding reception Wed\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.occasion-folder > div.occasion-folder-content:nth-of-type(2) > div.occasion-rail:nth-of-type(2) > a.momentia-occasion-card:nth-of-type(1) \"Flowers and candlelight at a wedding rec\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "article#design-olive > button.theme-card-visual \"Live Preview: The Olive Edit\"",
+   "msg": "Tab stop 30, button \"Live Preview: The Olive Edit\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "article#design-olive > button.theme-card-visual \"Live Preview: The Olive Edit\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "article#design-olive > div.theme-card-actions:nth-of-type(2) > button.momentia-button:nth-of-type(1) \"Live Preview: The Olive Edit\"",
+   "msg": "Tab stop 31, button \"Live Preview: The Olive Edit\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "article#design-olive > div.theme-card-actions:nth-of-type(2) > button.momentia-button:nth-of-type(1) \"Live Preview: The Olive Edit\""
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "main#main-content > div.page-container \"NO CODECreate effortlessly.LIVE PREVIEWS\"",
+   "msg": "the section is 139px tall (0.2 screens), 761px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "main#main-content > div.page-container \"NO CODECreate effortlessly.LIVE PREVIEWS\"",
+    "main#main-content > section.cinema-closing \"Your celebration. Your story. Your invit\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#how-it-works \"A little change. A whole lot of you.How \"",
+   "msg": "the section is 1315px tall (1.5 screens), 415px over one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#how-it-works \"A little change. A whole lot of you.How \""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#faq \"A few things you might be wonderingGood \"",
+   "msg": "the section starts at 4041px, 441px below the screen grid (4 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#faq \"A few things you might be wonderingGood \""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#occasions \"The occasion editFind Your Invitation!Pi\"",
+   "msg": "the section starts at 1087px, 187px below the screen grid (1 x 900px): sections start on whole screens (and 3 more like it: \"momentiaa little note fr\", \"A little change. A whole\", \"pick your favouriteInvit\") (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#occasions \"The occasion editFind Your Invitation!Pi\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "div.scrapbook-site > footer.site-footer.notebook-footer \"momentiaa little note from momentiaFor t\"",
+   "msg": "the section's content does not fit it: its lowest content ends 972px below its top, past 916px (the section less 72px of bottom padding) (SR-2)",
+   "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "div.scrapbook-site > footer.site-footer.notebook-footer \"momentiaa little note from momentiaFor t\""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "div.scrapbook-site > footer.site-footer.notebook-footer > div.page-container > div.footer-link-groups \"ExploreAll designsBrowse occasionsTry th\"",
+   "msg": "a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+   "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "div.scrapbook-site > footer.site-footer.notebook-footer > div.page-container > div.footer-link-groups \"ExploreAll designsBrowse occasionsTry th\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#how-it-works \"A little change. A whole lot of you.How \"",
+   "msg": "the screen at scroll 3600px (stride 4) shows 441px of section 5 and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "section#how-it-works \"A little change. A whole lot of you.How \""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#faq \"A few things you might be wonderingGood \"",
+   "msg": "the screen at scroll 4500px (stride 5) shows 396px of section 6 and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "section#faq \"A few things you might be wonderingGood \""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "div.scrapbook-site > footer.site-footer.notebook-footer \"momentiaa little note from momentiaFor t\"",
+   "msg": "the screen at scroll 4896px (the top of section 7) shows 315px of section 8 and the content of 2 sections, over 24px each beside section 7: a screen shows one section (another may peek 8px, 24px WARN) (and 5 more like it: scroll 1087px, scroll 900px, scroll 5400px) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "div.scrapbook-site > footer.site-footer.notebook-footer \"momentiaa little note from momentiaFor t\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "main#main-content > div.page-container \"NO CODECreate effortlessly.LIVE PREVIEWS\"",
+   "msg": "a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)",
+   "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "main#main-content > div.page-container \"NO CODECreate effortlessly.LIVE PREVIEWS\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#occasions > div.page-container > div.occasion-folder \"The occasion editFind Your Invitation!Pi\"",
+   "msg": "a band: a box 94% of the section wide on a ground of its own that holds the heading or the intro: the section's own ground is the band (SR-4)",
+   "fix": "put every block of <main> in a <section>, and give a band its own section instead of a ground inside one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "section#occasions > div.page-container > div.occasion-folder \"The occasion editFind Your Invitation!Pi\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "h2#featured-heading \"Invitation designs\"",
+   "msg": "headings of two sections show whole on one screen at 6 of 112 scroll positions (5.4%; at scroll 1050, 1100, 1150, 1200px), here with \"Find Your Invitation!\": at most 3% on a desktop (SR-5)",
+   "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "h2#featured-heading \"Invitation designs\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "main#main-content > section.cinema-closing \"Your celebration. Your story. Your invit\"",
+   "msg": "the content of section 7 runs 320px from the left and 320px from the right (read from its outermost blocks: no .wrap): the page's container starts at 72px; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "main#main-content > section.cinema-closing \"Your celebration. Your story. Your invit\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#occasions \"The occasion editFind Your Invitation!Pi\"",
+   "msg": "the content of section 3 runs 44px from the left and 44px from the right (read from its outermost blocks: no .wrap): the page's container starts at 72px; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#occasions \"The occasion editFind Your Invitation!Pi\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.scrapbook-site \"MOMENTIASkip to contentmomentiaExplore D\"",
+   "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.scrapbook-site \"MOMENTIASkip to contentmomentiaExplore D\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#top \"MOMENTIASkip to contentmomentiaExplore D\"",
+   "msg": "the section needs exactly one in-flow child .wrap (it has 3 in-flow children, 0 .wrap) (and 10 more like it: \"MOMENTIA\", section#top > div.cinema-theme-transition, \"MOMENTIASkip to contentm\") (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#top \"MOMENTIASkip to contentmomentiaExplore D\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#top > div.cinema-scenery > div.cinema-legibility",
+   "msg": "a box runs 0-1440px, outside the container lines of section 1 at 72-1368px: full width is for background layers and grounds only (and 2 more like it: \"Skip to contentmomentiaE\", section#top > div.cinema-theme-transition) (SR-6)",
+   "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#top > div.cinema-scenery > div.cinema-legibility"
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div#customize > div.studio-stage > div.studio-mobile-preview > p \"Mobile invitation preview\"",
+   "msg": "1 text block starts on a left line at x 1179, 1107px from the container's left: text starts on the container's left, or on one split line (x 622, 732, 842) (and 15 more like it: x 619, x 607, x 522) (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div#customize > div.studio-stage > div.studio-mobile-preview > p \"Mobile invitation preview\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "h2#closing-heading \"Your celebration. Your story. Your invit\"",
+   "msg": "\"Your celebration. Your story. Yo\" is set centred across 800px, over half the 800px container: text that wide is set left (and 6 more like it: \"Make your special moment\", \"A little change. A whole\", \"How Momentia works\") (SR-6)",
+   "fix": "set the text left (text-align: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "h2#closing-heading \"Your celebration. Your story. Your invit\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#how-it-works > div.page-container > aside.studio-privacy-note \"Your moments. Your privacy.Create freely\"",
+   "msg": "a box over half the container wide runs 368-1072px, not on the container's lines at 72-1368px (and 4 more like it: \"Momentia StudioInteracti\", section#top > div.cinema-scenery > div.cinema-legibility, \"Skip to contentmomentiaE\") (SR-6)",
+   "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#how-it-works > div.page-container > aside.studio-privacy-note \"Your moments. Your privacy.Create freely\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "div#customize > div.studio-stage > div.studio-window > div.studio-workspace \"DetailsPhotosStyleYour invitationNames /\"",
+   "msg": "a row of 3 items: its last item ends at 1197px, the container's right line at 1368px (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "div#customize > div.studio-stage > div.studio-window > div.studio-workspace \"DetailsPhotosStyleYour invitationNames /\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#faq > div.page-container > div.faq-paper-layout \"A few things you might be wonderingGood \"",
+   "msg": "a row of 2 items: its items are 550/651px tall, not one height (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#faq > div.page-container > div.faq-paper-layout \"A few things you might be wonderingGood \""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "div.page-container > div.occasion-folder > div.occasion-folder-content > div.occasion-rail \"01Wedding02Engagement03Birthday04Baptism\"",
+   "msg": "a row of 6 items: its first item starts at 85px, the container's left line at 44px; its last item ends at 1355px, the container's right line at 1396px (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "div.page-container > div.occasion-folder > div.occasion-folder-content > div.occasion-rail \"01Wedding02Engagement03Birthday04Baptism\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fcelebration-cake.w\"",
+   "msg": "the picture image?url=%2Fimages%2Fcelebration-cake.webp&w=3840&q=75 never loaded: its frame shows empty",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fcelebration-cake.w\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fblossoms.webp&w=38\"",
+   "msg": "the picture image?url=%2Fimages%2Fblossoms.webp&w=3840&q=75 never loaded: its frame shows empty",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fblossoms.webp&w=38\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fnew-beginnings.web\"",
+   "msg": "the picture image?url=%2Fimages%2Fnew-beginnings.webp&w=3840&q=75 never loaded: its frame shows empty",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fnew-beginnings.web\""
+   ]
+  },
+  {
+   "check": "empty-visual",
+   "where": "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fhome-gathering.web\"",
+   "msg": "the picture image?url=%2Fimages%2Fhome-gathering.webp&w=3840&q=75 never loaded: its frame shows empty",
+   "fix": "make the visual draw at every width: a picture that loads, an effect that renders, or its still fallback; never an empty frame",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-visual"
+   ],
+   "wheres": [
+    "figure.tape-photo.occasion-print > div.tape-photo-image > div.momentia-occasion-photo > img \"image?url=%2Fimages%2Fhome-gathering.web\""
+   ]
+  },
+  {
+   "check": "spill",
+   "where": "section#top > div.cinema-scenery > div.cinema-legibility",
+   "msg": "runs 68px past the top edge of the panel it sits on (section#top > div.cinema-scenery > video.cinema-video)",
+   "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "spill"
+   ],
+   "wheres": [
+    "section#top > div.cinema-scenery > div.cinema-legibility"
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div#customize > div.studio-stage \"Momentia Studio Details Photos Style You\"",
+   "msg": "starts an animation (0.4 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div#customize > div.studio-stage \"Momentia Studio Details Photos Style You\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#how-it-works \"How Momentia works\"",
+   "msg": "pictures, effects and mocks cover 10% of this section; a feature section needs a visual (about 25% or more)",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#how-it-works \"How Momentia works\""
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "section#occasions > div.page-container > div.occasion-folder > span.occasion-folder-tab \"THE OCCASION EDIT\"",
+   "msg": "left edge at 12px, 8px off the page margin at 20px (31 elements, like h2#occasion-heading); 1 more in this section off the grid too (div.grids-module__LSP5xG__grid.grids-module__LSP5xG__lines at 13px)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "section#occasions > div.page-container > div.occasion-folder > span.occasion-folder-tab \"THE OCCASION EDIT\""
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "div.page-container > div.experience-highlights > div:nth-of-type(1) > p \"NO CODE\"",
+   "msg": "left edge at 36px, 16px off the page margin at 20px (31 elements, like button.momentia-button:nth-of-type(1)); 3 more in this section off the grid too (div:nth-of-type(1) at 36px, p at 32px, div:nth-of-type(3) at 32px)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "div.page-container > div.experience-highlights > div:nth-of-type(1) > p \"NO CODE\""
+   ]
+  },
+  {
+   "check": "right-edge",
+   "where": "section#occasions > div.page-container > div.occasion-folder > div.grids-module__LSP5xG__grid.grids-module__LSP5xG__lines",
+   "msg": "its right edge runs 7px past the content's right edge (370px, where 7 boxes end)",
+   "fix": "end it on the content's right edge, like the other blocks of its section",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "right-edge"
+   ],
+   "wheres": [
+    "section#occasions > div.page-container > div.occasion-folder > div.grids-module__LSP5xG__grid.grids-module__LSP5xG__lines"
+   ]
+  },
+  {
+   "check": "contrast",
+   "where": "header.site-header > div.page-container.header-inner > a.brand > span \"momentia\"",
+   "msg": "body text over a effect reads at 2.5:1 at its worst tenth (needs 4.5:1)",
+   "fix": "put the text on a calm part of the picture, or on a solid panel",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "contrast"
+   ],
+   "wheres": [
+    "header.site-header > div.page-container.header-inner > a.brand > span \"momentia\""
+   ]
+  },
+  {
+   "check": "fold-action",
+   "where": "section#top > div.page-container.cinema-footer > div.cinema-playback > button.momentia-button:nth-of-type(1)",
+   "msg": "the hero's main button \"Pause Intro\" starts 80px below the first screen (844px tall): it is not seen on load",
+   "fix": "bring the hero's buttons onto the first screen: a shorter headline or line, the picture under the buttons",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "fold-action"
+   ],
+   "wheres": [
+    "section#top > div.page-container.cinema-footer > div.cinema-playback > button.momentia-button:nth-of-type(1)"
+   ]
+  },
+  {
+   "check": "menu-toggle",
+   "where": "header.site-header > div.page-container.header-inner > div.header-actions.flex > button.icon-button.theme-toggle-direct:nth-of-type(2) \"Appearance: Dark\"",
+   "msg": "the menu button (\"Appearance: Dark\") has no aria-expanded: a screen reader cannot tell the menu is open or shut",
+   "fix": "use the starter's button: <button class=\"nav__toggle\" type=\"button\" aria-expanded=\"false\" aria-label=\"Menu\">; system.js flips it",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "menu-toggle"
+   ],
+   "wheres": [
+    "header.site-header > div.page-container.header-inner > div.header-actions.flex > button.icon-button.theme-toggle-direct:nth-of-type(2) \"Appearance: Dark\""
+   ]
+  },
+  {
+   "check": "container",
+   "where": "page",
+   "msg": "no .wrap",
+   "fix": "put the content in one .wrap",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "container"
+   ],
+   "wheres": [
+    "page"
+   ]
+  },
+  {
+   "check": "copy-slop-word",
+   "msg": "old slop words (effortlessly)",
+   "fix": "replace each word with the fact it stands in for: the step count, the figure, the material, the place (a word in the client's own name is not counted when the logo, the title before its \":\" or og:site_name writes the name) (references/copy-tells.md)",
+   "widths": [],
+   "from": "copy",
+   "where": "copy \"effortlessly\" in \"Create effortlessly.\"",
+   "ids": [
+    "copy-slop-word"
+   ],
+   "wheres": [
+    "copy \"effortlessly\" in \"Create effortlessly.\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 38,
+ "at": "2026-12-16T02:57:42.123Z"
+}

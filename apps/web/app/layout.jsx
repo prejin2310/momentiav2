@@ -3,6 +3,8 @@ import {
   Plus_Jakarta_Sans,
   Instrument_Serif,
   Caveat,
+  Manrope,
+  JetBrains_Mono,
 } from "next/font/google";
 import { siteConfig, appConfig } from "@repo/config";
 import { homeContent } from "@repo/content";
@@ -12,12 +14,15 @@ import { MotionProvider } from "@repo/ui/animations";
 import { AuthProvider } from "../components/auth/AuthProvider.jsx";
 import "@repo/ui/tokens.css";
 import "./globals.css";
+import "./cinematic.css";
 
 const inter = Inter({
   subsets: ["latin"],
   display: "swap",
   variable: "--font-inter",
 });
+const cinematicBody = Manrope({ subsets: ["latin"], display: "swap", variable: "--font-manrope" });
+const cinematicMono = JetBrains_Mono({ subsets: ["latin"], weight: "400", display: "swap", variable: "--font-jetbrains-mono" });
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   display: "swap",
@@ -75,7 +80,7 @@ export default function RootLayout({ children }) {
         <ThemeScript />
       </head>
       <body
-        className={`momentia-ui ${inter.variable} ${jakarta.variable} ${editorial.variable} ${handwriting.variable}`}
+        className={`momentia-ui ${inter.variable} ${jakarta.variable} ${editorial.variable} ${handwriting.variable} ${cinematicBody.variable} ${cinematicMono.variable}`}
       >
         <ThemeProvider>
           <MotionProvider>
